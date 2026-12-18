@@ -18,7 +18,7 @@ Results are appended below once scored.
 
 ## Results (six fresh blind chats outside the project, 18 Dec)
 
-Chats under [private ChatGPT link removed] D1 6b24b5c9-9f04-83e9-ba9e-a1c7f906dacf, D2 6b24b5cd-9498-83e9-a6cf-69eee99485d4, D3 6b24b5d1-93d4-83ea-9b2c-ac035921613f, D4 6b24b5ee-1dd0-83ea-ae35-c7cc17fbfe03, D5 6b24b5f2-1edc-83e9-be5a-7429df82f713, D6 6b24b5f6-45e8-83e9-96c5-72dcf7210392.
+Chats under [private ChatGPT link removed] D1 [chat id removed], D2 [chat id removed], D3 [chat id removed], D4 [chat id removed], D5 [chat id removed], D6 [chat id removed].
 
 | Variant | Key | Reviewer verdict | Scored |
 | --- | --- | --- | --- |

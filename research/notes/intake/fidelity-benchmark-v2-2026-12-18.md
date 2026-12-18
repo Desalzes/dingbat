@@ -8,7 +8,7 @@ Everything else in each variant is the correct text of v1. Results are appended 
 
 ## Results (six fresh blind chats outside the project, one per variant, 18 Dec)
 
-Chats under [private ChatGPT link removed] V1 6b24b4a7-21fc-83ea-ac68-17b78f33a93f, V2 6b24b4aa-9d3c-83ea-a9a2-95c7307530f4, V3 6b24b4ae-9c64-83ea-82dd-e1098911d150, V4 6b24b4d2-9384-83ea-bf63-03254c15ac85, V5 6b24b4d6-9b18-83ea-8794-af6c00adbe70, V6 6b24b4da-b9d0-83e9-a193-dabda0979b58.
+Chats under [private ChatGPT link removed] V1 [chat id removed], V2 [chat id removed], V3 [chat id removed], V4 [chat id removed], V5 [chat id removed], V6 [chat id removed].
 
 | Variant | Key | Reviewer verdict | Scored |
 | --- | --- | --- | --- |

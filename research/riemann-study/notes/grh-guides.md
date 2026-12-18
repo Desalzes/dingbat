@@ -96,7 +96,7 @@ Ru's dictionary (pp. 21-23): note steps 1, 5, 8 to 10, 12 to 17 and 20 appear in
 
 ## 6. The python check
 
-Script: `/tmp/claude-1000/-home-desalzes-projects-Calc-Theory/f9be5c32-a4f1-478a-8218-3c498192f305/scratchpad/lemn_check.py` (scratchpad only; about 20 s under `nice -n 15`, `python3 -I`). It builds the Taylor coefficients of sl from sl'' = -2 sl^3 in exact fractions, extracts A_n, and tests Ru Theorem Le18: for p congruent to 3 mod 4, v_p(A_n) >= floor(n p/(p^2 - 1)).
+Script: `lemn_check.py` (a scratch script, not migrated) (scratchpad only; about 20 s under `nice -n 15`, `python3 -I`). It builds the Taylor coefficients of sl from sl'' = -2 sl^3 in exact fractions, extracts A_n, and tests Ru Theorem Le18: for p congruent to 3 mod 4, v_p(A_n) >= floor(n p/(p^2 - 1)).
 
 Result, n up to 2001, n congruent to 1 mod 4, all 24 inert primes below 200: 12,024 pairs, 0 violations, equality in 11,747. For p = 3, equality in 418 of 501 values; for p = 7, 490 of 501; both are the counts Ru reports (p. 242). Largest excess of v_p over n p/(p^2-1): 4.625 at p = 3, n = 1945, as in Ru p. 9. It also reproduced A_1 to A_17 (Ru p. 8), the I.3 table (n = 17, 49, 101, 201), "no split prime below 2001 divides A_p", "5, 13, 17, 29 divide no A_n", "157 divides A_101", and A_(n+p-1) = A_p A_n mod p for p = 3, 5, 7, 11, 13, n below 400 (Ru p. 244). Negative controls fail as they should: the bound with floor plus 1 fails at 418 of 501 n for p = 3; the same bound at the split prime 5 fails for 500 of 501.
 
