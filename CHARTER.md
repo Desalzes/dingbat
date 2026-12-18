@@ -73,10 +73,9 @@ classification, and a bounty never lowers a gate.
 
 ## 5. Boundaries
 
-- `Desalzes/Calc_Theory` is private. The public repository `Desalzes/dingbat` is created only on the
-  operator's explicit word, after the MW-006 release audit (licensing, secrets, provenance, clean
-  examples). Until then this charter and its companion documents live here and are written so that
-  they can move without change.
+- `Desalzes/Calc_Theory` is private. The repository `Desalzes/dingbat` exists privately and holds
+  this charter and its companion documents; it goes public only on the operator's explicit word, after
+  the MW-006 release audit (licensing, secrets, provenance, clean examples).
 - The scope rails in `AGENTS.md` bind every contributor: synthetic known-answer instances only, no
   third-party keys, no secrets in git.
 - The engine's own priorities (the P0 to P5 programs in `docs/roadmap.md`) are not changed by this
