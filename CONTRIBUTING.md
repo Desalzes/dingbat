@@ -69,9 +69,10 @@ checked them. A referee must not be an agent seeded with the author's transcript
 
 ## Licensing
 
-The repository has no license file yet; one is a release-audit (MW-006) item. Until it exists,
-contributions are accepted only from the operator's own accounts and agents. When the public
-repository `Desalzes/dingbat` is created, inbound contributions will be licensed under the permissive
-licenses it names (software and documentation separately), and this section will be updated first.
+By opening a pull request you license your contribution under the repository's licenses: Apache-2.0
+for code (`LICENSE`) and CC BY 4.0 for documents (`LICENSE-docs.md`). Do not copy code from
+academic-only or proprietary sources. Quotations from papers stay quotations, cited, and are not
+relicensed. The licenses took effect on 2026-12-17; nothing earlier in the history was contributed by
+anyone other than the operator's own accounts and agents.
 
 Recognition is described in `CHARTER.md`. Acceptance is described in `GOVERNANCE.md`.
