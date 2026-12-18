@@ -1,0 +1,1 @@
+Full-group ECDLP baselines (`pollard_rho.py` Teske/Brent for AR-004, `pollard_rho_equiv.py` distinguished-point equivalence-class walks for AR-006, and `multitarget.py` Kuhn–Struik `SharedDPRhoSolver` + `BSGSTunedSolver` for AR-011), sharing `InstrumentedCurve` accounting and `scalar_mul` verification with `src/solvers/`.

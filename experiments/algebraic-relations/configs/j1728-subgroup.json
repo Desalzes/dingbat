@@ -1,0 +1,13 @@
+{
+  "seed": 20261117,
+  "targets_per_curve": 10,
+  "pollard_branches": 16,
+  "fixtures": [
+    {"p": 101, "a": 2, "b": 0, "full_order": 82, "cofactor": 2, "subgroup_order": 41, "generator": [70, 89]},
+    {"p": 281, "a": 5, "b": 0, "full_order": 292, "cofactor": 4, "subgroup_order": 73, "generator": [57, 115]},
+    {"p": 577, "a": 5, "b": 0, "full_order": 626, "cofactor": 2, "subgroup_order": 313, "generator": [193, 5]},
+    {"p": 2081, "a": 2, "b": 0, "full_order": 2164, "cofactor": 4, "subgroup_order": 541, "generator": [1168, 829]},
+    {"p": 7901, "a": 1, "b": 0, "full_order": 7732, "cofactor": 4, "subgroup_order": 1933, "generator": [7417, 1860]},
+    {"p": 31721, "a": 5, "b": 0, "full_order": 31492, "cofactor": 4, "subgroup_order": 7873, "generator": [31707, 28011]}
+  ]
+}

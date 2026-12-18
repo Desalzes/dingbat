@@ -1,0 +1,8 @@
+=== replay b1 start 2026-12-14T00:31:13-05:00 (management-session independent replay)
+cmd: cd <engine-checkout>/sources/leancert && nice -n 10 lake env lean <engine-checkout>/experiments/EF-COMPAT-001/fixtures/B1_LeanCertLogKernel.lean
+'b1_log2_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b1_log2_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b1_log2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.64
+	Maximum resident set size (kbytes): 3381220
+=== replay b1 exit=0 end 2026-12-14T00:31:50-05:00

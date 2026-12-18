@@ -1,0 +1,9 @@
+[
+  {
+    "runner_id": "example-runner-1",
+    "binary_sha256": [
+      "6f3891976ca5855baa241e283e66f0ba5178e636eecaf8aa8e0089323d0bf67c",
+      "cf0c25ee43f89f96ee8cb83a1e130cf6eee9cb99060951a14e73fab9ef4e13dc"
+    ]
+  }
+]

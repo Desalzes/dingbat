@@ -1,0 +1,756 @@
+=== c1 start 2026-12-13T15:31:42-05:00 dir=./sources/zeta-lab/lean
+experiments/EF-COMPAT-001/scripts/phase1-builds.sh: line 16: cd: ./sources/zeta-lab/lean: No such file or directory
+cache get failed (building from source)
+experiments/EF-COMPAT-001/scripts/phase1-builds.sh: line 17: cd: ./sources/zeta-lab/lean: No such file or directory
+=== c1 exit=1 end 2026-12-13T15:31:42-05:00
+=== c1 start 2026-12-13T18:57:48-05:00 dir=<engine-checkout>/sources/zeta-lab/lean target=RHHeight100
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 8915 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/8915 = 0%, 603 KB/s], Decompressed: 0Downloaded: 50 file(s) [attempted 50/8915 = 0%, 61 KB/s], Decompressed: 1Downloaded: 86 file(s) [attempted 86/8915 = 0%, 192 KB/s], Decompressed: 54Downloaded: 111 file(s) [attempted 111/8915 = 1%, 575 KB/s], Decompressed: 109Downloaded: 143 file(s) [attempted 143/8915 = 1%, 65 KB/s], Decompressed: 122Downloaded: 172 file(s) [attempted 172/8915 = 1%, 234 KB/s], Decompressed: 159Downloaded: 181 file(s) [attempted 181/8915 = 2%, 147 KB/s], Decompressed: 179Downloaded: 206 file(s) [attempted 206/8915 = 2%, 48 KB/s], Decompressed: 184Downloaded: 236 file(s) [attempted 236/8915 = 2%, 1775 KB/s], Decompressed: 233Downloaded: 240 file(s) [attempted 240/8915 = 2%, 453 KB/s], Decompressed: 236Downloaded: 303 file(s) [attempted 303/8915 = 3%, 2187 KB/s], Decompressed: 254Downloaded: 310 file(s) [attempted 310/8915 = 3%, 93 KB/s], Decompressed: 304Downloaded: 360 file(s) [attempted 360/8915 = 4%, 180 KB/s], Decompressed: 322Downloaded: 365 file(s) [attempted 365/8915 = 4%, 1508 KB/s], Decompressed: 360Downloaded: 414 file(s) [attempted 414/8915 = 4%, 1244 KB/s], Decompressed: 403Downloaded: 446 file(s) [attempted 446/8915 = 5%, 165 KB/s], Decompressed: 419Downloaded: 466 file(s) [attempted 466/8915 = 5%, 108 KB/s], Decompressed: 446Downloaded: 519 file(s) [attempted 519/8915 = 5%, 1065 KB/s], Decompressed: 516Downloaded: 571 file(s) [attempted 571/8915 = 6%, 601 KB/s], Decompressed: 568Downloaded: 618 file(s) [attempted 618/8915 = 6%, 127 KB/s], Decompressed: 586Downloaded: 627 file(s) [attempted 627/8915 = 7%, 239 KB/s], Decompressed: 620Downloaded: 659 file(s) [attempted 659/8915 = 7%, 153 KB/s], Decompressed: 632Downloaded: 702 file(s) [attempted 702/8915 = 7%, 50 KB/s], Decompressed: 659Downloaded: 722 file(s) [attempted 722/8915 = 8%, 65 KB/s], Decompressed: 679Downloaded: 774 file(s) [attempted 774/8915 = 8%, 251 KB/s], Decompressed: 722Downloaded: 815 file(s) [attempted 815/8915 = 9%, 105 KB/s], Decompressed: 783Downloaded: 831 file(s) [attempted 831/8915 = 9%, 544 KB/s], Decompressed: 826Downloaded: 885 file(s) [attempted 885/8915 = 9%, 1418 KB/s], Decompressed: 867Downloaded: 924 file(s) [attempted 924/8915 = 10%, 262 KB/s], Decompressed: 887Downloaded: 946 file(s) [attempted 946/8915 = 10%, 181 KB/s], Decompressed: 930Downloaded: 978 file(s) [attempted 978/8915 = 10%, 223 KB/s], Decompressed: 969Downloaded: 1021 file(s) [attempted 1021/8915 = 11%, 180 KB/s], Decompressed: 1003Downloaded: 1046 file(s) [attempted 1046/8915 = 11%, 176 KB/s], Decompressed: 1041Downloaded: 1048 file(s) [attempted 1048/8915 = 11%, 216 KB/s], Decompressed: 1046Downloaded: 1098 file(s) [attempted 1098/8915 = 12%, 91 KB/s], Decompressed: 1059Downloaded: 1152 file(s) [attempted 1152/8915 = 12%, 1037 KB/s], Decompressed: 1148Downloaded: 1215 file(s) [attempted 1215/8915 = 13%, 552 KB/s], Decompressed: 1202Downloaded: 1234 file(s) [attempted 1234/8915 = 13%, 28 KB/s], Decompressed: 1218Downloaded: 1270 file(s) [attempted 1270/8915 = 14%, 295 KB/s], Decompressed: 1267Downloaded: 1326 file(s) [attempted 1326/8915 = 14%, 1399 KB/s], Decompressed: 1304Downloaded: 1344 file(s) [attempted 1344/8915 = 15%, 356 KB/s], Decompressed: 1340Downloaded: 1365 file(s) [attempted 1365/8915 = 15%, 275 KB/s], Decompressed: 1360Downloaded: 1414 file(s) [attempted 1414/8915 = 15%, 439 KB/s], Decompressed: 1394Downloaded: 1446 file(s) [attempted 1446/8915 = 16%, 232 KB/s], Decompressed: 1423Downloaded: 1478 file(s) [attempted 1478/8915 = 16%, 168 KB/s], Decompressed: 1466Downloaded: 1498 file(s) [attempted 1498/8915 = 16%, 125 KB/s], Decompressed: 1494Downloaded: 1530 file(s) [attempted 1530/8915 = 17%, 957 KB/s], Decompressed: 1527Downloaded: 1557 file(s) [attempted 1557/8915 = 17%, 424 KB/s], Decompressed: 1546Downloaded: 1571 file(s) [attempted 1571/8915 = 17%, 35 KB/s], Decompressed: 1568Downloaded: 1622 file(s) [attempted 1622/8915 = 18%, 337 KB/s], Decompressed: 1602Downloaded: 1627 file(s) [attempted 1627/8915 = 18%, 191 KB/s], Decompressed: 1622Downloaded: 1683 file(s) [attempted 1683/8915 = 18%, 794 KB/s], Decompressed: 1677Downloaded: 1744 file(s) [attempted 1744/8915 = 19%, 1330 KB/s], Decompressed: 1738Downloaded: 1806 file(s) [attempted 1806/8915 = 20%, 466 KB/s], Decompressed: 1763Downloaded: 1812 file(s) [attempted 1812/8915 = 20%, 215 KB/s], Decompressed: 1792Downloaded: 1864 file(s) [attempted 1864/8915 = 20%, 517 KB/s], Decompressed: 1812Downloaded: 1867 file(s) [attempted 1867/8915 = 20%, 825 KB/s], Decompressed: 1864Downloaded: 1921 file(s) [attempted 1921/8915 = 21%, 633 KB/s], Decompressed: 1916Downloaded: 1957 file(s) [attempted 1957/8915 = 21%, 58 KB/s], Decompressed: 1928Downloaded: 1973 file(s) [attempted 1973/8915 = 22%, 481 KB/s], Decompressed: 1959Downloaded: 1977 file(s) [attempted 1977/8915 = 22%, 119 KB/s], Decompressed: 1966Downloaded: 2020 file(s) [attempted 2020/8915 = 22%, 326 KB/s], Decompressed: 1995Downloaded: 2043 file(s) [attempted 2043/8915 = 22%, 245 KB/s], Decompressed: 2023Downloaded: 2090 file(s) [attempted 2090/8915 = 23%, 48 KB/s], Decompressed: 2068Downloaded: 2099 file(s) [attempted 2099/8915 = 23%, 776 KB/s], Decompressed: 2097Downloaded: 2154 file(s) [attempted 2154/8915 = 24%, 91 KB/s], Decompressed: 2099Downloaded: 2156 file(s) [attempted 2156/8915 = 24%, 306 KB/s], Decompressed: 2151Downloaded: 2206 file(s) [attempted 2206/8915 = 24%, 9 KB/s], Decompressed: 2192Downloaded: 2210 file(s) [attempted 2210/8915 = 24%, 394 KB/s], Decompressed: 2206Downloaded: 2262 file(s) [attempted 2262/8915 = 25%, 851 KB/s], Decompressed: 2222Downloaded: 2265 file(s) [attempted 2265/8915 = 25%, 174 KB/s], Decompressed: 2262Downloaded: 2317 file(s) [attempted 2317/8915 = 25%, 288 KB/s], Decompressed: 2314Downloaded: 2342 file(s) [attempted 2342/8915 = 26%, 354 KB/s], Decompressed: 2319Downloaded: 2373 file(s) [attempted 2373/8915 = 26%, 426 KB/s], Decompressed: 2369Downloaded: 2418 file(s) [attempted 2418/8915 = 27%, 297 KB/s], Decompressed: 2382Downloaded: 2427 file(s) [attempted 2427/8915 = 27%, 233 KB/s], Decompressed: 2425Downloaded: 2482 file(s) [attempted 2482/8915 = 27%, 76 KB/s], Decompressed: 2475Downloaded: 2531 file(s) [attempted 2531/8915 = 28%, 970 KB/s], Decompressed: 2520Downloaded: 2534 file(s) [attempted 2534/8915 = 28%, 312 KB/s], Decompressed: 2531Downloaded: 2592 file(s) [attempted 2592/8915 = 29%, 121 KB/s], Decompressed: 2567Downloaded: 2595 file(s) [attempted 2595/8915 = 29%, 277 KB/s], Decompressed: 2586Downloaded: 2655 file(s) [attempted 2655/8915 = 29%, 193 KB/s], Decompressed: 2601Downloaded: 2656 file(s) [attempted 2656/8915 = 29%, 1394 KB/s], Decompressed: 2636Downloaded: 2701 file(s) [attempted 2701/8915 = 30%, 64 KB/s], Decompressed: 2660Downloaded: 2708 file(s) [attempted 2708/8915 = 30%, 463 KB/s], Decompressed: 2685Downloaded: 2760 file(s) [attempted 2760/8915 = 30%, 46 KB/s], Decompressed: 2744Downloaded: 2771 file(s) [attempted 2771/8915 = 31%, 258 KB/s], Decompressed: 2766Downloaded: 2823 file(s) [attempted 2823/8915 = 31%, 565 KB/s], Decompressed: 2794Downloaded: 2834 file(s) [attempted 2834/8915 = 31%, 33 KB/s], Decompressed: 2825Downloaded: 2889 file(s) [attempted 2889/8915 = 32%, 161 KB/s], Decompressed: 2884Downloaded: 2936 file(s) [attempted 2936/8915 = 32%, 557 KB/s], Decompressed: 2929Downloaded: 2943 file(s) [attempted 2943/8915 = 33%, 93 KB/s], Decompressed: 2938Downloaded: 2979 file(s) [attempted 2979/8915 = 33%, 559 KB/s], Decompressed: 2950Downloaded: 3006 file(s) [attempted 3006/8915 = 33%, 488 KB/s], Decompressed: 3002Downloaded: 3040 file(s) [attempted 3040/8915 = 34%, 20 KB/s], Decompressed: 3026Downloaded: 3065 file(s) [attempted 3065/8915 = 34%, 485 KB/s], Decompressed: 3049Downloaded: 3092 file(s) [attempted 3092/8915 = 34%, 30 KB/s], Decompressed: 3081Downloaded: 3101 file(s) [attempted 3101/8915 = 34%, 97 KB/s], Decompressed: 3094Downloaded: 3142 file(s) [attempted 3142/8915 = 35%, 597 KB/s], Decompressed: 3117Downloaded: 3154 file(s) [attempted 3154/8915 = 35%, 121 KB/s], Decompressed: 3135Downloaded: 3158 file(s) [attempted 3158/8915 = 35%, 303 KB/s], Decompressed: 3155Downloaded: 3210 file(s) [attempted 3210/8915 = 36%, 375 KB/s], Decompressed: 3198Downloaded: 3266 file(s) [attempted 3266/8915 = 36%, 237 KB/s], Decompressed: 3262Downloaded: 3318 file(s) [attempted 3318/8915 = 37%, 385 KB/s], Decompressed: 3273Downloaded: 3327 file(s) [attempted 3327/8915 = 37%, 706 KB/s], Decompressed: 3323Downloaded: 3384 file(s) [attempted 3384/8915 = 37%, 1704 KB/s], Decompressed: 3338Downloaded: 3390 file(s) [attempted 3390/8915 = 38%, 58 KB/s], Decompressed: 3379Downloaded: 3438 file(s) [attempted 3438/8915 = 38%, 52 KB/s], Decompressed: 3420Downloaded: 3449 file(s) [attempted 3449/8915 = 38%, 220 KB/s], Decompressed: 3445Downloaded: 3494 file(s) [attempted 3494/8915 = 39%, 133 KB/s], Decompressed: 3485Downloaded: 3504 file(s) [attempted 3504/8915 = 39%, 134 KB/s], Decompressed: 3501Downloaded: 3558 file(s) [attempted 3558/8915 = 39%, 574 KB/s], Decompressed: 3553Downloaded: 3619 file(s) [attempted 3619/8915 = 40%, 237 KB/s], Decompressed: 3614Downloaded: 3630 file(s) [attempted 3630/8915 = 40%, 231 KB/s], Decompressed: 3628Downloaded: 3666 file(s) [attempted 3666/8915 = 41%, 94 KB/s], Decompressed: 3646Downloaded: 3673 file(s) [attempted 3673/8915 = 41%, 380 KB/s], Decompressed: 3671Downloaded: 3718 file(s) [attempted 3718/8915 = 41%, 37 KB/s], Decompressed: 3682Downloaded: 3730 file(s) [attempted 3730/8915 = 41%, 775 KB/s], Decompressed: 3718Downloaded: 3752 file(s) [attempted 3752/8915 = 42%, 12 KB/s], Decompressed: 3734Downloaded: 3784 file(s) [attempted 3784/8915 = 42%, 69 KB/s], Decompressed: 3782Downloaded: 3838 file(s) [attempted 3838/8915 = 43%, 240 KB/s], Decompressed: 3834Downloaded: 3888 file(s) [attempted 3888/8915 = 43%, 731 KB/s], Decompressed: 3861Downloaded: 3895 file(s) [attempted 3895/8915 = 43%, 301 KB/s], Decompressed: 3888Downloaded: 3953 file(s) [attempted 3953/8915 = 44%, 412 KB/s], Decompressed: 3947Downloaded: 3962 file(s) [attempted 3962/8915 = 44%, 40 KB/s], Decompressed: 3958Downloaded: 4014 file(s) [attempted 4014/8915 = 45%, 76 KB/s], Decompressed: 4012Downloaded: 4069 file(s) [attempted 4069/8915 = 45%, 699 KB/s], Decompressed: 4062Downloaded: 4121 file(s) [attempted 4121/8915 = 46%, 124 KB/s], Decompressed: 4080Downloaded: 4123 file(s) [attempted 4123/8915 = 46%, 951 KB/s], Decompressed: 4121Downloaded: 4177 file(s) [attempted 4177/8915 = 46%, 330 KB/s], Decompressed: 4173Downloaded: 4227 file(s) [attempted 4227/8915 = 47%, 24 KB/s], Decompressed: 4198Downloaded: 4229 file(s) [attempted 4229/8915 = 47%, 212 KB/s], Decompressed: 4227Downloaded: 4279 file(s) [attempted 4279/8915 = 47%, 952 KB/s], Decompressed: 4272Downloaded: 4331 file(s) [attempted 4331/8915 = 48%, 499 KB/s], Decompressed: 4279Downloaded: 4360 file(s) [attempted 4360/8915 = 48%, 225 KB/s], Decompressed: 4336Downloaded: 4365 file(s) [attempted 4365/8915 = 48%, 47 KB/s], Decompressed: 4360Downloaded: 4417 file(s) [attempted 4417/8915 = 49%, 558 KB/s], Decompressed: 4381Downloaded: 4435 file(s) [attempted 4435/8915 = 49%, 405 KB/s], Decompressed: 4424Downloaded: 4487 file(s) [attempted 4487/8915 = 50%, 860 KB/s], Decompressed: 4485Downloaded: 4541 file(s) [attempted 4541/8915 = 50%, 399 KB/s], Decompressed: 4537Downloaded: 4591 file(s) [attempted 4591/8915 = 51%, 1033 KB/s], Decompressed: 4550Downloaded: 4605 file(s) [attempted 4605/8915 = 51%, 49 KB/s], Decompressed: 4602Downloaded: 4659 file(s) [attempted 4659/8915 = 52%, 246 KB/s], Decompressed: 4654Downloaded: 4709 file(s) [attempted 4709/8915 = 52%, 44 KB/s], Decompressed: 4668Downloaded: 4763 file(s) [attempted 4763/8915 = 53%, 483 KB/s], Decompressed: 4668Downloaded: 4772 file(s) [attempted 4772/8915 = 53%, 416 KB/s], Decompressed: 4765Downloaded: 4795 file(s) [attempted 4795/8915 = 53%, 22 KB/s], Decompressed: 4781Downloaded: 4833 file(s) [attempted 4833/8915 = 54%, 238 KB/s], Decompressed: 4824Downloaded: 4849 file(s) [attempted 4849/8915 = 54%, 170 KB/s], Decompressed: 4847Downloaded: 4880 file(s) [attempted 4880/8915 = 54%, 25 KB/s], Decompressed: 4874Downloaded: 4921 file(s) [attempted 4921/8915 = 55%, 44 KB/s], Decompressed: 4880Downloaded: 4932 file(s) [attempted 4932/8915 = 55%, 78 KB/s], Decompressed: 4926Downloaded: 4948 file(s) [attempted 4948/8915 = 55%, 75 KB/s], Decompressed: 4946Downloaded: 4994 file(s) [attempted 4994/8915 = 56%, 150 KB/s], Decompressed: 4978Downloaded: 5021 file(s) [attempted 5021/8915 = 56%, 335 KB/s], Decompressed: 5018Downloaded: 5036 file(s) [attempted 5036/8915 = 56%, 52 KB/s], Decompressed: 5032Downloaded: 5093 file(s) [attempted 5093/8915 = 57%, 198 KB/s], Decompressed: 5070Downloaded: 5118 file(s) [attempted 5118/8915 = 57%, 44 KB/s], Decompressed: 5116Downloaded: 5156 file(s) [attempted 5156/8915 = 57%, 473 KB/s], Decompressed: 5154Downloaded: 5192 file(s) [attempted 5192/8915 = 58%, 569 KB/s], Decompressed: 5181Downloaded: 5222 file(s) [attempted 5222/8915 = 58%, 517 KB/s], Decompressed: 5192Downloaded: 5263 file(s) [attempted 5263/8915 = 59%, 993 KB/s], Decompressed: 5244Downloaded: 5269 file(s) [attempted 5269/8915 = 59%, 51 KB/s], Decompressed: 5263Downloaded: 5321 file(s) [attempted 5321/8915 = 59%, 347 KB/s], Decompressed: 5276Downloaded: 5324 file(s) [attempted 5324/8915 = 59%, 380 KB/s], Decompressed: 5321Downloaded: 5371 file(s) [attempted 5371/8915 = 60%, 519 KB/s], Decompressed: 5367Downloaded: 5380 file(s) [attempted 5380/8915 = 60%, 73 KB/s], Decompressed: 5371Downloaded: 5412 file(s) [attempted 5412/8915 = 60%, 40 KB/s], Decompressed: 5382Downloaded: 5439 file(s) [attempted 5439/8915 = 61%, 182 KB/s], Decompressed: 5431Downloaded: 5448 file(s) [attempted 5448/8915 = 61%, 200 KB/s], Decompressed: 5443Downloaded: 5500 file(s) [attempted 5500/8915 = 61%, 1659 KB/s], Decompressed: 5498Downloaded: 5547 file(s) [attempted 5547/8915 = 62%, 428 KB/s], Decompressed: 5504Downloaded: 5559 file(s) [attempted 5559/8915 = 62%, 44 KB/s], Decompressed: 5552Downloaded: 5575 file(s) [attempted 5575/8915 = 62%, 275 KB/s], Decompressed: 5572Downloaded: 5606 file(s) [attempted 5606/8915 = 62%, 138 KB/s], Decompressed: 5599Downloaded: 5620 file(s) [attempted 5620/8915 = 63%, 74 KB/s], Decompressed: 5615Downloaded: 5670 file(s) [attempted 5670/8915 = 63%, 2167 KB/s], Decompressed: 5663Downloaded: 5674 file(s) [attempted 5674/8915 = 63%, 181 KB/s], Decompressed: 5670Downloaded: 5724 file(s) [attempted 5724/8915 = 64%, 336 KB/s], Decompressed: 5681Downloaded: 5776 file(s) [attempted 5776/8915 = 64%, 814 KB/s], Decompressed: 5724Downloaded: 5801 file(s) [attempted 5801/8915 = 65%, 263 KB/s], Decompressed: 5776Downloaded: 5832 file(s) [attempted 5832/8915 = 65%, 549 KB/s], Decompressed: 5828Downloaded: 5837 file(s) [attempted 5837/8915 = 65%, 361 KB/s], Decompressed: 5835Downloaded: 5841 file(s) [attempted 5841/8915 = 65%, 40 KB/s], Decompressed: 5837Downloaded: 5880 file(s) [attempted 5880/8915 = 65%, 19 KB/s], Decompressed: 5857Downloaded: 5891 file(s) [attempted 5891/8915 = 66%, 140 KB/s], Decompressed: 5873Downloaded: 5893 file(s) [attempted 5893/8915 = 66%, 84 KB/s], Decompressed: 5891Downloaded: 5934 file(s) [attempted 5934/8915 = 66%, 64 KB/s], Decompressed: 5905Downloaded: 5950 file(s) [attempted 5950/8915 = 66%, 487 KB/s], Decompressed: 5945Downloaded: 5961 file(s) [attempted 5961/8915 = 66%, 516 KB/s], Decompressed: 5954Downloaded: 5977 file(s) [attempted 5977/8915 = 67%, 68 KB/s], Decompressed: 5975Downloaded: 6002 file(s) [attempted 6002/8915 = 67%, 376 KB/s], Decompressed: 5988Downloaded: 6015 file(s) [attempted 6015/8915 = 67%, 133 KB/s], Decompressed: 6009Downloaded: 6029 file(s) [attempted 6029/8915 = 67%, 197 KB/s], Decompressed: 6027Downloaded: 6049 file(s) [attempted 6049/8915 = 67%, 349 KB/s], Decompressed: 6040Downloaded: 6079 file(s) [attempted 6079/8915 = 68%, 183 KB/s], Decompressed: 6074Downloaded: 6104 file(s) [attempted 6104/8915 = 68%, 186 KB/s], Decompressed: 6097Downloaded: 6151 file(s) [attempted 6151/8915 = 68%, 118 KB/s], Decompressed: 6126Downloaded: 6165 file(s) [attempted 6165/8915 = 69%, 89 KB/s], Decompressed: 6162Downloaded: 6185 file(s) [attempted 6185/8915 = 69%, 37 KB/s], Decompressed: 6169Downloaded: 6219 file(s) [attempted 6219/8915 = 69%, 41 KB/s], Decompressed: 6217Downloaded: 6228 file(s) [attempted 6228/8915 = 69%, 31 KB/s], Decompressed: 6221Downloaded: 6239 file(s) [attempted 6239/8915 = 69%, 21 KB/s], Decompressed: 6233Downloaded: 6280 file(s) [attempted 6280/8915 = 70%, 49 KB/s], Decompressed: 6271Downloaded: 6289 file(s) [attempted 6289/8915 = 70%, 198 KB/s], Decompressed: 6287Downloaded: 6309 file(s) [attempted 6309/8915 = 70%, 145 KB/s], Decompressed: 6307Downloaded: 6334 file(s) [attempted 6334/8915 = 71%, 247 KB/s], Decompressed: 6332Downloaded: 6355 file(s) [attempted 6355/8915 = 71%, 35 KB/s], Decompressed: 6350Downloaded: 6382 file(s) [attempted 6382/8915 = 71%, 41 KB/s], Decompressed: 6370Downloaded: 6398 file(s) [attempted 6398/8915 = 71%, 82 KB/s], Decompressed: 6391Downloaded: 6432 file(s) [attempted 6432/8915 = 72%, 22 KB/s], Decompressed: 6422Downloaded: 6436 file(s) [attempted 6436/8915 = 72%, 36 KB/s], Decompressed: 6432Downloaded: 6456 file(s) [attempted 6456/8915 = 72%, 175 KB/s], Decompressed: 6452Downloaded: 6488 file(s) [attempted 6488/8915 = 72%, 33 KB/s], Decompressed: 6484Downloaded: 6515 file(s) [attempted 6515/8915 = 73%, 449 KB/s], Decompressed: 6513Downloaded: 6529 file(s) [attempted 6529/8915 = 73%, 211 KB/s], Decompressed: 6524Downloaded: 6542 file(s) [attempted 6542/8915 = 73%, 90 KB/s], Decompressed: 6533Downloaded: 6563 file(s) [attempted 6563/8915 = 73%, 45 KB/s], Decompressed: 6551Downloaded: 6576 file(s) [attempted 6576/8915 = 73%, 50 KB/s], Decompressed: 6563Downloaded: 6594 file(s) [attempted 6594/8915 = 73%, 187 KB/s], Decompressed: 6592Downloaded: 6624 file(s) [attempted 6624/8915 = 74%, 81 KB/s], Decompressed: 6610Downloaded: 6637 file(s) [attempted 6637/8915 = 74%, 35 KB/s], Decompressed: 6628Downloaded: 6644 file(s) [attempted 6644/8915 = 74%, 57 KB/s], Decompressed: 6642Downloaded: 6655 file(s) [attempted 6655/8915 = 74%, 146 KB/s], Decompressed: 6653Downloaded: 6692 file(s) [attempted 6692/8915 = 75%, 260 KB/s], Decompressed: 6676Downloaded: 6701 file(s) [attempted 6701/8915 = 75%, 444 KB/s], Decompressed: 6698Downloaded: 6712 file(s) [attempted 6712/8915 = 75%, 355 KB/s], Decompressed: 6710Downloaded: 6757 file(s) [attempted 6757/8915 = 75%, 300 KB/s], Decompressed: 6737Downloaded: 6762 file(s) [attempted 6762/8915 = 75%, 146 KB/s], Decompressed: 6753Downloaded: 6771 file(s) [attempted 6771/8915 = 75%, 127 KB/s], Decompressed: 6766Downloaded: 6789 file(s) [attempted 6789/8915 = 76%, 23 KB/s], Decompressed: 6773Downloaded: 6811 file(s) [attempted 6811/8915 = 76%, 47 KB/s], Decompressed: 6796Downloaded: 6854 file(s) [attempted 6854/8915 = 76%, 151 KB/s], Decompressed: 6814Downloaded: 6858 file(s) [attempted 6858/8915 = 76%, 210 KB/s], Decompressed: 6848Downloaded: 6906 file(s) [attempted 6906/8915 = 77%, 468 KB/s], Decompressed: 6886Downloaded: 6931 file(s) [attempted 6931/8915 = 77%, 60 KB/s], Decompressed: 6915Downloaded: 6963 file(s) [attempted 6963/8915 = 78%, 143 KB/s], Decompressed: 6958Downloaded: 6972 file(s) [attempted 6972/8915 = 78%, 186 KB/s], Decompressed: 6970Downloaded: 7022 file(s) [attempted 7022/8915 = 78%, 854 KB/s], Decompressed: 7013Downloaded: 7074 file(s) [attempted 7074/8915 = 79%, 323 KB/s], Decompressed: 7071Downloaded: 7128 file(s) [attempted 7128/8915 = 79%, 249 KB/s], Decompressed: 7099Downloaded: 7130 file(s) [attempted 7130/8915 = 79%, 486 KB/s], Decompressed: 7123Downloaded: 7184 file(s) [attempted 7184/8915 = 80%, 114 KB/s], Decompressed: 7180Downloaded: 7236 file(s) [attempted 7236/8915 = 81%, 604 KB/s], Decompressed: 7202Downloaded: 7288 file(s) [attempted 7288/8915 = 81%, 278 KB/s], Decompressed: 7236Downloaded: 7345 file(s) [attempted 7345/8915 = 82%, 1201 KB/s], Decompressed: 7288Downloaded: 7399 file(s) [attempted 7399/8915 = 82%, 700 KB/s], Decompressed: 7395Downloaded: 7451 file(s) [attempted 7451/8915 = 83%, 381 KB/s], Decompressed: 7435Downloaded: 7506 file(s) [attempted 7506/8915 = 84%, 280 KB/s], Decompressed: 7465Downloaded: 7515 file(s) [attempted 7515/8915 = 84%, 125 KB/s], Decompressed: 7512Downloaded: 7517 file(s) [attempted 7517/8915 = 84%, 65 KB/s], Decompressed: 7515Downloaded: 7571 file(s) [attempted 7571/8915 = 84%, 731 KB/s], Decompressed: 7524Downloaded: 7582 file(s) [attempted 7582/8915 = 85%, 79 KB/s], Decompressed: 7576Downloaded: 7621 file(s) [attempted 7621/8915 = 85%, 160 KB/s], Decompressed: 7591Downloaded: 7632 file(s) [attempted 7632/8915 = 85%, 632 KB/s], Decompressed: 7625Downloaded: 7684 file(s) [attempted 7684/8915 = 86%, 410 KB/s], Decompressed: 7639Downloaded: 7686 file(s) [attempted 7686/8915 = 86%, 450 KB/s], Decompressed: 7684Downloaded: 7743 file(s) [attempted 7743/8915 = 86%, 73 KB/s], Decompressed: 7738Downloaded: 7769 file(s) [attempted 7769/8915 = 87%, 57 KB/s], Decompressed: 7747Downloaded: 7797 file(s) [attempted 7797/8915 = 87%, 163 KB/s], Decompressed: 7795Downloaded: 7815 file(s) [attempted 7815/8915 = 87%, 119 KB/s], Decompressed: 7799Downloaded: 7849 file(s) [attempted 7849/8915 = 88%, 699 KB/s], Decompressed: 7815Downloaded: 7851 file(s) [attempted 7851/8915 = 88%, 104 KB/s], Decompressed: 7849Downloaded: 7901 file(s) [attempted 7901/8915 = 88%, 307 KB/s], Decompressed: 7890Downloaded: 7933 file(s) [attempted 7933/8915 = 88%, 193 KB/s], Decompressed: 7928Downloaded: 7944 file(s) [attempted 7944/8915 = 89%, 59 KB/s], Decompressed: 7937Downloaded: 7996 file(s) [attempted 7996/8915 = 89%, 264 KB/s], Decompressed: 7964Downloaded: 8030 file(s) [attempted 8030/8915 = 90%, 41 KB/s], Decompressed: 8028Downloaded: 8039 file(s) [attempted 8039/8915 = 90%, 59 KB/s], Decompressed: 8035Downloaded: 8093 file(s) [attempted 8093/8915 = 90%, 306 KB/s], Decompressed: 8046Downloaded: 8096 file(s) [attempted 8096/8915 = 90%, 212 KB/s], Decompressed: 8082Downloaded: 8143 file(s) [attempted 8143/8915 = 91%, 281 KB/s], Decompressed: 8118Downloaded: 8197 file(s) [attempted 8197/8915 = 91%, 985 KB/s], Decompressed: 8193Downloaded: 8247 file(s) [attempted 8247/8915 = 92%, 49 KB/s], Decompressed: 8204Downloaded: 8272 file(s) [attempted 8272/8915 = 92%, 60 KB/s], Decompressed: 8249Downloaded: 8301 file(s) [attempted 8301/8915 = 93%, 177 KB/s], Decompressed: 8297Downloaded: 8351 file(s) [attempted 8351/8915 = 93%, 41 KB/s], Decompressed: 8342Downloaded: 8362 file(s) [attempted 8362/8915 = 93%, 62 KB/s], Decompressed: 8360Downloaded: 8405 file(s) [attempted 8405/8915 = 94%, 101 KB/s], Decompressed: 8362Downloaded: 8417 file(s) [attempted 8417/8915 = 94%, 195 KB/s], Decompressed: 8392Downloaded: 8428 file(s) [attempted 8428/8915 = 94%, 11 KB/s], Decompressed: 8426Downloaded: 8448 file(s) [attempted 8448/8915 = 94%, 60 KB/s], Decompressed: 8433Downloaded: 8460 file(s) [attempted 8460/8915 = 94%, 41 KB/s], Decompressed: 8457Downloaded: 8471 file(s) [attempted 8471/8915 = 95%, 120 KB/s], Decompressed: 8469Downloaded: 8516 file(s) [attempted 8516/8915 = 95%, 152 KB/s], Decompressed: 8498Downloaded: 8539 file(s) [attempted 8539/8915 = 95%, 46 KB/s], Decompressed: 8527Downloaded: 8557 file(s) [attempted 8557/8915 = 95%, 104 KB/s], Decompressed: 8548Downloaded: 8582 file(s) [attempted 8582/8915 = 96%, 145 KB/s], Decompressed: 8559Downloaded: 8618 file(s) [attempted 8618/8915 = 96%, 285 KB/s], Decompressed: 8611Downloaded: 8654 file(s) [attempted 8654/8915 = 97%, 199 KB/s], Decompressed: 8647Downloaded: 8670 file(s) [attempted 8670/8915 = 97%, 572 KB/s], Decompressed: 8654Downloaded: 8677 file(s) [attempted 8677/8915 = 97%, 86 KB/s], Decompressed: 8672Downloaded: 8722 file(s) [attempted 8722/8915 = 97%, 470 KB/s], Decompressed: 8706Downloaded: 8726 file(s) [attempted 8726/8915 = 97%, 120 KB/s], Decompressed: 8720Downloaded: 8778 file(s) [attempted 8778/8915 = 98%, 118 KB/s], Decompressed: 8745Downloaded: 8830 file(s) [attempted 8830/8915 = 99%, 40 KB/s], Decompressed: 8778Downloaded: 8882 file(s) [attempted 8882/8915 = 99%, 775 KB/s], Decompressed: 8830Downloaded: 8915 file(s) [attempted 8915/8915 = 100%, 775 KB/s], Decompressed: 8830
+Decompressed 8915 file(s)
+Decompressing 8915 file(s)
+Decompressed in 13139 ms
+Completed successfully!
+=== RHHeight100 build start 2026-12-13T18:58:51-05:00 OUT=<engine-checkout>/experiments/EF-COMPAT-001/environments/zero-native/rh100-out LEAN=<elan>/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean
+== Zeta23.Defs 23:58:51
+== ok Zeta23.Defs (6s)
+== Zeta23.Defs.Counting 23:58:57
+== ok Zeta23.Defs.Counting (3s)
+== Zeta23.Hypotheses 23:59:00
+== ok Zeta23.Hypotheses (2s)
+== Zeta23.Statement 23:59:02
+Zeta23/Statement.lean:152:30: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.Statement (2s)
+== Zeta23.Statement.Seam 23:59:04
+Zeta23/Statement/Seam.lean:63:13: warning: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.toNat_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+== ok Zeta23.Statement.Seam (3s)
+== Zeta23.ZetaReflect 23:59:07
+Zeta23/ZetaReflect.lean:95:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.ZetaReflect (2s)
+== Zeta23.Statement.SeamClosed 23:59:09
+== ok Zeta23.Statement.SeamClosed (2s)
+== RHHeight.Statement 23:59:11
+== ok RHHeight.Statement (1s)
+== RHHeight.Skeleton 23:59:12
+== ok RHHeight.Skeleton (3s)
+== RHHeight 23:59:15
+== ok RHHeight (1s)
+== check CheckAxioms.lean 23:59:16
+RHHeight.rhHeight50_of_pieces : RHHeight.GammaIncrement →
+  RHHeight.HorizontalLegs → RHHeight.ExactArgument → RHHeight.LowHeight → RHHeight.TenZerosOnLine → RHHeight.RHHeight50
+'RHHeight.toNat_analyticOrderAt_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.mem_stripZerosUpTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rhUpToHeight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.RHUpToHeight.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.RHHeight100.toRHHeight50' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.count_eq_ten_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.mem_and_simple_of_Ncount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.on_line_and_simple_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rhUpToHeight52_of_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rhHeight50_of_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.zeroCount50_of_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ZetaLean.Rigor 23:59:18
+== ok ZetaLean.Rigor (9s)
+== ZetaLean.IntervalExp 23:59:27
+== ok ZetaLean.IntervalExp (5s)
+== ZetaLean.IntervalCExp 23:59:32
+ZetaLean/IntervalCExp.lean:411:60: warning: Variable name `hnL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hnL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== ok ZetaLean.IntervalCExp (7s)
+== ZetaLean.HardyZ 23:59:39
+ZetaLean/HardyZ.lean:120:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+== ok ZetaLean.HardyZ (2s)
+== HardyFirstZero.Spine 23:59:41
+== ok HardyFirstZero.Spine (1s)
+== HardyFirstZero.Phase 23:59:42
+== ok HardyFirstZero.Phase (4s)
+== HardyFirstZero.EulerMaclaurin 23:59:46
+== ok HardyFirstZero.EulerMaclaurin (4s)
+== HardyFirstZero.BoxSupport 23:59:50
+== ok HardyFirstZero.BoxSupport (5s)
+== HardyFirstZero.Boxes 23:59:55
+== ok HardyFirstZero.Boxes (61s)
+== HardyFirstZero.FirstZero 00:00:56
+== ok HardyFirstZero.FirstZero (4s)
+== HardyTenZeros.PhaseShort 00:01:00
+== ok HardyTenZeros.PhaseShort (4s)
+== HardyTenZeros.TenSupport 00:01:04
+== ok HardyTenZeros.TenSupport (4s)
+== HardyTenZeros.Box2102 00:01:08
+== ok HardyTenZeros.Box2102 (27s)
+== HardyTenZeros.Box2501 00:01:35
+== ok HardyTenZeros.Box2501 (34s)
+== HardyTenZeros.Box3042 00:02:09
+== ok HardyTenZeros.Box3042 (35s)
+== HardyTenZeros.Box3293 00:02:44
+== ok HardyTenZeros.Box3293 (39s)
+== HardyTenZeros.Box3758 00:03:23
+== ok HardyTenZeros.Box3758 (41s)
+== HardyTenZeros.Box4091 00:04:04
+== ok HardyTenZeros.Box4091 (55s)
+== HardyTenZeros.Box4332 00:04:59
+== ok HardyTenZeros.Box4332 (45s)
+== HardyTenZeros.Box4800 00:05:44
+== ok HardyTenZeros.Box4800 (52s)
+== HardyTenZeros.Box4977 00:06:37
+== ok HardyTenZeros.Box4977 (58s)
+== HardyTenZeros.TenZeros 00:07:35
+== ok HardyTenZeros.TenZeros (9s)
+== RHHeight.Assembly 00:07:44
+== ok RHHeight.Assembly (3s)
+== check CheckAssembly.lean 00:07:47
+RHHeight.rhHeight50_of_four : RHHeight.GammaIncrement →
+  RHHeight.HorizontalLegs → RHHeight.ExactArgument → RHHeight.LowHeight → RHHeight.RHHeight50
+'RHHeight.tenZerosOnLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rhHeight50_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.zeroCount50_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Zeta23.GammaFacts 00:07:50
+== ok Zeta23.GammaFacts (1s)
+== Zeta23.GammaFacts.Series 00:07:51
+== ok Zeta23.GammaFacts.Series (3s)
+== Zeta23.Analytic.Stirling 00:07:54
+== ok Zeta23.Analytic.Stirling (3s)
+== Zeta23.GammaFacts.Mu 00:07:57
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+== ok Zeta23.GammaFacts.Mu (4s)
+== Zeta23.GammaFacts.StirlingVert 00:08:01
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+== ok Zeta23.GammaFacts.StirlingVert (6s)
+== RHHeight.GammaIncrement 00:08:07
+== ok RHHeight.GammaIncrement (5s)
+== check RHHeight/CheckGammaIncrement.lean 00:08:12
+RHHeight.gamma_increment : 92 / 10 ≤ ∫ (t : ℝ) in 3..52, Zeta23.mu t ∧ ∫ (t : ℝ) in 3..52, Zeta23.mu t ≤ 109 / 10
+@RHHeight.GammaSide.abs_integral_mu_sub_le : ∀ {T₁ T₂ : ℝ},
+  1 ≤ T₁ →
+    T₁ ≤ T₂ →
+      |(∫ (t : ℝ) in T₁..T₂, Zeta23.mu t) - (RHHeight.GammaSide.muPrim T₂ - RHHeight.GammaSide.muPrim T₁)| ≤
+        6 / Real.pi * (1 / T₁ - 1 / T₂)
+'RHHeight.GammaSide.abs_mu_sub_muMain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.hasDerivAt_muPrim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.continuous_muMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.hasDerivAt_six_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.abs_integral_mu_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.log_one_sub_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.log_10817_div_16_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.log_37_div_16_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.pi_gt_6283_div_2000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.pi_lt_3927_div_1250' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.log_pi_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.two_pi_mul_muPrim_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.gamma_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.gamma_increment_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RHHeight.LegSupport 00:08:14
+== ok RHHeight.LegSupport (7s)
+== RHHeight.LegsBottom 00:08:21
+== ok RHHeight.LegsBottom (6s)
+== RHHeight.LegsTop1 00:08:27
+== ok RHHeight.LegsTop1 (22s)
+== RHHeight.LegsTop2 00:08:49
+== ok RHHeight.LegsTop2 (18s)
+== RHHeight.LegsArg 00:09:07
+== ok RHHeight.LegsArg (20s)
+== RHHeight.HorizontalLegs 00:09:27
+== ok RHHeight.HorizontalLegs (4s)
+== check RHHeight/CheckHorizontalLegs.lean 00:09:31
+RHHeight.horizontal_legs : (∀ σ ∈ Set.Icc (1 / 2) 2, 0 < (riemannZeta (↑σ + 3 * I)).re) ∧
+  (∀ σ ∈ Set.Icc (1 / 2) 2, 0 < (riemannZeta (↑σ + 52 * I)).re) ∧
+    -(1 / 5) ≤ (riemannZeta (1 / 2 + 3 * I)).arg ∧
+      (riemannZeta (1 / 2 + 3 * I)).arg ≤ 0 ∧
+        -(1 / 3) ≤ (riemannZeta (1 / 2 + 52 * I)).arg ∧ (riemannZeta (1 / 2 + 52 * I)).arg ≤ 0
+@RHHeight.Legs.re_pos_of_segment : ∀ {a b y : ℚ},
+  0 < a →
+    0 < y →
+      ∀ {N : ℕ},
+        2 ≤ N →
+          N < 64 →
+            ∀ {T : ℕ → ZetaLean.ComplexInterval},
+              (∀ m < N + 1, (T m).contains (↑m ^ (-RHHeight.Legs.ptQ a y))) →
+                ∀ {P : ℚ},
+                  0 ≤ P →
+                    RHHeight.Legs.q4G b y ≤ P ^ 2 →
+                      0 < RHHeight.Legs.segSlack T N a b y P →
+                        ∀ (σ : ℝ), ↑a ≤ σ → σ ≤ ↑b → 0 < (riemannZeta (↑σ + ↑y * I)).re
+'RHHeight.horizontal_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.horizontalLegs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.re_zeta_pos_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.re_zeta_pos_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.arg_zeta_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.arg_zeta_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.cBoxG_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.mainBoxG_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_le_normUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.log_le_logTab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_cpow_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_cN_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_cN_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_mainTerm_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_zeta_sub_mainTerm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.re_pos_of_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.zeta_mem_pointBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.arg_mem_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H3S1.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H3S2.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H3S3.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S1.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S2.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S3.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S4.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S5.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S6.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.Arg3.arg_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.Arg52.arg_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Zeta23.RvM.Defs 00:09:34
+== ok Zeta23.RvM.Defs (2s)
+== Zeta23.Prelude.InstancePriorities 00:09:36
+== ok Zeta23.Prelude.InstancePriorities (1s)
+== Zeta23.FromPNTPlus.StrongPNTPrefix 00:09:37
+Zeta23/FromPNTPlus/StrongPNTPrefix.lean:65:71: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/StrongPNTPrefix.lean:206:9: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+Zeta23/FromPNTPlus/StrongPNTPrefix.lean:280:14: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Zeta23/FromPNTPlus/StrongPNTPrefix.lean:288:14: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Zeta23/FromPNTPlus/StrongPNTPrefix.lean:347:10: warning: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+
+Hint: Replace the deprecated name:
+  n̵o̵t̵M̵e̵m̵_̵s̵e̵t̵O̵f̵_̵i̵f̵f̵n̲o̲t̲M̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲i̲f̲f̲
+Zeta23/FromPNTPlus/StrongPNTPrefix.lean:372:48: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/StrongPNTPrefix.lean:394:10: warning: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+
+Hint: Replace the deprecated name:
+  n̵o̵t̵M̵e̵m̵_̵s̵e̵t̵O̵f̵_̵i̵f̵f̵n̲o̲t̲M̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲i̲f̲f̲
+Zeta23/FromPNTPlus/StrongPNTPrefix.lean:436:48: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.FromPNTPlus.StrongPNTPrefix (3s)
+== Zeta23.FromPNTPlus.Auxiliary 00:09:40
+== ok Zeta23.FromPNTPlus.Auxiliary (1s)
+== Zeta23.FromPNTPlus.Sobolev 00:09:41
+== ok Zeta23.FromPNTPlus.Sobolev (4s)
+== Zeta23.FromPNTPlus.Fourier 00:09:45
+Zeta23/FromPNTPlus/Fourier.lean:33:94: warning: This simp argument is unused:
+  Circle.norm_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+== ok Zeta23.FromPNTPlus.Fourier (2s)
+== Zeta23.FromPNTPlus.Mathlib.Analysis.SpecialFunctions.Log.Basic 00:09:47
+== ok Zeta23.FromPNTPlus.Mathlib.Analysis.SpecialFunctions.Log.Basic (1s)
+== Zeta23.FromPNTPlus.Rectangle 00:09:48
+== ok Zeta23.FromPNTPlus.Rectangle (2s)
+== Zeta23.FromPNTPlus.Tactic.AdditiveCombination 00:09:50
+== ok Zeta23.FromPNTPlus.Tactic.AdditiveCombination (1s)
+== Zeta23.FromPNTPlus.ResidueCalcOnRectangles 00:09:51
+== ok Zeta23.FromPNTPlus.ResidueCalcOnRectangles (5s)
+== Zeta23.FromPNTPlus.EulerMaclaurin 00:09:56
+== ok Zeta23.FromPNTPlus.EulerMaclaurin (2s)
+== Zeta23.FromPNTPlus.ZetaBounds 00:09:58
+Zeta23/FromPNTPlus/ZetaBounds.lean:863:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:956:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1096:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1103:32: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1109:56: warning: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1119:56: warning: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1123:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1139:54: warning: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1161:22: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1173:15: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1173:59: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1189:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1839:19: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1841:45: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1844:28: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1848:28: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1904:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:1910:20: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:2095:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:2888:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/FromPNTPlus/ZetaBounds.lean:2944:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.FromPNTPlus.ZetaBounds (17s)
+== Zeta23.RvM.ZetaGrowth 00:10:15
+== ok Zeta23.RvM.ZetaGrowth (2s)
+== Zeta23.RvM.Halving 00:10:17
+Zeta23/RvM/Halving.lean:56:55: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/RvM/Halving.lean:66:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/RvM/Halving.lean:74:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.RvM.Halving (2s)
+== Zeta23.RvM.LocalCount 00:10:19
+== ok Zeta23.RvM.LocalCount (8s)
+== Zeta23.WeilEF.XiLogDeriv 00:10:27
+== ok Zeta23.WeilEF.XiLogDeriv (1s)
+== Zeta23.Analytic.RectangleLogDeriv 00:10:28
+== ok Zeta23.Analytic.RectangleLogDeriv (2s)
+== Zeta23.RvM.GammaSide 00:10:30
+== ok Zeta23.RvM.GammaSide (3s)
+== Zeta23.RvM.BacklundDefs 00:10:33
+== ok Zeta23.RvM.BacklundDefs (2s)
+== Zeta23.RvM.ReZeroCount 00:10:35
+Zeta23/RvM/ReZeroCount.lean:276:15: warning: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.toNat_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+== ok Zeta23.RvM.ReZeroCount (17s)
+== Zeta23.RvM.Backlund 00:10:52
+Zeta23/RvM/Backlund.lean:127:24: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+== ok Zeta23.RvM.Backlund (5s)
+== Zeta23.RvM.CountByIntegral 00:10:57
+== ok Zeta23.RvM.CountByIntegral (2s)
+== Zeta23.FromPNTPlus.ZetaConj 00:10:59
+== ok Zeta23.FromPNTPlus.ZetaConj (2s)
+== Zeta23.RvM.Fold 00:11:01
+== ok Zeta23.RvM.Fold (2s)
+== Zeta23.RvM.NcountWindow 00:11:03
+Zeta23/RvM/NcountWindow.lean:27:22: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.RvM.NcountWindow (2s)
+== Zeta23.RvM.MainTerm 00:11:05
+== ok Zeta23.RvM.MainTerm (11s)
+== RHHeight.ExactArgument 00:11:16
+== ok RHHeight.ExactArgument (3s)
+== check RHHeight/CheckExactArgument.lean 00:11:19
+RHHeight.exact_argument : ∀ (T₁ T₂ : ℝ),
+  1 ≤ T₁ →
+    T₁ < T₂ →
+      (∀ σ ∈ Set.Icc (1 / 2) 2, 0 < (riemannZeta (↑σ + ↑T₁ * I)).re) →
+        (∀ σ ∈ Set.Icc (1 / 2) 2, 0 < (riemannZeta (↑σ + ↑T₂ * I)).re) →
+          ↑(Zeta23.Ncount T₁ T₂) =
+            (∫ (t : ℝ) in T₁..T₂, Zeta23.mu t) +
+              ((riemannZeta (1 / 2 + ↑T₂ * I)).arg - (riemannZeta (1 / 2 + ↑T₁ * I)).arg) / Real.pi
+'RHHeight.goodHeight_of_re_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.integral_logDeriv_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.integral_logDeriv_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.halfContour_logDeriv_riemannZeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.im_halfContour_logDeriv_riemannZeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.exact_argument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.exact_argument_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RHHeight.LowHeight 00:11:21
+== ok RHHeight.LowHeight (7s)
+== check RHHeight/CheckLowHeight.lean 00:11:28
+RHHeight.low_height : RHHeight.LowHeight
+'RHHeight.norm_tail_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.norm_zeta_sub_main_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.riemannZeta_ne_zero_of_im_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.low_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RHHeight.Main 00:11:29
+== ok RHHeight.Main (4s)
+== check CheckMain.lean 00:11:33
+RHHeight.rh_height_fifty : RHHeight.RHHeight50
+RHHeight.zero_count_fifty : RHHeight.ZeroCountUpTo 50 10
+'RHHeight.ncount_three_fiftytwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rh_up_to_height_fiftytwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rh_height_fifty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.zero_count_fifty' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RHHeight100.Skeleton100 00:11:37
+== ok RHHeight100.Skeleton100 (2s)
+== RHHeight100.Support 00:11:39
+== ok RHHeight100.Support (5s)
+== RHHeight100.Box5297 00:11:44
+== ok RHHeight100.Box5297 (95s)
+== RHHeight100.Box5644 00:13:19
+== ok RHHeight100.Box5644 (68s)
+== RHHeight100.Box5934 00:14:27
+== ok RHHeight100.Box5934 (106s)
+== RHHeight100.Box6083 00:16:13
+=== c1 start 2026-12-13T19:18:24-05:00 dir=<engine-checkout>/sources/zeta-lab/lean target=RHHeight100
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 8915 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/8915 = 0%, 174 KB/s], Decompressed: 0Downloaded: 59 file(s) [attempted 59/8915 = 0%, 919 KB/s], Decompressed: 54Downloaded: 68 file(s) [attempted 68/8915 = 0%, 312 KB/s], Decompressed: 64Downloaded: 113 file(s) [attempted 113/8915 = 1%, 585 KB/s], Decompressed: 84Downloaded: 131 file(s) [attempted 131/8915 = 1%, 55 KB/s], Decompressed: 111Downloaded: 184 file(s) [attempted 184/8915 = 2%, 888 KB/s], Decompressed: 181Downloaded: 227 file(s) [attempted 227/8915 = 2%, 26 KB/s], Decompressed: 218Downloaded: 233 file(s) [attempted 233/8915 = 2%, 84 KB/s], Decompressed: 229Downloaded: 251 file(s) [attempted 251/8915 = 2%, 51 KB/s], Decompressed: 242Downloaded: 283 file(s) [attempted 283/8915 = 3%, 326 KB/s], Decompressed: 272Downloaded: 292 file(s) [attempted 292/8915 = 3%, 354 KB/s], Decompressed: 290Downloaded: 324 file(s) [attempted 324/8915 = 3%, 30 KB/s], Decompressed: 316Downloaded: 344 file(s) [attempted 344/8915 = 3%, 130 KB/s], Decompressed: 340Downloaded: 369 file(s) [attempted 369/8915 = 4%, 45 KB/s], Decompressed: 349Downloaded: 387 file(s) [attempted 387/8915 = 4%, 66 KB/s], Decompressed: 371Downloaded: 399 file(s) [attempted 399/8915 = 4%, 164 KB/s], Decompressed: 392Downloaded: 444 file(s) [attempted 444/8915 = 4%, 44 KB/s], Decompressed: 437Downloaded: 460 file(s) [attempted 460/8915 = 5%, 77 KB/s], Decompressed: 448Downloaded: 473 file(s) [attempted 473/8915 = 5%, 89 KB/s], Decompressed: 462Downloaded: 500 file(s) [attempted 500/8915 = 5%, 240 KB/s], Decompressed: 498Downloaded: 519 file(s) [attempted 519/8915 = 5%, 287 KB/s], Decompressed: 507Downloaded: 528 file(s) [attempted 528/8915 = 5%, 290 KB/s], Decompressed: 519Downloaded: 537 file(s) [attempted 537/8915 = 6%, 72 KB/s], Decompressed: 534Downloaded: 559 file(s) [attempted 559/8915 = 6%, 213 KB/s], Decompressed: 546Downloaded: 586 file(s) [attempted 586/8915 = 6%, 136 KB/s], Decompressed: 580Downloaded: 598 file(s) [attempted 598/8915 = 6%, 7 KB/s], Decompressed: 591Downloaded: 625 file(s) [attempted 625/8915 = 7%, 71 KB/s], Decompressed: 602Downloaded: 650 file(s) [attempted 650/8915 = 7%, 682 KB/s], Decompressed: 634Downloaded: 653 file(s) [attempted 653/8915 = 7%, 57 KB/s], Decompressed: 650Downloaded: 654 file(s) [attempted 654/8915 = 7%, 149 KB/s], Decompressed: 652Downloaded: 716 file(s) [attempted 716/8915 = 8%, 417 KB/s], Decompressed: 669Downloaded: 720 file(s) [attempted 720/8915 = 8%, 704 KB/s], Decompressed: 706Downloaded: 725 file(s) [attempted 725/8915 = 8%, 74 KB/s], Decompressed: 720Downloaded: 777 file(s) [attempted 777/8915 = 8%, 134 KB/s], Decompressed: 738Downloaded: 790 file(s) [attempted 790/8915 = 8%, 327 KB/s], Decompressed: 774Downloaded: 809 file(s) [attempted 809/8915 = 9%, 45 KB/s], Decompressed: 790Downloaded: 831 file(s) [attempted 831/8915 = 9%, 7 KB/s], Decompressed: 804Downloaded: 847 file(s) [attempted 847/8915 = 9%, 14 KB/s], Decompressed: 826Downloaded: 870 file(s) [attempted 870/8915 = 9%, 42 KB/s], Decompressed: 863Downloaded: 892 file(s) [attempted 892/8915 = 10%, 36 KB/s], Decompressed: 890Downloaded: 910 file(s) [attempted 910/8915 = 10%, 121 KB/s], Decompressed: 903Downloaded: 912 file(s) [attempted 912/8915 = 10%, 112 KB/s], Decompressed: 910Downloaded: 935 file(s) [attempted 935/8915 = 10%, 73 KB/s], Decompressed: 928Downloaded: 971 file(s) [attempted 971/8915 = 10%, 628 KB/s], Decompressed: 967Downloaded: 983 file(s) [attempted 983/8915 = 11%, 108 KB/s], Decompressed: 971Downloaded: 1032 file(s) [attempted 1032/8915 = 11%, 70 KB/s], Decompressed: 1005Downloaded: 1084 file(s) [attempted 1084/8915 = 12%, 230 KB/s], Decompressed: 1032Downloaded: 1148 file(s) [attempted 1148/8915 = 12%, 255 KB/s], Decompressed: 1084Downloaded: 1178 file(s) [attempted 1178/8915 = 13%, 111 KB/s], Decompressed: 1084Downloaded: 1220 file(s) [attempted 1220/8915 = 13%, 294 KB/s], Decompressed: 1148Downloaded: 1270 file(s) [attempted 1270/8915 = 14%, 1523 KB/s], Decompressed: 1204Downloaded: 1281 file(s) [attempted 1281/8915 = 14%, 172 KB/s], Decompressed: 1272Downloaded: 1335 file(s) [attempted 1335/8915 = 14%, 433 KB/s], Decompressed: 1333Downloaded: 1344 file(s) [attempted 1344/8915 = 15%, 151 KB/s], Decompressed: 1342Downloaded: 1396 file(s) [attempted 1396/8915 = 15%, 319 KB/s], Decompressed: 1373Downloaded: 1451 file(s) [attempted 1451/8915 = 16%, 573 KB/s], Decompressed: 1396Downloaded: 1496 file(s) [attempted 1496/8915 = 16%, 118 KB/s], Decompressed: 1451Downloaded: 1507 file(s) [attempted 1507/8915 = 16%, 253 KB/s], Decompressed: 1500Downloaded: 1512 file(s) [attempted 1512/8915 = 16%, 69 KB/s], Decompressed: 1507Downloaded: 1547 file(s) [attempted 1547/8915 = 17%, 33 KB/s], Decompressed: 1525Downloaded: 1573 file(s) [attempted 1573/8915 = 17%, 236 KB/s], Decompressed: 1561Downloaded: 1580 file(s) [attempted 1580/8915 = 17%, 116 KB/s], Decompressed: 1577Downloaded: 1623 file(s) [attempted 1623/8915 = 18%, 222 KB/s], Decompressed: 1607Downloaded: 1661 file(s) [attempted 1661/8915 = 18%, 624 KB/s], Decompressed: 1638Downloaded: 1699 file(s) [attempted 1699/8915 = 19%, 310 KB/s], Decompressed: 1679Downloaded: 1715 file(s) [attempted 1715/8915 = 19%, 80 KB/s], Decompressed: 1708Downloaded: 1751 file(s) [attempted 1751/8915 = 19%, 287 KB/s], Decompressed: 1733Downloaded: 1770 file(s) [attempted 1770/8915 = 19%, 2621 KB/s], Decompressed: 1751Downloaded: 1824 file(s) [attempted 1824/8915 = 20%, 820 KB/s], Decompressed: 1822Downloaded: 1878 file(s) [attempted 1878/8915 = 21%, 104 KB/s], Decompressed: 1847Downloaded: 1887 file(s) [attempted 1887/8915 = 21%, 39 KB/s], Decompressed: 1880Downloaded: 1920 file(s) [attempted 1920/8915 = 21%, 38 KB/s], Decompressed: 1892Downloaded: 1939 file(s) [attempted 1939/8915 = 21%, 55 KB/s], Decompressed: 1914Downloaded: 1971 file(s) [attempted 1971/8915 = 22%, 134 KB/s], Decompressed: 1941Downloaded: 1984 file(s) [attempted 1984/8915 = 22%, 469 KB/s], Decompressed: 1982Downloaded: 1991 file(s) [attempted 1991/8915 = 22%, 67 KB/s], Decompressed: 1989Downloaded: 2036 file(s) [attempted 2036/8915 = 22%, 61 KB/s], Decompressed: 2011Downloaded: 2039 file(s) [attempted 2039/8915 = 22%, 242 KB/s], Decompressed: 2036Downloaded: 2093 file(s) [attempted 2093/8915 = 23%, 151 KB/s], Decompressed: 2086Downloaded: 2145 file(s) [attempted 2145/8915 = 24%, 1007 KB/s], Decompressed: 2143Downloaded: 2201 file(s) [attempted 2201/8915 = 24%, 138 KB/s], Decompressed: 2145Downloaded: 2213 file(s) [attempted 2213/8915 = 24%, 499 KB/s], Decompressed: 2208Downloaded: 2253 file(s) [attempted 2253/8915 = 25%, 17 KB/s], Decompressed: 2249Downloaded: 2274 file(s) [attempted 2274/8915 = 25%, 182 KB/s], Decompressed: 2271Downloaded: 2328 file(s) [attempted 2328/8915 = 26%, 1073 KB/s], Decompressed: 2323Downloaded: 2372 file(s) [attempted 2372/8915 = 26%, 152 KB/s], Decompressed: 2332Downloaded: 2387 file(s) [attempted 2387/8915 = 26%, 144 KB/s], Decompressed: 2384Downloaded: 2443 file(s) [attempted 2443/8915 = 27%, 88 KB/s], Decompressed: 2436Downloaded: 2493 file(s) [attempted 2493/8915 = 27%, 1375 KB/s], Decompressed: 2458Downloaded: 2500 file(s) [attempted 2500/8915 = 28%, 99 KB/s], Decompressed: 2491Downloaded: 2547 file(s) [attempted 2547/8915 = 28%, 129 KB/s], Decompressed: 2520Downloaded: 2602 file(s) [attempted 2602/8915 = 29%, 861 KB/s], Decompressed: 2599Downloaded: 2654 file(s) [attempted 2654/8915 = 29%, 477 KB/s], Decompressed: 2602Downloaded: 2708 file(s) [attempted 2708/8915 = 30%, 1845 KB/s], Decompressed: 2706Downloaded: 2767 file(s) [attempted 2767/8915 = 31%, 54 KB/s], Decompressed: 2760Downloaded: 2819 file(s) [attempted 2819/8915 = 31%, 602 KB/s], Decompressed: 2810Downloaded: 2833 file(s) [attempted 2833/8915 = 31%, 290 KB/s], Decompressed: 2828Downloaded: 2889 file(s) [attempted 2889/8915 = 32%, 186 KB/s], Decompressed: 2855Downloaded: 2902 file(s) [attempted 2902/8915 = 32%, 160 KB/s], Decompressed: 2891Downloaded: 2929 file(s) [attempted 2929/8915 = 32%, 306 KB/s], Decompressed: 2927Downloaded: 2954 file(s) [attempted 2954/8915 = 33%, 106 KB/s], Decompressed: 2938Downloaded: 2979 file(s) [attempted 2979/8915 = 33%, 15 KB/s], Decompressed: 2977Downloaded: 3011 file(s) [attempted 3011/8915 = 33%, 173 KB/s], Decompressed: 2990Downloaded: 3040 file(s) [attempted 3040/8915 = 34%, 209 KB/s], Decompressed: 3027Downloaded: 3094 file(s) [attempted 3094/8915 = 34%, 131 KB/s], Decompressed: 3092Downloaded: 3105 file(s) [attempted 3105/8915 = 34%, 321 KB/s], Decompressed: 3097Downloaded: 3151 file(s) [attempted 3151/8915 = 35%, 776 KB/s], Decompressed: 3128Downloaded: 3207 file(s) [attempted 3207/8915 = 35%, 345 KB/s], Decompressed: 3174Downloaded: 3210 file(s) [attempted 3210/8915 = 36%, 1520 KB/s], Decompressed: 3207Downloaded: 3259 file(s) [attempted 3259/8915 = 36%, 201 KB/s], Decompressed: 3239Downloaded: 3264 file(s) [attempted 3264/8915 = 36%, 380 KB/s], Decompressed: 3259Downloaded: 3318 file(s) [attempted 3318/8915 = 37%, 282 KB/s], Decompressed: 3314Downloaded: 3370 file(s) [attempted 3370/8915 = 37%, 268 KB/s], Decompressed: 3355Downloaded: 3379 file(s) [attempted 3379/8915 = 37%, 42 KB/s], Decompressed: 3373Downloaded: 3427 file(s) [attempted 3427/8915 = 38%, 2125 KB/s], Decompressed: 3426Downloaded: 3431 file(s) [attempted 3431/8915 = 38%, 368 KB/s], Decompressed: 3427Downloaded: 3477 file(s) [attempted 3477/8915 = 39%, 1542 KB/s], Decompressed: 3443Downloaded: 3506 file(s) [attempted 3506/8915 = 39%, 69 KB/s], Decompressed: 3490Downloaded: 3533 file(s) [attempted 3533/8915 = 39%, 55 KB/s], Decompressed: 3529Downloaded: 3585 file(s) [attempted 3585/8915 = 40%, 1261 KB/s], Decompressed: 3574Downloaded: 3635 file(s) [attempted 3635/8915 = 40%, 100 KB/s], Decompressed: 3601Downloaded: 3637 file(s) [attempted 3637/8915 = 40%, 205 KB/s], Decompressed: 3635Downloaded: 3687 file(s) [attempted 3687/8915 = 41%, 59 KB/s], Decompressed: 3678Downloaded: 3721 file(s) [attempted 3721/8915 = 41%, 57 KB/s], Decompressed: 3709Downloaded: 3732 file(s) [attempted 3732/8915 = 41%, 10 KB/s], Decompressed: 3730Downloaded: 3786 file(s) [attempted 3786/8915 = 42%, 56 KB/s], Decompressed: 3764Downloaded: 3843 file(s) [attempted 3843/8915 = 43%, 582 KB/s], Decompressed: 3820Downloaded: 3856 file(s) [attempted 3856/8915 = 43%, 94 KB/s], Decompressed: 3843Downloaded: 3906 file(s) [attempted 3906/8915 = 43%, 41 KB/s], Decompressed: 3886Downloaded: 3958 file(s) [attempted 3958/8915 = 44%, 189 KB/s], Decompressed: 3929Downloaded: 3981 file(s) [attempted 3981/8915 = 44%, 101 KB/s], Decompressed: 3978Downloaded: 4033 file(s) [attempted 4033/8915 = 45%, 1509 KB/s], Decompressed: 3994Downloaded: 4037 file(s) [attempted 4037/8915 = 45%, 213 KB/s], Decompressed: 4035Downloaded: 4096 file(s) [attempted 4096/8915 = 45%, 672 KB/s], Decompressed: 4065Downloaded: 4114 file(s) [attempted 4114/8915 = 46%, 86 KB/s], Decompressed: 4112Downloaded: 4155 file(s) [attempted 4155/8915 = 46%, 437 KB/s], Decompressed: 4153Downloaded: 4185 file(s) [attempted 4185/8915 = 46%, 74 KB/s], Decompressed: 4163Downloaded: 4214 file(s) [attempted 4214/8915 = 47%, 159 KB/s], Decompressed: 4202Downloaded: 4218 file(s) [attempted 4218/8915 = 47%, 171 KB/s], Decompressed: 4214Downloaded: 4229 file(s) [attempted 4229/8915 = 47%, 95 KB/s], Decompressed: 4227Downloaded: 4261 file(s) [attempted 4261/8915 = 47%, 69 KB/s], Decompressed: 4241Downloaded: 4277 file(s) [attempted 4277/8915 = 47%, 63 KB/s], Decompressed: 4272Downloaded: 4297 file(s) [attempted 4297/8915 = 48%, 331 KB/s], Decompressed: 4286Downloaded: 4324 file(s) [attempted 4324/8915 = 48%, 79 KB/s], Decompressed: 4311Downloaded: 4374 file(s) [attempted 4374/8915 = 49%, 38 KB/s], Decompressed: 4345Downloaded: 4376 file(s) [attempted 4376/8915 = 49%, 974 KB/s], Decompressed: 4374Downloaded: 4428 file(s) [attempted 4428/8915 = 49%, 224 KB/s], Decompressed: 4413Downloaded: 4480 file(s) [attempted 4480/8915 = 50%, 74 KB/s], Decompressed: 4445Downloaded: 4496 file(s) [attempted 4496/8915 = 50%, 287 KB/s], Decompressed: 4480Downloaded: 4535 file(s) [attempted 4535/8915 = 50%, 218 KB/s], Decompressed: 4523Downloaded: 4557 file(s) [attempted 4557/8915 = 51%, 58 KB/s], Decompressed: 4535Downloaded: 4589 file(s) [attempted 4589/8915 = 51%, 275 KB/s], Decompressed: 4571Downloaded: 4605 file(s) [attempted 4605/8915 = 51%, 114 KB/s], Decompressed: 4589Downloaded: 4645 file(s) [attempted 4645/8915 = 52%, 59 KB/s], Decompressed: 4625Downloaded: 4679 file(s) [attempted 4679/8915 = 52%, 623 KB/s], Decompressed: 4675Downloaded: 4684 file(s) [attempted 4684/8915 = 52%, 74 KB/s], Decompressed: 4682Downloaded: 4738 file(s) [attempted 4738/8915 = 53%, 283 KB/s], Decompressed: 4725Downloaded: 4788 file(s) [attempted 4788/8915 = 53%, 2192 KB/s], Decompressed: 4781Downloaded: 4790 file(s) [attempted 4790/8915 = 53%, 685 KB/s], Decompressed: 4788Downloaded: 4840 file(s) [attempted 4840/8915 = 54%, 284 KB/s], Decompressed: 4806Downloaded: 4842 file(s) [attempted 4842/8915 = 54%, 615 KB/s], Decompressed: 4840Downloaded: 4894 file(s) [attempted 4894/8915 = 54%, 172 KB/s], Decompressed: 4851Downloaded: 4896 file(s) [attempted 4896/8915 = 54%, 159 KB/s], Decompressed: 4894Downloaded: 4948 file(s) [attempted 4948/8915 = 55%, 312 KB/s], Decompressed: 4917Downloaded: 4957 file(s) [attempted 4957/8915 = 55%, 84 KB/s], Decompressed: 4948Downloaded: 4996 file(s) [attempted 4996/8915 = 56%, 87 KB/s], Decompressed: 4982Downloaded: 5009 file(s) [attempted 5009/8915 = 56%, 79 KB/s], Decompressed: 4996Downloaded: 5014 file(s) [attempted 5014/8915 = 56%, 55 KB/s], Decompressed: 5009Downloaded: 5034 file(s) [attempted 5034/8915 = 56%, 507 KB/s], Decompressed: 5032Downloaded: 5068 file(s) [attempted 5068/8915 = 56%, 72 KB/s], Decompressed: 5064Downloaded: 5080 file(s) [attempted 5080/8915 = 56%, 278 KB/s], Decompressed: 5077Downloaded: 5125 file(s) [attempted 5125/8915 = 57%, 67 KB/s], Decompressed: 5123Downloaded: 5129 file(s) [attempted 5129/8915 = 57%, 959 KB/s], Decompressed: 5125Downloaded: 5177 file(s) [attempted 5177/8915 = 58%, 96 KB/s], Decompressed: 5141Downloaded: 5186 file(s) [attempted 5186/8915 = 58%, 491 KB/s], Decompressed: 5184Downloaded: 5236 file(s) [attempted 5236/8915 = 58%, 611 KB/s], Decompressed: 5206Downloaded: 5247 file(s) [attempted 5247/8915 = 58%, 130 KB/s], Decompressed: 5242Downloaded: 5279 file(s) [attempted 5279/8915 = 59%, 80 KB/s], Decompressed: 5267Downloaded: 5308 file(s) [attempted 5308/8915 = 59%, 82 KB/s], Decompressed: 5281Downloaded: 5333 file(s) [attempted 5333/8915 = 59%, 485 KB/s], Decompressed: 5315Downloaded: 5355 file(s) [attempted 5355/8915 = 60%, 187 KB/s], Decompressed: 5349Downloaded: 5380 file(s) [attempted 5380/8915 = 60%, 717 KB/s], Decompressed: 5371Downloaded: 5403 file(s) [attempted 5403/8915 = 60%, 193 KB/s], Decompressed: 5380Downloaded: 5414 file(s) [attempted 5414/8915 = 60%, 46 KB/s], Decompressed: 5403Downloaded: 5459 file(s) [attempted 5459/8915 = 61%, 51 KB/s], Decompressed: 5444Downloaded: 5484 file(s) [attempted 5484/8915 = 61%, 238 KB/s], Decompressed: 5459Downloaded: 5514 file(s) [attempted 5514/8915 = 61%, 175 KB/s], Decompressed: 5480Downloaded: 5566 file(s) [attempted 5566/8915 = 62%, 797 KB/s], Decompressed: 5563Downloaded: 5570 file(s) [attempted 5570/8915 = 62%, 225 KB/s], Decompressed: 5568Downloaded: 5620 file(s) [attempted 5620/8915 = 63%, 896 KB/s], Decompressed: 5618Downloaded: 5654 file(s) [attempted 5654/8915 = 63%, 198 KB/s], Decompressed: 5624Downloaded: 5681 file(s) [attempted 5681/8915 = 63%, 241 KB/s], Decompressed: 5658Downloaded: 5683 file(s) [attempted 5683/8915 = 63%, 352 KB/s], Decompressed: 5658Downloaded: 5738 file(s) [attempted 5738/8915 = 64%, 311 KB/s], Decompressed: 5681Downloaded: 5751 file(s) [attempted 5751/8915 = 64%, 219 KB/s], Decompressed: 5710Downloaded: 5805 file(s) [attempted 5805/8915 = 65%, 1628 KB/s], Decompressed: 5751Downloaded: 5808 file(s) [attempted 5808/8915 = 65%, 271 KB/s], Decompressed: 5801Downloaded: 5857 file(s) [attempted 5857/8915 = 65%, 121 KB/s], Decompressed: 5819Downloaded: 5862 file(s) [attempted 5862/8915 = 65%, 43 KB/s], Decompressed: 5857Downloaded: 5878 file(s) [attempted 5878/8915 = 65%, 33 KB/s], Decompressed: 5869Downloaded: 5927 file(s) [attempted 5927/8915 = 66%, 352 KB/s], Decompressed: 5912Downloaded: 5937 file(s) [attempted 5937/8915 = 66%, 246 KB/s], Decompressed: 5934Downloaded: 5957 file(s) [attempted 5957/8915 = 66%, 213 KB/s], Decompressed: 5943Downloaded: 5970 file(s) [attempted 5970/8915 = 66%, 87 KB/s], Decompressed: 5968Downloaded: 5979 file(s) [attempted 5979/8915 = 67%, 28 KB/s], Decompressed: 5973Downloaded: 6009 file(s) [attempted 6009/8915 = 67%, 395 KB/s], Decompressed: 5998Downloaded: 6031 file(s) [attempted 6031/8915 = 67%, 219 KB/s], Decompressed: 6009Downloaded: 6070 file(s) [attempted 6070/8915 = 68%, 543 KB/s], Decompressed: 6061Downloaded: 6124 file(s) [attempted 6124/8915 = 68%, 995 KB/s], Decompressed: 6083Downloaded: 6131 file(s) [attempted 6131/8915 = 68%, 94 KB/s], Decompressed: 6126Downloaded: 6178 file(s) [attempted 6178/8915 = 69%, 274 KB/s], Decompressed: 6176Downloaded: 6230 file(s) [attempted 6230/8915 = 69%, 63 KB/s], Decompressed: 6228Downloaded: 6287 file(s) [attempted 6287/8915 = 70%, 184 KB/s], Decompressed: 6282Downloaded: 6337 file(s) [attempted 6337/8915 = 71%, 643 KB/s], Decompressed: 6334Downloaded: 6348 file(s) [attempted 6348/8915 = 71%, 56 KB/s], Decompressed: 6343Downloaded: 6384 file(s) [attempted 6384/8915 = 71%, 339 KB/s], Decompressed: 6359Downloaded: 6391 file(s) [attempted 6391/8915 = 71%, 149 KB/s], Decompressed: 6389Downloaded: 6434 file(s) [attempted 6434/8915 = 72%, 547 KB/s], Decompressed: 6393Downloaded: 6438 file(s) [attempted 6438/8915 = 72%, 94 KB/s], Decompressed: 6411Downloaded: 6457 file(s) [attempted 6457/8915 = 72%, 283 KB/s], Decompressed: 6438Downloaded: 6463 file(s) [attempted 6463/8915 = 72%, 60 KB/s], Decompressed: 6457Downloaded: 6515 file(s) [attempted 6515/8915 = 73%, 182 KB/s], Decompressed: 6470Downloaded: 6524 file(s) [attempted 6524/8915 = 73%, 239 KB/s], Decompressed: 6488Downloaded: 6556 file(s) [attempted 6556/8915 = 73%, 20 KB/s], Decompressed: 6529Downloaded: 6574 file(s) [attempted 6574/8915 = 73%, 94 KB/s], Decompressed: 6572Downloaded: 6585 file(s) [attempted 6585/8915 = 73%, 108 KB/s], Decompressed: 6576Downloaded: 6628 file(s) [attempted 6628/8915 = 74%, 615 KB/s], Decompressed: 6622Downloaded: 6644 file(s) [attempted 6644/8915 = 74%, 88 KB/s], Decompressed: 6642Downloaded: 6677 file(s) [attempted 6677/8915 = 74%, 53 KB/s], Decompressed: 6649Downloaded: 6694 file(s) [attempted 6694/8915 = 75%, 151 KB/s], Decompressed: 6692Downloaded: 6696 file(s) [attempted 6696/8915 = 75%, 28 KB/s], Decompressed: 6694Downloaded: 6748 file(s) [attempted 6748/8915 = 75%, 88 KB/s], Decompressed: 6728Downloaded: 6773 file(s) [attempted 6773/8915 = 75%, 315 KB/s], Decompressed: 6769Downloaded: 6802 file(s) [attempted 6802/8915 = 76%, 328 KB/s], Decompressed: 6800Downloaded: 6857 file(s) [attempted 6857/8915 = 76%, 209 KB/s], Decompressed: 6812Downloaded: 6864 file(s) [attempted 6864/8915 = 76%, 79 KB/s], Decompressed: 6861Downloaded: 6911 file(s) [attempted 6911/8915 = 77%, 691 KB/s], Decompressed: 6886Downloaded: 6934 file(s) [attempted 6934/8915 = 77%, 136 KB/s], Decompressed: 6920Downloaded: 6943 file(s) [attempted 6943/8915 = 77%, 312 KB/s], Decompressed: 6934Downloaded: 6956 file(s) [attempted 6956/8915 = 78%, 60 KB/s], Decompressed: 6949Downloaded: 6999 file(s) [attempted 6999/8915 = 78%, 436 KB/s], Decompressed: 6995Downloaded: 7010 file(s) [attempted 7010/8915 = 78%, 157 KB/s], Decompressed: 7004Downloaded: 7044 file(s) [attempted 7044/8915 = 79%, 33 KB/s], Decompressed: 7020Downloaded: 7096 file(s) [attempted 7096/8915 = 79%, 627 KB/s], Decompressed: 7044Downloaded: 7099 file(s) [attempted 7099/8915 = 79%, 330 KB/s], Decompressed: 7083Downloaded: 7151 file(s) [attempted 7151/8915 = 80%, 207 KB/s], Decompressed: 7099Downloaded: 7153 file(s) [attempted 7153/8915 = 80%, 887 KB/s], Decompressed: 7148Downloaded: 7203 file(s) [attempted 7203/8915 = 80%, 639 KB/s], Decompressed: 7160Downloaded: 7207 file(s) [attempted 7207/8915 = 80%, 66 KB/s], Decompressed: 7205Downloaded: 7257 file(s) [attempted 7257/8915 = 81%, 815 KB/s], Decompressed: 7255Downloaded: 7261 file(s) [attempted 7261/8915 = 81%, 84 KB/s], Decompressed: 7257Downloaded: 7313 file(s) [attempted 7313/8915 = 82%, 272 KB/s], Decompressed: 7291Downloaded: 7320 file(s) [attempted 7320/8915 = 82%, 70 KB/s], Decompressed: 7313Downloaded: 7370 file(s) [attempted 7370/8915 = 82%, 1406 KB/s], Decompressed: 7338Downloaded: 7372 file(s) [attempted 7372/8915 = 82%, 189 KB/s], Decompressed: 7370Downloaded: 7427 file(s) [attempted 7427/8915 = 83%, 212 KB/s], Decompressed: 7377Downloaded: 7429 file(s) [attempted 7429/8915 = 83%, 2316 KB/s], Decompressed: 7417Downloaded: 7471 file(s) [attempted 7471/8915 = 83%, 10 KB/s], Decompressed: 7445Downloaded: 7485 file(s) [attempted 7485/8915 = 83%, 177 KB/s], Decompressed: 7469Downloaded: 7488 file(s) [attempted 7488/8915 = 83%, 109 KB/s], Decompressed: 7479Downloaded: 7519 file(s) [attempted 7519/8915 = 84%, 88 KB/s], Decompressed: 7506Downloaded: 7564 file(s) [attempted 7564/8915 = 84%, 47 KB/s], Decompressed: 7535Downloaded: 7580 file(s) [attempted 7580/8915 = 85%, 265 KB/s], Decompressed: 7567Downloaded: 7614 file(s) [attempted 7614/8915 = 85%, 39 KB/s], Decompressed: 7605Downloaded: 7625 file(s) [attempted 7625/8915 = 85%, 280 KB/s], Decompressed: 7616Downloaded: 7650 file(s) [attempted 7650/8915 = 85%, 43 KB/s], Decompressed: 7628Downloaded: 7689 file(s) [attempted 7689/8915 = 86%, 119 KB/s], Decompressed: 7650Downloaded: 7702 file(s) [attempted 7702/8915 = 86%, 162 KB/s], Decompressed: 7680Downloaded: 7734 file(s) [attempted 7734/8915 = 86%, 14 KB/s], Decompressed: 7702Downloaded: 7736 file(s) [attempted 7736/8915 = 86%, 163 KB/s], Decompressed: 7702Downloaded: 7791 file(s) [attempted 7791/8915 = 87%, 415 KB/s], Decompressed: 7786Downloaded: 7838 file(s) [attempted 7838/8915 = 87%, 65 KB/s], Decompressed: 7797Downloaded: 7849 file(s) [attempted 7849/8915 = 88%, 181 KB/s], Decompressed: 7838Downloaded: 7904 file(s) [attempted 7904/8915 = 88%, 46 KB/s], Decompressed: 7838Downloaded: 7908 file(s) [attempted 7908/8915 = 88%, 110 KB/s], Decompressed: 7849Downloaded: 7913 file(s) [attempted 7913/8915 = 88%, 281 KB/s], Decompressed: 7849Downloaded: 7951 file(s) [attempted 7951/8915 = 89%, 101 KB/s], Decompressed: 7906Downloaded: 7960 file(s) [attempted 7960/8915 = 89%, 372 KB/s], Decompressed: 7951Downloaded: 8010 file(s) [attempted 8010/8915 = 89%, 2321 KB/s], Decompressed: 8008Downloaded: 8012 file(s) [attempted 8012/8915 = 89%, 203 KB/s], Decompressed: 8010Downloaded: 8064 file(s) [attempted 8064/8915 = 90%, 1429 KB/s], Decompressed: 8012Downloaded: 8118 file(s) [attempted 8118/8915 = 91%, 206 KB/s], Decompressed: 8114Downloaded: 8170 file(s) [attempted 8170/8915 = 91%, 1736 KB/s], Decompressed: 8125Downloaded: 8173 file(s) [attempted 8173/8915 = 91%, 94 KB/s], Decompressed: 8166Downloaded: 8227 file(s) [attempted 8227/8915 = 92%, 864 KB/s], Decompressed: 8225Downloaded: 8279 file(s) [attempted 8279/8915 = 92%, 162 KB/s], Decompressed: 8256Downloaded: 8290 file(s) [attempted 8290/8915 = 92%, 38 KB/s], Decompressed: 8279Downloaded: 8331 file(s) [attempted 8331/8915 = 93%, 381 KB/s], Decompressed: 8290Downloaded: 8335 file(s) [attempted 8335/8915 = 93%, 361 KB/s], Decompressed: 8331Downloaded: 8358 file(s) [attempted 8358/8915 = 93%, 258 KB/s], Decompressed: 8340Downloaded: 8387 file(s) [attempted 8387/8915 = 94%, 595 KB/s], Decompressed: 8358Downloaded: 8403 file(s) [attempted 8403/8915 = 94%, 734 KB/s], Decompressed: 8387Downloaded: 8417 file(s) [attempted 8417/8915 = 94%, 299 KB/s], Decompressed: 8403Downloaded: 8426 file(s) [attempted 8426/8915 = 94%, 9 KB/s], Decompressed: 8415Downloaded: 8446 file(s) [attempted 8446/8915 = 94%, 169 KB/s], Decompressed: 8426Downloaded: 8460 file(s) [attempted 8460/8915 = 94%, 111 KB/s], Decompressed: 8457Downloaded: 8464 file(s) [attempted 8464/8915 = 94%, 125 KB/s], Decompressed: 8462Downloaded: 8491 file(s) [attempted 8491/8915 = 95%, 18 KB/s], Decompressed: 8487Downloaded: 8521 file(s) [attempted 8521/8915 = 95%, 12 KB/s], Decompressed: 8516Downloaded: 8534 file(s) [attempted 8534/8915 = 95%, 73 KB/s], Decompressed: 8525Downloaded: 8537 file(s) [attempted 8537/8915 = 95%, 58 KB/s], Decompressed: 8534Downloaded: 8548 file(s) [attempted 8548/8915 = 95%, 80 KB/s], Decompressed: 8539Downloaded: 8593 file(s) [attempted 8593/8915 = 96%, 241 KB/s], Decompressed: 8591Downloaded: 8607 file(s) [attempted 8607/8915 = 96%, 182 KB/s], Decompressed: 8600Downloaded: 8659 file(s) [attempted 8659/8915 = 97%, 112 KB/s], Decompressed: 8629Downloaded: 8661 file(s) [attempted 8661/8915 = 97%, 121 KB/s], Decompressed: 8648Downloaded: 8693 file(s) [attempted 8693/8915 = 97%, 28 KB/s], Decompressed: 8668Downloaded: 8709 file(s) [attempted 8709/8915 = 97%, 380 KB/s], Decompressed: 8706Downloaded: 8715 file(s) [attempted 8715/8915 = 97%, 118 KB/s], Decompressed: 8709Downloaded: 8718 file(s) [attempted 8718/8915 = 97%, 65 KB/s], Decompressed: 8715Downloaded: 8763 file(s) [attempted 8763/8915 = 98%, 271 KB/s], Decompressed: 8727Downloaded: 8774 file(s) [attempted 8774/8915 = 98%, 42 KB/s], Decompressed: 8767Downloaded: 8801 file(s) [attempted 8801/8915 = 98%, 36 KB/s], Decompressed: 8785Downloaded: 8828 file(s) [attempted 8828/8915 = 99%, 233 KB/s], Decompressed: 8826Downloaded: 8869 file(s) [attempted 8869/8915 = 99%, 191 KB/s], Decompressed: 8835Downloaded: 8889 file(s) [attempted 8889/8915 = 99%, 38 KB/s], Decompressed: 8869Downloaded: 8915 file(s) [attempted 8915/8915 = 100%, 38 KB/s], Decompressed: 8869
+Decompressed 8915 file(s)
+Decompressing 8915 file(s)
+Decompressed in 15895 ms
+Completed successfully!
+=== RHHeight100 build start 2026-12-13T19:19:37-05:00 OUT=<engine-checkout>/experiments/EF-COMPAT-001/environments/zero-native/rh100-out LEAN=<elan>/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean
+== [cached] Zeta23.Defs
+== [cached] Zeta23.Defs.Counting
+== [cached] Zeta23.Hypotheses
+== [cached] Zeta23.Statement
+== [cached] Zeta23.Statement.Seam
+== [cached] Zeta23.ZetaReflect
+== [cached] Zeta23.Statement.SeamClosed
+== [cached] RHHeight.Statement
+== [cached] RHHeight.Skeleton
+== [cached] RHHeight
+== check CheckAxioms.lean 00:19:37
+RHHeight.rhHeight50_of_pieces : RHHeight.GammaIncrement →
+  RHHeight.HorizontalLegs → RHHeight.ExactArgument → RHHeight.LowHeight → RHHeight.TenZerosOnLine → RHHeight.RHHeight50
+'RHHeight.toNat_analyticOrderAt_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.mem_stripZerosUpTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rhUpToHeight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.RHUpToHeight.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.RHHeight100.toRHHeight50' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.count_eq_ten_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.mem_and_simple_of_Ncount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.on_line_and_simple_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rhUpToHeight52_of_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rhHeight50_of_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.zeroCount50_of_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+== [cached] ZetaLean.Rigor
+== [cached] ZetaLean.IntervalExp
+== [cached] ZetaLean.IntervalCExp
+== [cached] ZetaLean.HardyZ
+== [cached] HardyFirstZero.Spine
+== [cached] HardyFirstZero.Phase
+== [cached] HardyFirstZero.EulerMaclaurin
+== [cached] HardyFirstZero.BoxSupport
+== [cached] HardyFirstZero.Boxes
+== [cached] HardyFirstZero.FirstZero
+== [cached] HardyTenZeros.PhaseShort
+== [cached] HardyTenZeros.TenSupport
+== [cached] HardyTenZeros.Box2102
+== [cached] HardyTenZeros.Box2501
+== [cached] HardyTenZeros.Box3042
+== [cached] HardyTenZeros.Box3293
+== [cached] HardyTenZeros.Box3758
+== [cached] HardyTenZeros.Box4091
+== [cached] HardyTenZeros.Box4332
+== [cached] HardyTenZeros.Box4800
+== [cached] HardyTenZeros.Box4977
+== [cached] HardyTenZeros.TenZeros
+== [cached] RHHeight.Assembly
+== check CheckAssembly.lean 00:19:43
+RHHeight.rhHeight50_of_four : RHHeight.GammaIncrement →
+  RHHeight.HorizontalLegs → RHHeight.ExactArgument → RHHeight.LowHeight → RHHeight.RHHeight50
+'RHHeight.tenZerosOnLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rhHeight50_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.zeroCount50_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+== [cached] Zeta23.GammaFacts
+== [cached] Zeta23.GammaFacts.Series
+== [cached] Zeta23.Analytic.Stirling
+== [cached] Zeta23.GammaFacts.Mu
+== [cached] Zeta23.GammaFacts.StirlingVert
+== [cached] RHHeight.GammaIncrement
+== check RHHeight/CheckGammaIncrement.lean 00:19:53
+RHHeight.gamma_increment : 92 / 10 ≤ ∫ (t : ℝ) in 3..52, Zeta23.mu t ∧ ∫ (t : ℝ) in 3..52, Zeta23.mu t ≤ 109 / 10
+@RHHeight.GammaSide.abs_integral_mu_sub_le : ∀ {T₁ T₂ : ℝ},
+  1 ≤ T₁ →
+    T₁ ≤ T₂ →
+      |(∫ (t : ℝ) in T₁..T₂, Zeta23.mu t) - (RHHeight.GammaSide.muPrim T₂ - RHHeight.GammaSide.muPrim T₁)| ≤
+        6 / Real.pi * (1 / T₁ - 1 / T₂)
+'RHHeight.GammaSide.abs_mu_sub_muMain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.hasDerivAt_muPrim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.continuous_muMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.hasDerivAt_six_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.abs_integral_mu_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.log_one_sub_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.log_10817_div_16_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.log_37_div_16_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.pi_gt_6283_div_2000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.pi_lt_3927_div_1250' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.log_pi_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.GammaSide.two_pi_mul_muPrim_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.gamma_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.gamma_increment_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== [cached] RHHeight.LegSupport
+== [cached] RHHeight.LegsBottom
+== [cached] RHHeight.LegsTop1
+== [cached] RHHeight.LegsTop2
+== [cached] RHHeight.LegsArg
+== [cached] RHHeight.HorizontalLegs
+== check RHHeight/CheckHorizontalLegs.lean 00:19:55
+RHHeight.horizontal_legs : (∀ σ ∈ Set.Icc (1 / 2) 2, 0 < (riemannZeta (↑σ + 3 * I)).re) ∧
+  (∀ σ ∈ Set.Icc (1 / 2) 2, 0 < (riemannZeta (↑σ + 52 * I)).re) ∧
+    -(1 / 5) ≤ (riemannZeta (1 / 2 + 3 * I)).arg ∧
+      (riemannZeta (1 / 2 + 3 * I)).arg ≤ 0 ∧
+        -(1 / 3) ≤ (riemannZeta (1 / 2 + 52 * I)).arg ∧ (riemannZeta (1 / 2 + 52 * I)).arg ≤ 0
+@RHHeight.Legs.re_pos_of_segment : ∀ {a b y : ℚ},
+  0 < a →
+    0 < y →
+      ∀ {N : ℕ},
+        2 ≤ N →
+          N < 64 →
+            ∀ {T : ℕ → ZetaLean.ComplexInterval},
+              (∀ m < N + 1, (T m).contains (↑m ^ (-RHHeight.Legs.ptQ a y))) →
+                ∀ {P : ℚ},
+                  0 ≤ P →
+                    RHHeight.Legs.q4G b y ≤ P ^ 2 →
+                      0 < RHHeight.Legs.segSlack T N a b y P →
+                        ∀ (σ : ℝ), ↑a ≤ σ → σ ≤ ↑b → 0 < (riemannZeta (↑σ + ↑y * I)).re
+'RHHeight.horizontal_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.horizontalLegs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.re_zeta_pos_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.re_zeta_pos_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.arg_zeta_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.arg_zeta_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.cBoxG_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.mainBoxG_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_le_normUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.log_le_logTab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_cpow_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_cN_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_cN_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_mainTerm_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.norm_zeta_sub_mainTerm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.re_pos_of_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.zeta_mem_pointBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.arg_mem_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H3S1.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H3S2.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H3S3.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S1.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S2.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S3.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S4.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S5.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.H52S6.seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.Arg3.arg_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.Legs.Arg52.arg_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== [cached] Zeta23.RvM.Defs
+== [cached] Zeta23.Prelude.InstancePriorities
+== [cached] Zeta23.FromPNTPlus.StrongPNTPrefix
+== [cached] Zeta23.FromPNTPlus.Auxiliary
+== [cached] Zeta23.FromPNTPlus.Sobolev
+== [cached] Zeta23.FromPNTPlus.Fourier
+== [cached] Zeta23.FromPNTPlus.Mathlib.Analysis.SpecialFunctions.Log.Basic
+== [cached] Zeta23.FromPNTPlus.Rectangle
+== [cached] Zeta23.FromPNTPlus.Tactic.AdditiveCombination
+== [cached] Zeta23.FromPNTPlus.ResidueCalcOnRectangles
+== [cached] Zeta23.FromPNTPlus.EulerMaclaurin
+== [cached] Zeta23.FromPNTPlus.ZetaBounds
+== [cached] Zeta23.RvM.ZetaGrowth
+== [cached] Zeta23.RvM.Halving
+== [cached] Zeta23.RvM.LocalCount
+== [cached] Zeta23.WeilEF.XiLogDeriv
+== [cached] Zeta23.Analytic.RectangleLogDeriv
+== [cached] Zeta23.RvM.GammaSide
+== [cached] Zeta23.RvM.BacklundDefs
+== [cached] Zeta23.RvM.ReZeroCount
+== [cached] Zeta23.RvM.Backlund
+== [cached] Zeta23.RvM.CountByIntegral
+== [cached] Zeta23.FromPNTPlus.ZetaConj
+== [cached] Zeta23.RvM.Fold
+== [cached] Zeta23.RvM.NcountWindow
+== [cached] Zeta23.RvM.MainTerm
+== [cached] RHHeight.ExactArgument
+== check RHHeight/CheckExactArgument.lean 00:19:58
+RHHeight.exact_argument : ∀ (T₁ T₂ : ℝ),
+  1 ≤ T₁ →
+    T₁ < T₂ →
+      (∀ σ ∈ Set.Icc (1 / 2) 2, 0 < (riemannZeta (↑σ + ↑T₁ * I)).re) →
+        (∀ σ ∈ Set.Icc (1 / 2) 2, 0 < (riemannZeta (↑σ + ↑T₂ * I)).re) →
+          ↑(Zeta23.Ncount T₁ T₂) =
+            (∫ (t : ℝ) in T₁..T₂, Zeta23.mu t) +
+              ((riemannZeta (1 / 2 + ↑T₂ * I)).arg - (riemannZeta (1 / 2 + ↑T₁ * I)).arg) / Real.pi
+'RHHeight.goodHeight_of_re_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.integral_logDeriv_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.integral_logDeriv_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.halfContour_logDeriv_riemannZeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.im_halfContour_logDeriv_riemannZeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.exact_argument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.exact_argument_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== [cached] RHHeight.LowHeight
+== check RHHeight/CheckLowHeight.lean 00:20:00
+RHHeight.low_height : RHHeight.LowHeight
+'RHHeight.norm_tail_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.norm_zeta_sub_main_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.riemannZeta_ne_zero_of_im_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.low_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+== [cached] RHHeight.Main
+== check CheckMain.lean 00:20:02
+RHHeight.rh_height_fifty : RHHeight.RHHeight50
+RHHeight.zero_count_fifty : RHHeight.ZeroCountUpTo 50 10
+'RHHeight.ncount_three_fiftytwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rh_up_to_height_fiftytwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.rh_height_fifty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.zero_count_fifty' depends on axioms: [propext, Classical.choice, Quot.sound]
+== [cached] RHHeight100.Skeleton100
+== [cached] RHHeight100.Support
+== [cached] RHHeight100.Box5297
+== [cached] RHHeight100.Box5644
+== [cached] RHHeight100.Box5934
+== RHHeight100.Box6083 00:20:05
+== ok RHHeight100.Box6083 (108s)
+== RHHeight100.Box6511 00:21:54
+== ok RHHeight100.Box6511 (102s)
+== RHHeight100.Box67075 00:23:36
+== ok RHHeight100.Box67075 (91s)
+== RHHeight100.Box6954 00:25:07
+== ok RHHeight100.Box6954 (88s)
+== RHHeight100.Box7206 00:26:36
+== ok RHHeight100.Box7206 (120s)
+== RHHeight100.Box7570 00:28:36
+== ok RHHeight100.Box7570 (110s)
+== RHHeight100.Box7714 00:30:26
+== ok RHHeight100.Box7714 (96s)
+== RHHeight100.Box7933 00:32:02
+== ok RHHeight100.Box7933 (84s)
+== RHHeight100.Box8291 00:33:26
+== ok RHHeight100.Box8291 (116s)
+== RHHeight100.Box8473 00:35:22
+== ok RHHeight100.Box8473 (100s)
+== RHHeight100.Box8742 00:37:02
+== ok RHHeight100.Box8742 (106s)
+== RHHeight100.Box8880 00:38:48
+== ok RHHeight100.Box8880 (126s)
+== RHHeight100.Box9249 00:40:54
+== ok RHHeight100.Box9249 (105s)
+== RHHeight100.Box9465 00:42:39
+== ok RHHeight100.Box9465 (131s)
+== RHHeight100.Box95865 00:44:50
+== ok RHHeight100.Box95865 (107s)
+== RHHeight100.Box9883 00:46:37
+== ok RHHeight100.Box9883 (111s)
+== RHHeight100.GammaIncrement100 00:48:28
+== ok RHHeight100.GammaIncrement100 (2s)
+== RHHeight100.LegsTop100A 00:48:30
+== ok RHHeight100.LegsTop100A (39s)
+== RHHeight100.LegsTop100B 00:49:09
+== ok RHHeight100.LegsTop100B (35s)
+== RHHeight100.LegsArg100 00:49:44
+== ok RHHeight100.LegsArg100 (39s)
+== RHHeight100.HorizontalLegs100 00:50:23
+== ok RHHeight100.HorizontalLegs100 (2s)
+== RHHeight100.TwentyNineZeros 00:50:25
+== ok RHHeight100.TwentyNineZeros (14s)
+== RHHeight100.Main100 00:50:39
+== ok RHHeight100.Main100 (2s)
+== check CheckMain100.lean 00:50:41
+'RHHeight100.gamma_increment100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.horizontalLegs100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.count_eq_twenty_nine_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.rhUpToHeight100_of_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zeroCount100_of_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.twenty_nine_zeros_on_line_below_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_5297' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_5644' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_5934' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_6083' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_6511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_67075' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_6954' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7206' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7570' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7933' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8291' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8742' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8880' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_9249' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_9465' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_95865' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_9883' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.ncount_three_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.rh_height_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_count_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RHHeight100 build done 2026-12-13T19:50:44-05:00
+=== c1 exit=0 end 2026-12-13T19:50:44-05:00

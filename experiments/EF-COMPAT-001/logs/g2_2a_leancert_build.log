@@ -1,0 +1,267 @@
+=== START 2026-12-14T01:00:03-05:00
+=== G2.2(a) LeanCert subset build start 2026-12-14T01:00:03-05:00 LC_SRC=<engine-checkout>/experiments/EF-COMPAT-001/environments/unified/leancert-src OUT=<engine-checkout>/experiments/EF-COMPAT-001/environments/unified/out LEAN=<elan>/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean
+== [cached] LeanCert.Core.Interval
+== [cached] LeanCert.Core.IntervalRat.Basic
+== [cached] LeanCert.Tactic.IntervalAuto.Types
+== [cached] LeanCert.Tactic.IntervalAuto.Norm
+== [cached] LeanCert.Core.Expr
+== [cached] LeanCert.Meta.Numeral
+== [cached] LeanCert.Tactic.IntervalAuto.Extract
+== [cached] LeanCert.Meta.ToExpr
+== [cached] LeanCert.Tactic.IntervalAuto.Parse
+== [cached] LeanCert.Tactic.IntervalAuto.Diagnostic
+== [cached] LeanCert.Core.Support
+== [cached] LeanCert.Core.IntervalRat.Transcendental
+== [cached] LeanCert.Core.IntervalRat.LogReduction
+== [cached] LeanCert.Core.DerivativeIntervals
+== LeanCert.Core.Taylor 06:00:03
+== ok LeanCert.Core.Taylor (4s)
+== LeanCert.Core.IntervalRat.Taylor 06:00:07
+== ok LeanCert.Core.IntervalRat.Taylor (8s)
+== LeanCert.Core.IntervalReal 06:00:15
+== ok LeanCert.Core.IntervalReal (2s)
+== LeanCert.Core.IntervalRealEndpoints 06:00:17
+== ok LeanCert.Core.IntervalRealEndpoints (3s)
+== LeanCert.Core.TrigReduction 06:00:20
+== ok LeanCert.Core.TrigReduction (1s)
+== LeanCert.Core.IntervalRat.TrigReduced 06:00:21
+== ok LeanCert.Core.IntervalRat.TrigReduced (2s)
+== LeanCert.Engine.Eval.Core 06:00:23
+== ok LeanCert.Engine.Eval.Core (4s)
+== LeanCert.Engine.Eval.Result 06:00:27
+== ok LeanCert.Engine.Eval.Result (2s)
+== LeanCert.Engine.Eval.Extended 06:00:29
+== ok LeanCert.Engine.Eval.Extended (3s)
+== LeanCert.Engine.Bounds.Lemmas 06:00:32
+== ok LeanCert.Engine.Bounds.Lemmas (1s)
+== LeanCert.Engine.IntervalEval 06:00:33
+== ok LeanCert.Engine.IntervalEval (1s)
+== LeanCert.Engine.AD.Basic 06:00:34
+== ok LeanCert.Engine.AD.Basic (2s)
+== LeanCert.Engine.AD.Transcendental 06:00:36
+== ok LeanCert.Engine.AD.Transcendental (2s)
+== LeanCert.Engine.AD.Eval 06:00:38
+== ok LeanCert.Engine.AD.Eval (2s)
+== LeanCert.Engine.AD.Correctness 06:00:40
+== ok LeanCert.Engine.AD.Correctness (1s)
+== LeanCert.Contrib.Sinc 06:00:42
+== ok LeanCert.Contrib.Sinc (2s)
+== LeanCert.Engine.AD.PartialCorrectness 06:00:44
+== ok LeanCert.Engine.AD.PartialCorrectness (2s)
+== LeanCert.Engine.AD.Computable 06:00:46
+== ok LeanCert.Engine.AD.Computable (2s)
+== LeanCert.Engine.AD.DomainChecked 06:00:48
+== ok LeanCert.Engine.AD.DomainChecked (2s)
+== LeanCert.Core.Dyadic 06:00:50
+== ok LeanCert.Core.Dyadic (2s)
+== LeanCert.Core.IntervalDyadic 06:00:52
+== ok LeanCert.Core.IntervalDyadic (3s)
+== LeanCert.Engine.IntervalEvalDyadic 06:00:55
+== ok LeanCert.Engine.IntervalEvalDyadic (5s)
+== LeanCert.Engine.AD.Dyadic 06:01:00
+== ok LeanCert.Engine.AD.Dyadic (4s)
+== LeanCert.Engine.AD 06:01:04
+== ok LeanCert.Engine.AD (1s)
+== LeanCert.Meta.ProveSupported 06:01:06
+== ok LeanCert.Meta.ProveSupported (2s)
+== LeanCert.Tactic.Verification 06:01:08
+== ok LeanCert.Tactic.Verification (2s)
+== LeanCert.Tactic.LeanCert.Bridge.Environment 06:01:10
+== ok LeanCert.Tactic.LeanCert.Bridge.Environment (2s)
+== LeanCert.Tactic.LeanCert.Normalize 06:01:12
+== ok LeanCert.Tactic.LeanCert.Normalize (2s)
+== LeanCert.Tactic.IntervalAuto.ProveCommon 06:01:14
+== ok LeanCert.Tactic.IntervalAuto.ProveCommon (3s)
+== LeanCert.Tactic.IntervalAuto.Basic 06:01:17
+== ok LeanCert.Tactic.IntervalAuto.Basic (2s)
+== LeanCert.Tactic.NumericalRefinement 06:01:19
+== ok LeanCert.Tactic.NumericalRefinement (0s)
+== LeanCert.Engine.TaylorModel.Core 06:01:19
+== ok LeanCert.Engine.TaylorModel.Core (4s)
+== LeanCert.Engine.TaylorModel.Trig 06:01:23
+== ok LeanCert.Engine.TaylorModel.Trig (4s)
+== LeanCert.Engine.TaylorModel.ExpLog 06:01:27
+== ok LeanCert.Engine.TaylorModel.ExpLog (3s)
+== LeanCert.Engine.TaylorModel.Hyperbolic 06:01:30
+== ok LeanCert.Engine.TaylorModel.Hyperbolic (5s)
+== LeanCert.Engine.TaylorModel.Special 06:01:35
+== ok LeanCert.Engine.TaylorModel.Special (2s)
+== LeanCert.Engine.TaylorModel.Functions 06:01:37
+== ok LeanCert.Engine.TaylorModel.Functions (1s)
+== LeanCert.Engine.TaylorModel.Expr 06:01:38
+== ok LeanCert.Engine.TaylorModel.Expr (3s)
+== LeanCert.Engine.Integrate 06:01:41
+== ok LeanCert.Engine.Integrate (3s)
+== LeanCert.Engine.TaylorModel.Integral 06:01:44
+== ok LeanCert.Engine.TaylorModel.Integral (3s)
+== LeanCert.Engine.TaylorModel 06:01:47
+== ok LeanCert.Engine.TaylorModel (2s)
+== LeanCert.Engine.IntervalEvalRefined 06:01:49
+== ok LeanCert.Engine.IntervalEvalRefined (2s)
+== LeanCert.Engine.Affine.Basic 06:01:51
+== ok LeanCert.Engine.Affine.Basic (3s)
+== LeanCert.Engine.Affine.Nonlinear 06:01:54
+== ok LeanCert.Engine.Affine.Nonlinear (3s)
+== LeanCert.Engine.Affine.Transcendental 06:01:57
+== ok LeanCert.Engine.Affine.Transcendental (2s)
+== LeanCert.Engine.IntervalEvalAffine 06:01:59
+== ok LeanCert.Engine.IntervalEvalAffine (2s)
+== LeanCert.Engine.Affine.Environment 06:02:01
+== ok LeanCert.Engine.Affine.Environment (2s)
+== LeanCert.Engine.Optimization.Box 06:02:03
+== ok LeanCert.Engine.Optimization.Box (2s)
+== LeanCert.Engine.Optimize 06:02:05
+== ok LeanCert.Engine.Optimize (2s)
+== LeanCert.Engine.Optimization.Gradient 06:02:07
+== ok LeanCert.Engine.Optimization.Gradient (2s)
+== LeanCert.Engine.Optimization.Global 06:02:09
+== ok LeanCert.Engine.Optimization.Global (9s)
+== LeanCert.Engine.RootFinding.Basic 06:02:18
+== ok LeanCert.Engine.RootFinding.Basic (2s)
+== LeanCert.Engine.RootFinding.Bisection 06:02:20
+== ok LeanCert.Engine.RootFinding.Bisection (2s)
+== LeanCert.Engine.RootFinding.Newton 06:02:22
+== ok LeanCert.Engine.RootFinding.Newton (2s)
+== LeanCert.Engine.RootFinding.MVTBounds 06:02:24
+== ok LeanCert.Engine.RootFinding.MVTBounds (4s)
+== LeanCert.Engine.RootFinding.Contraction 06:02:28
+== ok LeanCert.Engine.RootFinding.Contraction (3s)
+== LeanCert.Engine.RootFinding.Krawczyk 06:02:31
+== ok LeanCert.Engine.RootFinding.Krawczyk (3s)
+== LeanCert.Engine.RootFinding.Main 06:02:34
+== ok LeanCert.Engine.RootFinding.Main (2s)
+== LeanCert.Meta.ProveContinuous 06:02:36
+== ok LeanCert.Meta.ProveContinuous (2s)
+== LeanCert.Validity.Bounds.Core 06:02:38
+== ok LeanCert.Validity.Bounds.Core (2s)
+== LeanCert.Validity.Bounds.Checked 06:02:40
+== ok LeanCert.Validity.Bounds.Checked (1s)
+== LeanCert.Validity.Bounds.Smart 06:02:41
+== ok LeanCert.Validity.Bounds.Smart (2s)
+== LeanCert.Validity.Bounds.Bridge 06:02:43
+== ok LeanCert.Validity.Bounds.Bridge (2s)
+== LeanCert.Validity.Bounds.Basic 06:02:45
+== ok LeanCert.Validity.Bounds.Basic (1s)
+== LeanCert.Validity.Integration 06:02:46
+== ok LeanCert.Validity.Integration (3s)
+== LeanCert.Validity.Bounds 06:02:49
+== ok LeanCert.Validity.Bounds (3s)
+== LeanCert.Validity.DyadicBounds 06:02:52
+== ok LeanCert.Validity.DyadicBounds (2s)
+== LeanCert.Engine.Optimization.BoundVerify 06:02:54
+== ok LeanCert.Engine.Optimization.BoundVerify (2s)
+== LeanCert.Tactic.IntervalAuto.Bound 06:02:56
+== ok LeanCert.Tactic.IntervalAuto.Bound (7s)
+== LeanCert.Engine.Algebra.QPoly 06:03:03
+== ok LeanCert.Engine.Algebra.QPoly (2s)
+== LeanCert.Engine.Algebra.QPolyBernstein 06:03:05
+== ok LeanCert.Engine.Algebra.QPolyBernstein (2s)
+== LeanCert.Engine.Algebra.QPolyIntegral 06:03:07
+== ok LeanCert.Engine.Algebra.QPolyIntegral (2s)
+== LeanCert.Validity.Bernstein 06:03:09
+== ok LeanCert.Validity.Bernstein (2s)
+== LeanCert.Tactic.IntervalAuto.Bernstein 06:03:11
+== ok LeanCert.Tactic.IntervalAuto.Bernstein (2s)
+== LeanCert.Tactic.IntervalAuto.Multivariate 06:03:13
+== ok LeanCert.Tactic.IntervalAuto.Multivariate (3s)
+== LeanCert.Tactic.IntervalAuto.OptBound 06:03:16
+== ok LeanCert.Tactic.IntervalAuto.OptBound (3s)
+== LeanCert.Tactic.IntervalAuto.RootBound 06:03:19
+== ok LeanCert.Tactic.IntervalAuto.RootBound (2s)
+== LeanCert.Tactic.IntervalAuto.PointIneq 06:03:21
+== ok LeanCert.Tactic.IntervalAuto.PointIneq (8s)
+== LeanCert.Core.DyadicCell 06:03:29
+== ok LeanCert.Core.DyadicCell (2s)
+== LeanCert.Core.DyadicFrontier 06:03:31
+== ok LeanCert.Core.DyadicFrontier (2s)
+== LeanCert.Tactic.IntervalAuto.Subdiv 06:03:33
+== ok LeanCert.Tactic.IntervalAuto.Subdiv (3s)
+== LeanCert.Tactic.IntervalAuto.Adaptive 06:03:36
+== ok LeanCert.Tactic.IntervalAuto.Adaptive (4s)
+== LeanCert.Tactic.IntervalAuto 06:03:40
+== ok LeanCert.Tactic.IntervalAuto (2s)
+== LeanCert.Engine.FinSumDyadic 06:03:42
+== ok LeanCert.Engine.FinSumDyadic (2s)
+== LeanCert.Tactic.FinsetParse 06:03:44
+== ok LeanCert.Tactic.FinsetParse (2s)
+== LeanCert.Engine.WitnessSum 06:03:46
+== ok LeanCert.Engine.WitnessSum (2s)
+== LeanCert.Tactic.BridgeNative 06:03:48
+== ok LeanCert.Tactic.BridgeNative (1s)
+== LeanCert.Tactic.FinSumWitness 06:03:49
+== ok LeanCert.Tactic.FinSumWitness (3s)
+== LeanCert.Tactic.FinSumBound 06:03:52
+== ok LeanCert.Tactic.FinSumBound (3s)
+== LeanCert.Tactic.LeanCert.Semantic.Domain 06:03:55
+== ok LeanCert.Tactic.LeanCert.Semantic.Domain (0s)
+== LeanCert.Tactic.LeanCert.Semantic.Goal 06:03:55
+== ok LeanCert.Tactic.LeanCert.Semantic.Goal (1s)
+== LeanCert.Tactic.LeanCert.Semantic.Parse.Comparison 06:03:56
+== ok LeanCert.Tactic.LeanCert.Semantic.Parse.Comparison (1s)
+== LeanCert.Tactic.LeanCert.Semantic.Parse.Bound 06:03:57
+== ok LeanCert.Tactic.LeanCert.Semantic.Parse.Bound (2s)
+== LeanCert.Validity.Krawczyk 06:03:59
+== ok LeanCert.Validity.Krawczyk (1s)
+== LeanCert.Tactic.LeanCert.Semantic.Parse 06:04:00
+== ok LeanCert.Tactic.LeanCert.Semantic.Parse (2s)
+== LeanCert.Tactic.Extension.Protocol 06:04:02
+== ok LeanCert.Tactic.Extension.Protocol (2s)
+== LeanCert.Tactic.Extension.Registry 06:04:04
+== ok LeanCert.Tactic.Extension.Registry (2s)
+== LeanCert.Tactic.LeanCert.Bridge.ReifiedFunction 06:04:06
+== ok LeanCert.Tactic.LeanCert.Bridge.ReifiedFunction (2s)
+== LeanCert.Tactic.LeanCert.Semantic.Prepare 06:04:08
+== ok LeanCert.Tactic.LeanCert.Semantic.Prepare (4s)
+== LeanCert.Tactic.LeanCert.Diagnostic.Evidence 06:04:12
+== ok LeanCert.Tactic.LeanCert.Diagnostic.Evidence (3s)
+== LeanCert.Tactic.LeanCert.Config 06:04:15
+== ok LeanCert.Tactic.LeanCert.Config (1s)
+== LeanCert.Tactic.LeanCert.Solver.Protocol 06:04:16
+== ok LeanCert.Tactic.LeanCert.Solver.Protocol (2s)
+== LeanCert.Tactic.LeanCert.Diagnostic.Render 06:04:18
+== ok LeanCert.Tactic.LeanCert.Diagnostic.Render (3s)
+== LeanCert.Tactic.LeanCert.Integral 06:04:21
+== ok LeanCert.Tactic.LeanCert.Integral (5s)
+== LeanCert.Tactic.Extension.Execute 06:04:26
+== ok LeanCert.Tactic.Extension.Execute (3s)
+== LeanCert.Validity.Types 06:04:29
+== ok LeanCert.Validity.Types (1s)
+== LeanCert.Discovery.Find 06:04:30
+== ok LeanCert.Discovery.Find (2s)
+== LeanCert.Engine.FloatEval 06:04:32
+== ok LeanCert.Engine.FloatEval (1s)
+== LeanCert.Engine.Search.Heuristic 06:04:33
+== ok LeanCert.Engine.Search.Heuristic (2s)
+== LeanCert.Engine.Optimization.Guided 06:04:35
+== ok LeanCert.Engine.Optimization.Guided (2s)
+== LeanCert.Tactic.Discovery 06:04:37
+== ok LeanCert.Tactic.Discovery (6s)
+== LeanCert.Tactic.VecUtil 06:04:43
+== ok LeanCert.Tactic.VecUtil (1s)
+== LeanCert.Tactic.FinsetIntervalSimproc 06:04:44
+LeanCert/Tactic/FinsetIntervalSimproc.lean:6:0: error: object file '<engine-checkout>/sources/zeta-lab/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/SuccPred/Int.olean' of module Mathlib.Order.SuccPred.Int does not exist
+Command exited with non-zero status 1
+	Command being timed: "env LC_SRC=<engine-checkout>/experiments/EF-COMPAT-001/environments/unified/leancert-src bash <engine-checkout>/experiments/EF-COMPAT-001/scripts/build-g2-leancert.sh"
+	User time (seconds): 242.99
+	System time (seconds): 88.94
+	Percent of CPU this job got: 117%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:41.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2014204
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5647
+	Minor (reclaiming a frame) page faults: 11348129
+	Voluntary context switches: 221863
+	Involuntary context switches: 50730
+	Swaps: 0
+	File system inputs: 883184
+	File system outputs: 259080
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+=== END 2026-12-14T01:04:45-05:00 exit=1

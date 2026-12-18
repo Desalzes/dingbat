@@ -1,0 +1,9 @@
+# Round 22, 18 Dec 2026: Suzuki Gram-matrix pilot cannot be run as suggested (operator go-ahead "run")
+
+Result: the pilot ChatGPT proposed in round 19 (finite kernel or Gram matrices on the 29 certified ordinates, test positivity and eigenvalue stability) does not match arXiv 2611.33001, so nothing was run. A subagent read the paper and stopped at `experiments/suzuki-gram-pilot/SPEC.md`; Claude checked the key claim against the paper text.
+
+- `SOURCE_CHECKED`: the paper's RH characterization is about the lowest eigenvalue lambda_a of the local Weil quadratic form on L^2(-a, a), built from the prime side, as a grows to R; Proposition (after Theorem 1.3) says the reproducing-kernel diagonal J_a(t,t) stays uniformly bounded on (0,R) x R iff lambda_R > 0, with J_a(t,t) <= 2R/lambda_R. It needs a continuum of a and t. It is not a matrix on zero ordinates.
+- The only zero-built kernel the agent found (a "screw kernel" with delta masses at the zeros) gives a sum of rank-one PSD terms for any real ordinates, so a positivity test on 29 zeros would be vacuous and could not detect a false RH (agent's reading, `UNVERIFIED`; Claude did not re-derive it).
+- The ChatGPT round 19 suggestion was a plausible-sounding but wrong summary. Lesson for the loop: ChatGPT proposals for experiments built on a paper must be checked against the paper before a run.
+- A real test would discretize the prime-side form and track lambda_a as a grows; that needs the author's earlier papers (his references 7 and 8) and is a different, larger experiment. The hub already has a Weil instrument (`riemann-study/checks/weil_instrument`, EF-003). Not designed; left to the operator whether to pursue it.
+- The agent also reported a footnote about a claimed Lean proof of RH announced 20 Nov 2026; Claude did not find it in the cached text and did not verify it. Treat as `UNVERIFIED` and unrelated to the pilot.

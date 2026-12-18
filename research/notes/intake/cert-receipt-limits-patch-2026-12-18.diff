@@ -1,0 +1,152 @@
+--- a/tools/research/cert-receipt.mjs
++++ b/tools/research/cert-receipt.mjs
+@@ -28,10 +28,13 @@
+     'const',
+     'enum',
+     'minLength',
++    'maxLength',
+     'pattern',
+     'minItems',
++    'maxItems',
+     'uniqueItems',
+     'items',
++    'additionalProperties',
+   ]);
+   const types = {
+     object: x => x !== null && typeof x === 'object' && !Array.isArray(x),
+@@ -44,7 +47,15 @@
+     for (const key of Object.keys(s)) {
+       if (!keywords.has(key)) errors.push(`${path}: unsupported schema keyword ${key}`);
+     }
++    if (s.additionalProperties !== undefined && typeof s.additionalProperties !== 'boolean') {
++      errors.push(`${path}: unsupported additionalProperties value`);
++    }
+     if (s.$ref) {
++      for (const key of Object.keys(s)) {
++        if (!['$ref', '$defs', '$schema', 'title'].includes(key)) {
++          errors.push(`${path}: keyword ${key} beside $ref is not enforced`);
++        }
++      }
+       const target = s.$ref.startsWith('#/$defs/') && root.$defs?.[s.$ref.slice(8)];
+       if (!target) errors.push(`${path}: unresolved schema reference`);
+       else visit(v, target, path);
+@@ -60,6 +71,9 @@
+       if (s.minLength !== undefined && [...v].length < s.minLength) {
+         errors.push(`${path}: too short`);
+       }
++      if (s.maxLength !== undefined && [...v].length > s.maxLength) {
++        errors.push(`${path}: too long`);
++      }
+       if (s.pattern && !new RegExp(s.pattern, 'u').test(v)) {
+         errors.push(`${path}: invalid pattern`);
+       }
+@@ -68,6 +82,9 @@
+       if (s.minItems !== undefined && v.length < s.minItems) {
+         errors.push(`${path}: too few items`);
+       }
++      if (s.maxItems !== undefined && v.length > s.maxItems) {
++        errors.push(`${path}: too many items`);
++      }
+       if (s.uniqueItems && new Set(v.map(x => JSON.stringify(x))).size !== v.length) {
+         errors.push(`${path}: duplicate items`);
+       }
+@@ -80,6 +97,13 @@
+       for (const [k, sub] of Object.entries(s.properties ?? {})) {
+         if (Object.hasOwn(v, k)) visit(v[k], sub, `${path}.${k}`);
+       }
++      if (s.additionalProperties === false) {
++        for (const k of Object.keys(v)) {
++          if (!Object.hasOwn(s.properties ?? {}, k)) {
++            errors.push(`${path}: unexpected property ${k}`);
++          }
++        }
++      }
+     }
+   }
+   visit(value, root, '$');
+--- a/tools/research/cert-receipt.test.mjs
++++ b/tools/research/cert-receipt.test.mjs
+@@ -1,6 +1,6 @@
+ import test from 'node:test';
+ import assert from 'node:assert/strict';
+-import {validateReceipt} from './cert-receipt.mjs';
++import {validateReceipt, schemaErrors} from './cert-receipt.mjs';
+ 
+ function baseReceipt() {
+   return {
+@@ -130,3 +130,75 @@
+   r2.verification.log_path = '../outside.log';
+   assert.ok(validateReceipt(r2).length > 0);
+ });
++
++test('maxLength counts code points, like minLength', () => {
++  const s = {type: 'string', maxLength: 2};
++  assert.deepEqual(schemaErrors('ab', s), []);
++  assert.deepEqual(schemaErrors('abc', s), ['$: too long']);
++  assert.deepEqual(schemaErrors('\u{1F600}a', s), []);
++  assert.deepEqual(schemaErrors('\u{1F600}ab', s), ['$: too long']);
++});
++
++test('maxItems accepts boundary and rejects excess elements', () => {
++  const s = {type: 'array', maxItems: 2};
++  assert.deepEqual(schemaErrors([], s), []);
++  assert.deepEqual(schemaErrors([1, 2], s), []);
++  assert.deepEqual(schemaErrors([1, 2, 3], s), ['$: too many items']);
++});
++
++test('additionalProperties false rejects undeclared keys with paths', () => {
++  const s = {type: 'object', properties: {name: {type: 'string'}}, additionalProperties: false};
++  assert.deepEqual(schemaErrors({name: 'ok'}, s), []);
++  assert.deepEqual(schemaErrors({name: 'ok', extra: true}, s), ['$: unexpected property extra']);
++});
++
++test('nested constraints report paths', () => {
++  const s = {
++    type: 'object',
++    properties: {
++      records: {
++        type: 'array',
++        maxItems: 1,
++        items: {
++          type: 'object',
++          properties: {label: {type: 'string', maxLength: 2}},
++          additionalProperties: false,
++        },
++      },
++    },
++  };
++  const v = {records: [{label: 'abc', rogue: true}, {label: 'ok'}]};
++  assert.deepEqual(schemaErrors(v, s), [
++    '$.records: too many items',
++    '$.records[0].label: too long',
++    '$.records[0]: unexpected property rogue',
++  ]);
++});
++
++test('new constraints are opt-in and coexist with old rules', () => {
++  const open = {type: 'object', properties: {x: {type: 'string'}}};
++  assert.deepEqual(schemaErrors({x: 'anything', extra: 1}, open), []);
++  const bounded = {
++    type: 'object',
++    required: ['x'],
++    properties: {x: {type: 'string', minLength: 2, maxLength: 3}},
++    additionalProperties: false,
++  };
++  assert.deepEqual(schemaErrors({x: 'a', extra: 1}, bounded), [
++    '$.x: too short',
++    '$: unexpected property extra',
++  ]);
++  assert.deepEqual(schemaErrors({x: 'abc'}, bounded), []);
++});
++
++test('schema-valued additionalProperties is rejected, not ignored', () => {
++  const s = {type: 'object', properties: {}, additionalProperties: {type: 'integer'}};
++  assert.deepEqual(schemaErrors({}, s), ['$: unsupported additionalProperties value']);
++});
++
++test('keywords beside $ref are reported as not enforced', () => {
++  const s = {$defs: {b: {type: 'string'}}, $ref: '#/$defs/b', minLength: 5};
++  assert.deepEqual(schemaErrors('x', s), ['$: keyword minLength beside $ref is not enforced']);
++  const ok = {$defs: {b: {type: 'string'}}, $ref: '#/$defs/b', title: 't'};
++  assert.deepEqual(schemaErrors('x', ok), []);
++});

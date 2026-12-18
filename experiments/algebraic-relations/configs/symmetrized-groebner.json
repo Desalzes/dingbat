@@ -1,0 +1,46 @@
+{
+  "timeout_s": 2.0,
+  "paired_fixtures": [
+    {
+      "p": 17,
+      "a": 2,
+      "b": 2,
+      "order": 19,
+      "generator": [5, 1],
+      "target": [5, 1],
+      "unsym_base_sizes": [3, 4, 5, 6],
+      "sym_base_sizes": [3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "p": 107,
+      "a": 5,
+      "b": 2,
+      "order": 103,
+      "generator": [32, 9],
+      "target": [32, 9],
+      "unsym_base_sizes": [3, 4, 5, 6],
+      "sym_base_sizes": [3, 4, 5, 6, 7, 8, 9, 10]
+    },
+    {
+      "p": 541,
+      "a": 0,
+      "b": 2,
+      "order": 571,
+      "generator": [180, 217],
+      "target": [180, 217],
+      "unsym_base_sizes": [],
+      "sym_base_sizes": [3, 4, 5, 6, 7, 8, 9, 10]
+    }
+  ],
+  "field_equation_fixtures": [
+    {"p": 5, "a": 1, "b": 1, "target_x": 0},
+    {"p": 7, "a": 1, "b": 1, "target_x": 0}
+  ],
+  "timeout_probe_fixtures": [
+    {"suite": "sym_direct_lex_timeout", "p": 17, "a": 2, "b": 2, "order": 19, "generator": [5, 1], "target": [5, 1], "base_size": 6, "mode": "lex"},
+    {"suite": "sym_direct_lex_timeout", "p": 107, "a": 5, "b": 2, "order": 103, "generator": [32, 9], "target": [32, 9], "base_size": 6, "mode": "lex"},
+    {"suite": "sym_grevlex_timeout", "p": 107, "a": 5, "b": 2, "order": 103, "generator": [32, 9], "target": [32, 9], "base_size": 11, "mode": "grevlex_fglm"},
+    {"suite": "sym_grevlex_timeout", "p": 541, "a": 0, "b": 2, "order": 571, "generator": [180, 217], "target": [180, 217], "base_size": 11, "mode": "grevlex_fglm"},
+    {"suite": "sym_field_equation_timeout", "p": 11, "a": 1, "b": 6, "target_x": 0}
+  ]
+}

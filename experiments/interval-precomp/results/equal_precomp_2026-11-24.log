@@ -1,0 +1,98 @@
+10:35:27 cell N=2^32 T=256
+10:35:29   tune P0: dp=12 mj=32768 (e=-2) mean_ops=8479.4 precomp=1565582 count=256.0 [grid dp 10..14, e -4..1, 30 configs]
+10:35:33   tune N0: dp=12 mj=32768 (e=-2) mean_ops=6395.7 precomp=1929226 count=256.0 [grid dp 10..14, e -4..1, 30 configs]
+10:35:36   tune curve T'=362: dp=12 mj=32768 (e=-2) mean_ops=7193.1 precomp=2455281 count=362.0 [grid dp 10..14, e -4..1, 30 configs]
+10:35:42   tune curve T'=512: dp=12 mj=32768 (e=-2) mean_ops=6298.7 precomp=4133580 count=512.0 [grid dp 10..14, e -4..1, 30 configs]
+10:35:44   tune curve T'=724: dp=11 mj=131072 (e=-1) mean_ops=5320.7 precomp=2065061 count=724.0 [grid dp 9..13, e -4..1, 30 configs]
+10:35:47   tune curve T'=1024: dp=11 mj=32768 (e=-3) mean_ops=4425.1 precomp=3238143 count=1024.0 [grid dp 9..13, e -4..1, 30 configs]
+10:35:47   B matched: budget 1929226 -> T' ~ 301, config of T'=256 dp=12 mj=32768
+10:35:48   tune C: dp=11 mj=131072 (e=-1) mean_ops=7026.1 precomp=1929226 count=256.0 [grid dp 10..14, e -4..1, 30 configs]
+10:35:48   tune D: dp=11 mj=65536 (e=-2) mean_ops=6709.4 precomp=652231 count=256.0 [grid dp 10..14, e -4..1, 30 configs]
+10:35:49   held-out: P0 8697 N0 6480 B 7724 (T'=316) C 7323 D 7425 | fails [0, 0, 0, 0, 0]
+10:35:49   R_A_mem: 0.7451 [0.6994, 0.7942] Supported
+10:35:49   R_B_primary: 0.8389 [0.7864, 0.8947] Inconclusive
+10:35:49   R_C_bl: 0.8849 [0.8093, 0.9731] Inconclusive
+10:35:49   R_D_negbudget: 0.8538 [0.7650, 0.9444] Inconclusive
+10:35:49   precomp ratios {"N0_over_P0": 1.3665, "B_over_N0": 1.0, "C_over_N0": 1.0, "D_over_P0": 0.4282}; k* = 251.0 [183.0, 342.0] (21.3s)
+10:35:49 cell N=2^32 T=1024
+10:35:52   tune P0: dp=11 mj=32768 (e=-3) mean_ops=4425.1 precomp=3238143 count=1024.0 [grid dp 9..13, e -4..1, 30 configs]
+10:36:00   tune N0: dp=11 mj=16384 (e=-4) mean_ops=3196.1 precomp=4192155 count=1024.0 [grid dp 9..13, e -5..1, 35 configs]
+10:36:06   tune curve T'=1448: dp=11 mj=131072 (e=-1) mean_ops=3741.9 precomp=5032686 count=1448.0 [grid dp 9..13, e -4..1, 30 configs]
+10:36:08   tune curve T'=2048: dp=11 mj=131072 (e=-1) mean_ops=3261.5 precomp=8300435 count=2048.0 [grid dp 8..12, e -4..1, 30 configs]
+10:36:11   tune curve T'=2896: dp=10 mj=131072 (e=-2) mean_ops=2773.9 precomp=4267176 count=2896.0 [grid dp 8..12, e -4..1, 30 configs]
+10:36:17   tune curve T'=4096: dp=10 mj=65536 (e=-3) mean_ops=2301.8 precomp=6722752 count=4096.0 [grid dp 8..12, e -4..1, 30 configs]
+10:36:17   B matched: budget 4192155 -> T' ~ 1254, config of T'=1448 dp=11 mj=131072
+10:36:18   tune C: dp=10 mj=131072 (e=-2) mean_ops=3578.6 precomp=4192155 count=1024.0 [grid dp 9..13, e -4..1, 30 configs]
+10:36:19   tune D: dp=10 mj=65536 (e=-3) mean_ops=3416.9 precomp=1385396 count=1024.0 [grid dp 9..13, e -4..1, 30 configs]
+10:36:19   held-out: P0 4444 N0 3229 B 4023 (T'=1251) C 3763 D 3546 | fails [0, 0, 0, 0, 0]
+10:36:19   R_A_mem: 0.7268 [0.6712, 0.7881] Supported
+10:36:19   R_B_primary: 0.8028 [0.7338, 0.8809] Inconclusive
+10:36:19   R_C_bl: 0.8582 [0.7789, 0.9404] Inconclusive
+10:36:19   R_D_negbudget: 0.7980 [0.7250, 0.8793] Supported
+10:36:19   precomp ratios {"N0_over_P0": 1.2826, "B_over_N0": 1.0, "C_over_N0": 1.0, "D_over_P0": 0.4135}; k* = 749.2 [533.9, 1079.6] (30.7s)
+10:36:19 cell N=2^32 T=4096
+10:36:26   tune P0: dp=10 mj=65536 (e=-3) mean_ops=2301.8 precomp=6722752 count=4096.0 [grid dp 8..12, e -4..1, 30 configs]
+10:36:45   tune N0: dp=10 mj=16384 (e=-5) mean_ops=1675.5 precomp=8930404 count=4096.0 [grid dp 8..12, e -6..1, 40 configs]
+10:36:57   tune curve T'=5793: dp=10 mj=65536 (e=-3) mean_ops=1958.8 precomp=10784327 count=5793.0 [grid dp 8..12, e -4..1, 30 configs]
+10:37:20   tune curve T'=8192: dp=10 mj=65536 (e=-3) mean_ops=1706.0 precomp=17781119 count=8192.0 [grid dp 8..12, e -4..1, 30 configs]
+10:37:27   tune curve T'=11585: dp=9 mj=262144 (e=-2) mean_ops=1447.7 precomp=9023540 count=11585.0 [grid dp 7..11, e -4..1, 30 configs]
+10:37:40   tune curve T'=16384: dp=9 mj=262144 (e=-2) mean_ops=1192.3 precomp=14173710 count=16384.0 [grid dp 7..11, e -4..1, 30 configs]
+10:37:40   B matched: budget 8930404 -> T' ~ 5044, config of T'=5793 dp=10 mj=65536
+10:37:42   tune C: dp=9 mj=262144 (e=-2) mean_ops=1869.7 precomp=8930404 count=4096.0 [grid dp 8..12, e -4..1, 30 configs]
+10:37:43   tune D: dp=10 mj=16384 (e=-5) mean_ops=1788.3 precomp=6722752 count=3401.0 [grid dp 8..12, e -6..1, 40 configs]
+10:37:44   held-out: P0 2243 N0 1716 B 2057 (T'=4959) C 1936 D 1806 | fails [0, 0, 0, 0, 0]
+10:37:44   R_A_mem: 0.7649 [0.7041, 0.8341] Supported
+10:37:44   R_B_primary: 0.8341 [0.7665, 0.9121] Inconclusive
+10:37:44   R_C_bl: 0.8863 [0.8193, 0.9566] Inconclusive
+10:37:44   R_D_negbudget: 0.8050 [0.7439, 0.8732] Inconclusive
+10:37:44   precomp ratios {"N0_over_P0": 1.2987, "B_over_N0": 1.0, "C_over_N0": 1.0, "D_over_P0": 1.0}; k* = 3734.6 [2742.9, 5765.3] (84.6s)
+10:37:44 cell N=2^36 T=256
+10:37:52   tune P0: dp=14 mj=131072 (e=-2) mean_ops=34922.1 precomp=6011259 count=256.0 [grid dp 12..16, e -4..1, 30 configs]
+10:38:07   tune N0: dp=14 mj=131072 (e=-2) mean_ops=24690.4 precomp=8216013 count=256.0 [grid dp 12..16, e -4..1, 30 configs]
+10:38:20   tune curve T'=362: dp=14 mj=131072 (e=-2) mean_ops=29018.7 precomp=9304916 count=362.0 [grid dp 12..16, e -4..1, 30 configs]
+10:38:44   tune curve T'=512: dp=14 mj=131072 (e=-2) mean_ops=24669.4 precomp=15656751 count=512.0 [grid dp 12..16, e -4..1, 30 configs]
+10:38:55   tune curve T'=724: dp=13 mj=65536 (e=-4) mean_ops=20494.0 precomp=7901536 count=724.0 [grid dp 11..15, e -5..1, 35 configs]
+10:39:11   tune curve T'=1024: dp=13 mj=65536 (e=-4) mean_ops=16749.6 precomp=12261773 count=1024.0 [grid dp 11..15, e -5..1, 35 configs]
+10:39:11   B matched: budget 8216013 -> T' ~ 328, config of T'=362 dp=14 mj=131072
+10:39:15   tune C: dp=13 mj=65536 (e=-4) mean_ops=27111.8 precomp=8216013 count=256.0 [grid dp 12..16, e -5..1, 35 configs]
+10:39:19   tune D: dp=13 mj=65536 (e=-4) mean_ops=25562.8 precomp=2535363 count=256.0 [grid dp 12..16, e -5..1, 35 configs]
+10:39:20   held-out: P0 33851 N0 25831 B 32410 (T'=292) C 28261 D 26770 | fails [0, 0, 0, 0, 0]
+10:39:20   R_A_mem: 0.7631 [0.6966, 0.8360] Supported
+10:39:20   R_B_primary: 0.7970 [0.7285, 0.8757] Supported
+10:39:20   R_C_bl: 0.9140 [0.8353, 0.9930] Refuted
+10:39:20   R_D_negbudget: 0.7908 [0.6969, 0.8943] Supported
+10:39:20   precomp ratios {"N0_over_P0": 1.2136, "B_over_N0": 1.0, "C_over_N0": 1.0, "D_over_P0": 0.4337}; k* = 163.4 [86.6, 309.2] (95.6s)
+10:39:20 cell N=2^36 T=1024
+10:39:36   tune P0: dp=13 mj=65536 (e=-4) mean_ops=16749.6 precomp=12261773 count=1024.0 [grid dp 11..15, e -5..1, 35 configs]
+10:40:11   tune N0: dp=13 mj=65536 (e=-4) mean_ops=12315.4 precomp=17049637 count=1024.0 [grid dp 11..15, e -5..1, 35 configs]
+10:40:41   tune curve T'=1448: dp=13 mj=65536 (e=-4) mean_ops=13946.6 precomp=19769151 count=1448.0 [grid dp 11..15, e -5..1, 35 configs]
+10:40:48   tune curve T'=2048: dp=13 mj=131072 (e=-3) mean_ops=12241.3 precomp=32580764 count=2048.0 [grid dp 10..14, e -4..1, 30 configs]
+10:41:05   tune curve T'=2896: dp=12 mj=131072 (e=-4) mean_ops=10199.1 precomp=16440574 count=2896.0 [grid dp 10..14, e -5..1, 35 configs]
+10:41:31   tune curve T'=4096: dp=12 mj=1048576 (e=-1) mean_ops=8712.1 precomp=24848224 count=4096.0 [grid dp 10..14, e -4..1, 30 configs]
+10:41:31   B matched: budget 17049637 -> T' ~ 1301, config of T'=1448 dp=13 mj=65536
+10:41:36   tune C: dp=12 mj=131072 (e=-4) mean_ops=13237.9 precomp=17049637 count=1024.0 [grid dp 11..15, e -5..1, 35 configs]
+10:41:38   tune D: dp=12 mj=262144 (e=-3) mean_ops=12687.2 precomp=5369593 count=1024.0 [grid dp 11..15, e -4..1, 30 configs]
+10:41:40   held-out: P0 17311 N0 13219 B 15758 (T'=1262) C 13545 D 12894 | fails [0, 0, 0, 0, 0]
+10:41:40   R_A_mem: 0.7636 [0.7130, 0.8148] Supported
+10:41:40   R_B_primary: 0.8389 [0.7875, 0.8912] Inconclusive
+10:41:40   R_C_bl: 0.9759 [0.8882, 1.0710] Refuted
+10:41:40   R_D_negbudget: 0.7449 [0.6794, 0.8117] Supported
+10:41:40   precomp ratios {"N0_over_P0": 1.3308, "B_over_N0": 1.0, "C_over_N0": 1.0, "D_over_P0": 0.4244}; k* = 1008.6 [792.2, 1341.8] (140.0s)
+10:41:40 cell N=2^36 T=4096
+10:42:05   tune P0: dp=12 mj=1048576 (e=-1) mean_ops=8712.1 precomp=24848224 count=4096.0 [grid dp 10..14, e -4..1, 30 configs]
+10:43:11   tune N0: dp=12 mj=131072 (e=-4) mean_ops=6435.8 precomp=33566773 count=4096.0 [grid dp 10..14, e -5..1, 35 configs]
+10:44:01   tune curve T'=5793: dp=12 mj=1048576 (e=-1) mean_ops=7408.0 precomp=39459621 count=5793.0 [grid dp 10..14, e -4..1, 30 configs]
+10:48:20   tune curve T'=8192: dp=12 mj=65536 (e=-5) mean_ops=6395.1 precomp=66834596 count=8192.0 [grid dp 10..14, e -6..1, 40 configs]
+10:49:00   tune curve T'=11585: dp=11 mj=131072 (e=-5) mean_ops=5232.2 precomp=32668459 count=11585.0 [grid dp 9..13, e -6..1, 40 configs]
+10:50:13   tune curve T'=16384: dp=11 mj=131072 (e=-5) mean_ops=4333.7 precomp=51199236 count=16384.0 [grid dp 9..13, e -6..1, 40 configs]
+10:50:13   B matched: budget 33566773 -> T' ~ 5132, config of T'=5793 dp=12 mj=1048576
+10:50:19   tune C: dp=11 mj=1048576 (e=-2) mean_ops=6871.7 precomp=33566773 count=4096.0 [grid dp 10..14, e -4..1, 30 configs]
+10:50:25   tune D: dp=11 mj=131072 (e=-5) mean_ops=6696.8 precomp=10506648 count=4096.0 [grid dp 10..14, e -6..1, 40 configs]
+10:50:27   held-out: P0 8837 N0 6505 B 7900 (T'=5028) C 7254 D 6446 | fails [0, 0, 0, 0, 0]
+10:50:27   R_A_mem: 0.7361 [0.6621, 0.8096] Supported
+10:50:27   R_B_primary: 0.8234 [0.7392, 0.9080] Inconclusive
+10:50:27   R_C_bl: 0.8968 [0.8099, 0.9814] Inconclusive
+10:50:27   R_D_negbudget: 0.7294 [0.6594, 0.7992] Supported
+10:50:27   precomp ratios {"N0_over_P0": 1.3147, "B_over_N0": 1.0, "C_over_N0": 1.0, "D_over_P0": 0.4217}; k* = 3387.1 [2389.3, 5111.3] (527.0s)
+10:50:27 summary {"geomean_R_B": 0.8223274476983428, "cells_supported_B": 1, "cells_refuted_B": 0, "primary_verdict": "partly supported"}
+10:50:27 saved <engine-checkout>/interval-precomp/results/equal_precomp_eval_2026-11-24.json and <engine-checkout>/interval-precomp/results/equal_precomp_tuning_2026-11-24.json

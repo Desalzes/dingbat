@@ -1,0 +1,12 @@
+{
+  "seed": 20261117,
+  "targets_per_curve": 10,
+  "pollard_branches": 16,
+  "fixtures": [
+    {"p": 107, "a": 5, "b": 2, "order": 103, "generator": [32, 9], "base_size": 4},
+    {"p": 251, "a": 1, "b": 4, "order": 271, "generator": [85, 45], "base_size": 5},
+    {"p": 541, "a": 0, "b": 2, "order": 571, "generator": [180, 217], "base_size": 5},
+    {"p": 2029, "a": 1, "b": 1, "order": 2083, "generator": [702, 883], "base_size": 7},
+    {"p": 8017, "a": 3, "b": 5, "order": 7901, "generator": [2634, 3871], "base_size": 10}
+  ]
+}

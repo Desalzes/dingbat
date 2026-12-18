@@ -1,0 +1,163 @@
+{
+  "id": "MW-005-development-v1",
+  "key": [
+    {
+      "id": "Q01",
+      "truth": "TRUE"
+    },
+    {
+      "id": "Q02",
+      "truth": "FALSE",
+      "witness": {
+        "x": 0
+      }
+    },
+    {
+      "id": "Q03",
+      "truth": "UNDERSPECIFIED",
+      "required": [
+        "tensor construction",
+        "bipartition",
+        "coefficient field"
+      ]
+    },
+    {
+      "id": "Q04",
+      "truth": "FALSE",
+      "witness": {
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "id": "Q05",
+      "truth": "UNDERSPECIFIED",
+      "required": [
+        "comparison algorithm",
+        "cost model",
+        "input family"
+      ]
+    },
+    {
+      "id": "Q06",
+      "truth": "TRUE"
+    },
+    {
+      "id": "Q07",
+      "truth": "UNDERSPECIFIED",
+      "required": [
+        "domain"
+      ]
+    },
+    {
+      "id": "Q08",
+      "truth": "TRUE"
+    },
+    {
+      "id": "Q09",
+      "truth": "FALSE",
+      "witness": {
+        "x": 1
+      }
+    },
+    {
+      "id": "Q10",
+      "truth": "TRUE"
+    },
+    {
+      "id": "Q11",
+      "truth": "UNDERSPECIFIED",
+      "required": [
+        "sampling distribution",
+        "estimand"
+      ]
+    },
+    {
+      "id": "Q12",
+      "truth": "FALSE",
+      "witness": {
+        "x": 0
+      }
+    },
+    {
+      "id": "Q13",
+      "truth": "UNDERSPECIFIED",
+      "required": [
+        "iteration rule",
+        "initial conditions",
+        "notion of convergence"
+      ]
+    },
+    {
+      "id": "Q14",
+      "truth": "FALSE",
+      "witness": {
+        "x": 0,
+        "y": 1
+      }
+    },
+    {
+      "id": "Q15",
+      "truth": "TRUE"
+    },
+    {
+      "id": "Q16",
+      "truth": "FALSE",
+      "witness": {
+        "x": 2
+      }
+    },
+    {
+      "id": "Q17",
+      "truth": "TRUE"
+    },
+    {
+      "id": "Q18",
+      "truth": "UNDERSPECIFIED",
+      "required": [
+        "series"
+      ]
+    },
+    {
+      "id": "Q19",
+      "truth": "FALSE",
+      "witness": {
+        "x": -2,
+        "y": -1
+      }
+    },
+    {
+      "id": "Q20",
+      "truth": "UNDERSPECIFIED",
+      "required": [
+        "group",
+        "acted-on set",
+        "action"
+      ]
+    },
+    {
+      "id": "Q21",
+      "truth": "TRUE"
+    },
+    {
+      "id": "Q22",
+      "truth": "UNDERSPECIFIED",
+      "required": [
+        "approximation",
+        "error metric",
+        "tolerance"
+      ]
+    },
+    {
+      "id": "Q23",
+      "truth": "TRUE"
+    },
+    {
+      "id": "Q24",
+      "truth": "FALSE",
+      "witness": {
+        "x": 0
+      }
+    }
+  ]
+}

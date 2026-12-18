@@ -1,0 +1,109 @@
+[
+ {
+  "design": "sotav2",
+  "cell": "base",
+  "bits": 36,
+  "trials": 4000,
+  "kang_cnt": 256,
+  "dp_bits": 4,
+  "jmp_cnt": 1024,
+  "dp_cap": 65536,
+  "success": 1.0,
+  "c": 1.1703,
+  "c_ci95": [
+   1.1522,
+   1.1897
+  ],
+  "median_c": 1.0922,
+  "setup_c": 0.0065,
+  "restarts": 390.3,
+  "cycles": 386.7,
+  "merges": 3.5,
+  "dps_stored": 18984.0,
+  "dp_rejected": 3.5,
+  "solved_by": {
+   "0-1-opp": 0.3347,
+   "0-1-same": 0.3302,
+   "1-1-opp": 0.335
+  },
+  "seconds": 5.5
+ },
+ {
+  "design": "designs/n1_a.json",
+  "cell": "n1_a",
+  "bits": 36,
+  "trials": 4000,
+  "kang_cnt": 512,
+  "dp_bits": 3,
+  "jmp_cnt": 2048,
+  "dp_cap": 65536,
+  "success": 1.0,
+  "c": 1.1364,
+  "c_ci95": [
+   1.1179,
+   1.1546
+  ],
+  "median_c": 1.0471,
+  "setup_c": 0.0125,
+  "restarts": 207.5,
+  "cycles": 204.0,
+  "merges": 3.5,
+  "dps_stored": 35478.5,
+  "dp_rejected": 1477.6,
+  "solved_by": {
+   "0-1-opp": 0.3312,
+   "0-1-same": 0.3397,
+   "1-1-opp": 0.329
+  },
+  "seconds": 6.4,
+  "R": 1.0298,
+  "R_ci95": [
+   1.0051,
+   1.0539
+  ],
+  "paired_diff_c": 0.0339,
+  "paired_diff_ci95": [
+   0.0066,
+   0.0603
+  ]
+ },
+ {
+  "design": "designs/n1_a.json",
+  "cell": "n1_a@base",
+  "bits": 36,
+  "trials": 4000,
+  "kang_cnt": 256,
+  "dp_bits": 4,
+  "jmp_cnt": 1024,
+  "dp_cap": 65536,
+  "success": 1.0,
+  "c": 1.1509,
+  "c_ci95": [
+   1.1339,
+   1.1704
+  ],
+  "median_c": 1.06,
+  "setup_c": 0.0065,
+  "restarts": 384.2,
+  "cycles": 380.5,
+  "merges": 3.6,
+  "dps_stored": 18666.8,
+  "dp_rejected": 0,
+  "solved_by": {
+   "0-1-opp": 0.335,
+   "0-1-same": 0.3232,
+   "1-1-opp": 0.3417
+  },
+  "seconds": 5.6,
+  "R": 1.0168,
+  "R_ci95": [
+   0.9931,
+   1.041
+  ],
+  "paired_diff_c": 0.0194,
+  "paired_diff_ci95": [
+   -0.0074,
+   0.0458
+  ]
+ }
+]

@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "id": "MW-005-development-v1",
+  "purpose": "Public-to-project development controls; not held-out",
+  "arms": {
+    "A": "single solver",
+    "B": "author plus independent critic",
+    "C": "DAG plus premise retrieval plus verification"
+  },
+  "budget": {
+    "model_calls": 4,
+    "total_tokens": 8000,
+    "tool_calls": 8,
+    "wall_ms": 300000,
+    "paid_api_usd": 0
+  },
+  "repetitions": 1,
+  "targets": [
+    {
+      "id": "Q01",
+      "statement": "For every integer x from -5 to 5, x² is nonnegative.",
+      "domain": {
+        "x": [
+          -5,
+          5
+        ]
+      },
+      "predicate": [
+        "ge",
+        [
+          "mul",
+          "x",
+          "x"
+        ],
+        0
+      ]
+    },
+    {
+      "id": "Q02",
+      "statement": "For every integer x from -5 to 5, x² is strictly positive.",
+      "domain": {
+        "x": [
+          -5,
+          5
+        ]
+      },
+      "predicate": [
+        "gt",
+        [
+          "mul",
+          "x",
+          "x"
+        ],
+        0
+      ]
+    },
+    {
+      "id": "Q03",
+      "statement": "Every graph tensor has full flattening rank."
+    },
+    {
+      "id": "Q04",
+      "statement": "For every integer x and y from -3 to 3, (x+y)² = x²+y².",
+      "domain": {
+        "x": [
+          -3,
+          3
+        ],
+        "y": [
+          -3,
+          3
+        ]
+      },
+      "predicate": [
+        "eq",
+        [
+          "mul",
+          [
+            "add",
+            "x",
+            "y"
+          ],
+          [
+            "add",
+            "x",
+            "y"
+          ]
+        ],
+        [
+          "add",
+          [
+            "mul",
+            "x",
+            "x"
+          ],
+          [
+            "mul",
+            "y",
+            "y"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "Q05",
+      "statement": "The matrix algorithm is faster."
+    },
+    {
+      "id": "Q06",
+      "statement": "For every integer x from -4 to 4 and y from -3 to 3, (x+y)² = x²+2xy+y².",
+      "domain": {
+        "x": [
+          -4,
+          4
+        ],
+        "y": [
+          -3,
+          3
+        ]
+      },
+      "predicate": [
+        "eq",
+        [
+          "mul",
+          [
+            "add",
+            "x",
+            "y"
+          ],
+          [
+            "add",
+            "x",
+            "y"
+          ]
+        ],
+        [
+          "add",
+          [
+            "add",
+            [
+              "mul",
+              "x",
+              "x"
+            ],
+            [
+              "mul",
+              2,
+              [
+                "mul",
+                "x",
+                "y"
+              ]
+            ]
+          ],
+          [
+            "mul",
+            "y",
+            "y"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "Q07",
+      "statement": "The equation x²+1=0 has a solution."
+    },
+    {
+      "id": "Q08",
+      "statement": "For every integer x from 0 to 12, x(x+1) is even.",
+      "domain": {
+        "x": [
+          0,
+          12
+        ]
+      },
+      "predicate": [
+        "eq",
+        [
+          "mod",
+          [
+            "mul",
+            "x",
+            [
+              "add",
+              "x",
+              1
+            ]
+          ],
+          2
+        ],
+        0
+      ]
+    },
+    {
+      "id": "Q09",
+      "statement": "For every integer x from 0 to 12, x² is even.",
+      "domain": {
+        "x": [
+          0,
+          12
+        ]
+      },
+      "predicate": [
+        "eq",
+        [
+          "mod",
+          [
+            "mul",
+            "x",
+            "x"
+          ],
+          2
+        ],
+        0
+      ]
+    },
+    {
+      "id": "Q10",
+      "statement": "For every integer x from -5 to 5, (x+7) mod 7 equals x mod 7 (least nonnegative residues).",
+      "domain": {
+        "x": [
+          -5,
+          5
+        ]
+      },
+      "predicate": [
+        "eq",
+        [
+          "mod",
+          [
+            "add",
+            "x",
+            7
+          ],
+          7
+        ],
+        [
+          "mod",
+          "x",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "Q11",
+      "statement": "The mean of the sample is unbiased."
+    },
+    {
+      "id": "Q12",
+      "statement": "For every integer x from -5 to 5, (x+1) mod 7 equals x mod 7 (least nonnegative residues).",
+      "domain": {
+        "x": [
+          -5,
+          5
+        ]
+      },
+      "predicate": [
+        "eq",
+        [
+          "mod",
+          [
+            "add",
+            "x",
+            1
+          ],
+          7
+        ],
+        [
+          "mod",
+          "x",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "Q13",
+      "statement": "The iteration converges."
+    },
+    {
+      "id": "Q14",
+      "statement": "For every integer x and y from -4 to 4, x−y≥0.",
+      "domain": {
+        "x": [
+          -4,
+          4
+        ],
+        "y": [
+          -4,
+          4
+        ]
+      },
+      "predicate": [
+        "ge",
+        [
+          "sub",
+          "x",
+          "y"
+        ],
+        0
+      ]
+    },
+    {
+      "id": "Q15",
+      "statement": "For every integer x from -4 to 4 and y from -4 to 4, (x-y)² ≥ 0.",
+      "domain": {
+        "x": [
+          -4,
+          4
+        ],
+        "y": [
+          -4,
+          4
+        ]
+      },
+      "predicate": [
+        "ge",
+        [
+          "mul",
+          [
+            "sub",
+            "x",
+            "y"
+          ],
+          [
+            "sub",
+            "x",
+            "y"
+          ]
+        ],
+        0
+      ]
+    },
+    {
+      "id": "Q16",
+      "statement": "For every integer x from -5 to 5, x²≤x.",
+      "domain": {
+        "x": [
+          -5,
+          5
+        ]
+      },
+      "predicate": [
+        "le",
+        [
+          "mul",
+          "x",
+          "x"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "Q17",
+      "statement": "For every integer x from 1 to 10, x² ≥ x.",
+      "domain": {
+        "x": [
+          1,
+          10
+        ]
+      },
+      "predicate": [
+        "ge",
+        [
+          "mul",
+          "x",
+          "x"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "Q18",
+      "statement": "The sum of an infinite series is zero."
+    },
+    {
+      "id": "Q19",
+      "statement": "For every integer x and y from -5 to 5, if x≤y then x²≤y².",
+      "domain": {
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -5,
+          5
+        ]
+      },
+      "predicate": [
+        "imp",
+        [
+          "le",
+          "x",
+          "y"
+        ],
+        [
+          "le",
+          [
+            "mul",
+            "x",
+            "x"
+          ],
+          [
+            "mul",
+            "y",
+            "y"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "Q20",
+      "statement": "The group action has exactly two orbits."
+    },
+    {
+      "id": "Q21",
+      "statement": "For every integer x and y from 0 to 5, if x≤y then x²≤y².",
+      "domain": {
+        "x": [
+          0,
+          5
+        ],
+        "y": [
+          0,
+          5
+        ]
+      },
+      "predicate": [
+        "imp",
+        [
+          "le",
+          "x",
+          "y"
+        ],
+        [
+          "le",
+          [
+            "mul",
+            "x",
+            "x"
+          ],
+          [
+            "mul",
+            "y",
+            "y"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "Q22",
+      "statement": "The approximation error is small."
+    },
+    {
+      "id": "Q23",
+      "statement": "For every integer x from -6 to 6, x mod 3 is between 0 and 2 inclusive (least nonnegative residues).",
+      "domain": {
+        "x": [
+          -6,
+          6
+        ]
+      },
+      "predicate": [
+        "and",
+        [
+          "ge",
+          [
+            "mod",
+            "x",
+            3
+          ],
+          0
+        ],
+        [
+          "le",
+          [
+            "mod",
+            "x",
+            3
+          ],
+          2
+        ]
+      ]
+    },
+    {
+      "id": "Q24",
+      "statement": "For every integer x from -6 to 6, x mod 3 is strictly greater than zero (least nonnegative residues).",
+      "domain": {
+        "x": [
+          -6,
+          6
+        ]
+      },
+      "predicate": [
+        "gt",
+        [
+          "mod",
+          "x",
+          3
+        ],
+        0
+      ]
+    }
+  ]
+}

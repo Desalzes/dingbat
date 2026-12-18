@@ -1,0 +1,18 @@
+=== replay c2 start 2026-12-14T00:29:19-05:00 (management-session independent replay)
+cmd: cd <engine-checkout>/sources/zeta-lab/hunts/rh_height_lean/lean && nice -n 10 <elan>/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean -DautoImplicit=false -DrelaxedAutoImplicit=false <engine-checkout>/experiments/EF-COMPAT-001/fixtures/C2_ZetaLabCompletenessAudit.lean
+RHHeight100.rh_height_hundred : RHHeight.RHHeight100
+RHHeight100.zero_count_hundred : RHHeight.ZeroCountUpTo 100 29
+RHHeight100.ncount_three_hundred : Zeta23.Ncount 3 100 = 29
+RHHeight.low_height : RHHeight.LowHeight
+RHHeight.toNat_analyticOrderAt_eq_one_iff : ∀ (ρ : ℂ),
+  (analyticOrderAt riemannZeta ρ).toNat = 1 ↔ analyticOrderAt riemannZeta ρ = 1
+RHHeight100.twenty_nine_zeros_on_line_below_hundred : ∃ ts,
+  StrictMono ts ∧ ∀ (k : Fin 29), 0 < ts k ∧ ts k < 100 ∧ riemannZeta (1 / 2 + ↑(ts k) * I) = 0
+'RHHeight100.rh_height_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_count_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.ncount_three_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.low_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.twenty_nine_zeros_on_line_below_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.11
+	Maximum resident set size (kbytes): 3011224
+=== replay c2 exit=0 end 2026-12-14T00:29:45-05:00

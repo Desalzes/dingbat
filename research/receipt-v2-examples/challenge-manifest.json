@@ -1,0 +1,11 @@
+{
+  "schema": "challenge-manifest/1",
+  "frozen_commit": "2222222222222222222222222222222222222222",
+  "challenges": [
+    {
+      "problem_id": "EX-001",
+      "theorem_name": "Example.main",
+      "statement_sha256": "56571d356c4d2d7664092fb9c7e8487281d18e05b45e8c256f58bac6f1499bda"
+    }
+  ]
+}

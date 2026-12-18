@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "cert_id": "EF-COMPAT-001-C2",
+  "problem_id": "EF-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "8efed8fca4e6255f4da85963e6b23ed6bae71b99",
+    "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "recorded_at": "2026-12-14T05:35:04Z",
+    "source_pins": [
+      {
+        "name": "zeta-lab",
+        "url": "https://github.com/teal-sea/zeta-lab",
+        "commit": "31fad9371565f5e0a8117d620355da64e7b653c4",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      },
+      {
+        "name": "mathlib",
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "RHHeight100.rh_height_hundred",
+    "module": "C2_ZetaLabCompletenessAudit",
+    "statement_summary": "Kernel axiom audit of RHHeight100.rh_height_hundred, RHHeight100.zero_count_hundred, RHHeight100.ncount_three_hundred, RHHeight.low_height and RHHeight100.twenty_nine_zeros_on_line_below_hundred (zeta-lab hunts/rh_height_lean, v4.35.0-rc2, vendored Zeta23).",
+    "statement_sha256": "6d4506030cee1d5d5930dd7a858ffb45de60f168af14fd5f8a8ec59a8b41a564"
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "cd <engine-checkout>/sources/zeta-lab/hunts/rh_height_lean/lean && nice -n 10 <elan>/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean -DautoImplicit=false -DrelaxedAutoImplicit=false <engine-checkout>/experiments/EF-COMPAT-001/fixtures/C2_ZetaLabCompletenessAudit.lean",
+    "replay_exit_code": 0,
+    "log_path": "experiments/EF-COMPAT-001/logs/replay/c2.log",
+    "log_sha256": "23b6fe2b5697b16e5047309c7abac010a935c89479453a91b56a48b3416bbe0a"
+  },
+  "witness": {
+    "witness_type": "axiom_audit",
+    "summary": "Independent management-session replay (exit 0, peak RSS 2.87 GB) of the C2 fixture. All 5 audited declarations depend exclusively on [propext, Classical.choice, Quot.sound]; zero sorryAx, zero Lean.ofReduceBool, zero native_decide auxiliaries, zero errors. Printed types:\n  RHHeight100.rh_height_hundred : RHHeight.RHHeight100\n  RHHeight100.zero_count_hundred : RHHeight.ZeroCountUpTo 100 29\n  RHHeight100.ncount_three_hundred : Zeta23.Ncount 3 100 = 29\n  RHHeight.low_height : RHHeight.LowHeight\n  RHHeight.toNat_analyticOrderAt_eq_one_iff : \u2200 (\u03c1 : \u2102),\n  RHHeight100.twenty_nine_zeros_on_line_below_hundred : \u2203 ts,"
+  }
+}

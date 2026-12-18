@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "ECD-001",
+  "title": "Dependency map and constant audit of the ECDLP L[1/2, sqrt(12)] preprint",
+  "route": "ECDLP frontier research (P5)",
+  "status": "CONJECTURED",
+  "novelty": "UNASSESSED",
+  "scope": "Independent audit of an author-stated, primarily AI-generated preprint. Freeze sources, map every lemma Theorem 1.2 depends on, re-derive the single-tape cost, and quantify the bound at concrete sizes with explicit constants. Synthetic instances only; no secp256k1 key work; no claim of attack feasibility.",
+  "statement": {
+    "status": "FROZEN_PENDING_ALIGNMENT",
+    "text": "Kaiyi Zhang, Elliptic Curve Discrete Logarithms in L[1/2] Time (kzoacn/math, release ec-dlog-sqrt12-v1, commit 90fe9f2b74a83b6138af0063688356711ea81b78), Theorem 1.2: a deterministic single-tape algorithm solves the elliptic-curve discrete logarithm over F_q in worst-case time L_q[1/2, sqrt(12)]. The capsule asks (i) which lemmas, propositions and appendix results Theorem 1.2 depends on and the evidence status of each, (ii) whether the displayed cost expression reduces to L_q[1/2, sqrt(12)] with all machine-model charges included, and (iii) what the bound evaluates to at concrete q with every hidden constant made explicit. Theorem 1.1 (unspecified constant, separate Lean-proved algorithm) is out of scope.",
+    "source": "research/notes/ecdlp-lhalf-sqrt12-intake-2026-12-15.md",
+    "source_commit": "ad6a2069d5d8a70acda063a297504f688e967af5"
+  },
+  "evidence": [
+    {
+      "kind": "intake_note",
+      "path": "research/notes/ecdlp-lhalf-sqrt12-intake-2026-12-15.md",
+      "commit": "ad6a2069d5d8a70acda063a297504f688e967af5",
+      "replayed": false,
+      "blob_sha": "5d572f135a71ca977dcdb006f45a6c0c0e6e233c",
+      "role": "direct"
+    },
+    {
+      "kind": "method_precedent",
+      "path": "research/notes/dias-lima-constants-audit-2026-12-17.md",
+      "commit": "ad6a2069d5d8a70acda063a297504f688e967af5",
+      "replayed": true,
+      "blob_sha": "89a990285bee5488e4393287c8323d97dbe5ad4f",
+      "role": "related_control_not_proof"
+    }
+  ],
+  "graph": {
+    "root": "G1",
+    "nodes": [
+      {
+        "id": "G1",
+        "kind": "OR",
+        "status": "OPEN",
+        "children": [
+          "P1"
+        ],
+        "note": "Theorem 1.2 audited: dependency map, complexity derivation and concrete quantification each independently checked."
+      },
+      {
+        "id": "P1",
+        "kind": "AND",
+        "status": "OPEN",
+        "children": [
+          "G2",
+          "G3",
+          "G4",
+          "G5"
+        ]
+      },
+      {
+        "id": "G2",
+        "kind": "OR",
+        "status": "OPEN",
+        "children": [],
+        "note": "Source manifest with immutable pins and SHA-256 digests; the repository's own checksum list is not trusted to authenticate itself."
+      },
+      {
+        "id": "G3",
+        "kind": "OR",
+        "status": "OPEN",
+        "children": [],
+        "note": "Lemma dependency graph for Theorem 1.2 with claim-level statuses."
+      },
+      {
+        "id": "G4",
+        "kind": "OR",
+        "status": "OPEN",
+        "children": [],
+        "note": "Independent single-tape cost derivation reproduces or contradicts L_q[1/2, sqrt(12)]."
+      },
+      {
+        "id": "G5",
+        "kind": "OR",
+        "status": "OPEN",
+        "children": [],
+        "note": "Concrete evaluation at named q with explicit constants, compared with Pollard rho; no attack-feasibility claim."
+      }
+    ]
+  },
+  "next": "Assignment A (source freeze) first; B and C may run in parallel once A's manifest exists."
+}

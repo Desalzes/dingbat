@@ -1,0 +1,1065 @@
+=== a1 start 2026-12-13T15:21:52-05:00 dir=<engine-checkout>/riemann-study/sources/zeta-23-lean/zeta23
+info: mathlib: checking out revision '51e6992efd06126df61a496bebf8f49482a4e129'
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '123d15766ba49356c02ebad2a4462dfe12d79899'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision 'f5c090429dff3cf66cb65562526c9ea6e8edfbcb'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'bb3469a87774349fe01898d8bf2fc6a1ce6411ca'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '222c58dad7706a6e7cae46c0edd65ea881d3ee27'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '7db8190085343afde2f5d2cdcc9bac719b6ec02c'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'ef42f8944eaf5b6cbfbe75d1917d824c7dd6cf33'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '76e1c118b0700b4ceafe99532e887d6431625e1a'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '1319485273bf87833fa472afbcefdedecb16b45f'
+✔ [1/5] Built Cache.Cli (265ms)
+✔ [2/5] Built Cache.Lean (301ms)
+✔ [8/26] Built Cache.Cli:c.o (84ms)
+✔ [9/26] Built Cache.Lean:c.o (88ms)
+✔ [10/26] Built Cache.Infra (315ms)
+✔ [11/26] Built Cache.Infra:c.o (147ms)
+✔ [12/26] Built Cache.IO (1.0s)
+✔ [13/26] Built Cache.Hashing (694ms)
+✔ [14/26] Built Cache.IO:c.o (833ms)
+✔ [15/26] Built Cache.Hashing:c.o (239ms)
+✔ [16/26] Built Cache.Requests (1.3s)
+✔ [17/26] Built Cache.Marker (413ms)
+✔ [18/26] Built Cache.Marker:c.o (79ms)
+✔ [19/26] Built Cache.Query (473ms)
+✔ [20/26] Built Cache.Query:c.o (181ms)
+✔ [21/26] Built Cache.Warning (465ms)
+✔ [22/26] Built Cache.Warning:c.o (151ms)
+✔ [23/26] Built Cache.Requests:c.o (1.6s)
+✔ [24/26] Built Cache.Main (727ms)
+✔ [25/26] Built Cache.Main:c.o (513ms)
+✔ [26/26] Built cache:exe (502ms)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 8681 file(s) from leanprover-community/mathlib4 cache at https://lakecache.blob.core.windows.net/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/8681 = 0%, 55 KB/s], Decompressed: 0Downloaded: 3 file(s) [attempted 3/8681 = 0%, 400 KB/s], Decompressed: 1Downloaded: 15 file(s) [attempted 15/8681 = 0%, 25 KB/s], Decompressed: 14Downloaded: 31 file(s) [attempted 31/8681 = 0%, 138 KB/s], Decompressed: 28Downloaded: 48 file(s) [attempted 48/8681 = 0%, 303 KB/s], Decompressed: 46Downloaded: 61 file(s) [attempted 61/8681 = 0%, 174 KB/s], Decompressed: 59Downloaded: 73 file(s) [attempted 73/8681 = 0%, 25 KB/s], Decompressed: 71Downloaded: 85 file(s) [attempted 85/8681 = 0%, 209 KB/s], Decompressed: 83Downloaded: 97 file(s) [attempted 97/8681 = 1%, 106 KB/s], Decompressed: 96Downloaded: 117 file(s) [attempted 117/8681 = 1%, 213 KB/s], Decompressed: 114Downloaded: 134 file(s) [attempted 134/8681 = 1%, 206 KB/s], Decompressed: 128Downloaded: 142 file(s) [attempted 142/8681 = 1%, 178 KB/s], Decompressed: 139Downloaded: 161 file(s) [attempted 161/8681 = 1%, 144 KB/s], Decompressed: 159Downloaded: 177 file(s) [attempted 177/8681 = 2%, 352 KB/s], Decompressed: 175Downloaded: 193 file(s) [attempted 193/8681 = 2%, 72 KB/s], Decompressed: 190Downloaded: 206 file(s) [attempted 206/8681 = 2%, 49 KB/s], Decompressed: 204Downloaded: 221 file(s) [attempted 221/8681 = 2%, 36 KB/s], Decompressed: 219Downloaded: 232 file(s) [attempted 232/8681 = 2%, 254 KB/s], Decompressed: 230Downloaded: 242 file(s) [attempted 242/8681 = 2%, 45 KB/s], Decompressed: 239Downloaded: 255 file(s) [attempted 255/8681 = 2%, 92 KB/s], Decompressed: 252Downloaded: 272 file(s) [attempted 272/8681 = 3%, 98 KB/s], Decompressed: 268Downloaded: 283 file(s) [attempted 283/8681 = 3%, 26 KB/s], Decompressed: 281Downloaded: 303 file(s) [attempted 303/8681 = 3%, 26 KB/s], Decompressed: 295Downloaded: 319 file(s) [attempted 319/8681 = 3%, 30 KB/s], Decompressed: 314Downloaded: 332 file(s) [attempted 332/8681 = 3%, 267 KB/s], Decompressed: 328Downloaded: 357 file(s) [attempted 357/8681 = 4%, 110 KB/s], Decompressed: 330Downloaded: 370 file(s) [attempted 370/8681 = 4%, 43 KB/s], Decompressed: 365Downloaded: 392 file(s) [attempted 392/8681 = 4%, 113 KB/s], Decompressed: 385Downloaded: 405 file(s) [attempted 405/8681 = 4%, 370 KB/s], Decompressed: 394Downloaded: 416 file(s) [attempted 416/8681 = 4%, 205 KB/s], Decompressed: 410Downloaded: 434 file(s) [attempted 434/8681 = 4%, 70 KB/s], Decompressed: 432Downloaded: 452 file(s) [attempted 452/8681 = 5%, 91 KB/s], Decompressed: 448Downloaded: 463 file(s) [attempted 463/8681 = 5%, 25 KB/s], Decompressed: 454Downloaded: 476 file(s) [attempted 476/8681 = 5%, 269 KB/s], Decompressed: 463Downloaded: 483 file(s) [attempted 483/8681 = 5%, 233 KB/s], Decompressed: 479Downloaded: 494 file(s) [attempted 494/8681 = 5%, 70 KB/s], Decompressed: 487Downloaded: 512 file(s) [attempted 512/8681 = 5%, 54 KB/s], Decompressed: 503Downloaded: 523 file(s) [attempted 523/8681 = 6%, 201 KB/s], Decompressed: 521Downloaded: 534 file(s) [attempted 534/8681 = 6%, 170 KB/s], Decompressed: 527Downloaded: 547 file(s) [attempted 547/8681 = 6%, 25 KB/s], Decompressed: 543Downloaded: 563 file(s) [attempted 563/8681 = 6%, 98 KB/s], Decompressed: 561Downloaded: 579 file(s) [attempted 579/8681 = 6%, 234 KB/s], Decompressed: 574Downloaded: 598 file(s) [attempted 598/8681 = 6%, 188 KB/s], Decompressed: 583Downloaded: 614 file(s) [attempted 614/8681 = 7%, 72 KB/s], Decompressed: 609Downloaded: 632 file(s) [attempted 632/8681 = 7%, 93 KB/s], Decompressed: 629Downloaded: 647 file(s) [attempted 647/8681 = 7%, 519 KB/s], Decompressed: 643Downloaded: 665 file(s) [attempted 665/8681 = 7%, 179 KB/s], Decompressed: 656Downloaded: 686 file(s) [attempted 686/8681 = 7%, 52 KB/s], Decompressed: 676Downloaded: 700 file(s) [attempted 700/8681 = 8%, 64 KB/s], Decompressed: 696Downloaded: 714 file(s) [attempted 714/8681 = 8%, 339 KB/s], Decompressed: 711Downloaded: 731 file(s) [attempted 731/8681 = 8%, 190 KB/s], Decompressed: 718Downloaded: 751 file(s) [attempted 751/8681 = 8%, 46 KB/s], Decompressed: 749Downloaded: 769 file(s) [attempted 769/8681 = 8%, 59 KB/s], Decompressed: 758Downloaded: 778 file(s) [attempted 778/8681 = 8%, 66 KB/s], Decompressed: 776Downloaded: 791 file(s) [attempted 791/8681 = 9%, 130 KB/s], Decompressed: 789Downloaded: 813 file(s) [attempted 813/8681 = 9%, 195 KB/s], Decompressed: 807Downloaded: 827 file(s) [attempted 827/8681 = 9%, 179 KB/s], Decompressed: 824Downloaded: 842 file(s) [attempted 842/8681 = 9%, 16 KB/s], Decompressed: 833Downloaded: 860 file(s) [attempted 860/8681 = 9%, 167 KB/s], Decompressed: 853Downloaded: 871 file(s) [attempted 871/8681 = 10%, 159 KB/s], Decompressed: 869Downloaded: 882 file(s) [attempted 882/8681 = 10%, 348 KB/s], Decompressed: 880Downloaded: 895 file(s) [attempted 895/8681 = 10%, 545 KB/s], Decompressed: 893Downloaded: 913 file(s) [attempted 913/8681 = 10%, 139 KB/s], Decompressed: 909Downloaded: 931 file(s) [attempted 931/8681 = 10%, 260 KB/s], Decompressed: 926Downloaded: 942 file(s) [attempted 942/8681 = 10%, 51 KB/s], Decompressed: 938Downloaded: 958 file(s) [attempted 958/8681 = 11%, 103 KB/s], Decompressed: 955Downloaded: 980 file(s) [attempted 980/8681 = 11%, 153 KB/s], Decompressed: 977Downloaded: 1000 file(s) [attempted 1000/8681 = 11%, 52 KB/s], Decompressed: 997Downloaded: 1017 file(s) [attempted 1017/8681 = 11%, 174 KB/s], Decompressed: 1006Downloaded: 1035 file(s) [attempted 1035/8681 = 11%, 369 KB/s], Decompressed: 1028Downloaded: 1048 file(s) [attempted 1048/8681 = 12%, 364 KB/s], Decompressed: 1044Downloaded: 1057 file(s) [attempted 1057/8681 = 12%, 162 KB/s], Decompressed: 1055Downloaded: 1073 file(s) [attempted 1073/8681 = 12%, 103 KB/s], Decompressed: 1071Downloaded: 1082 file(s) [attempted 1082/8681 = 12%, 48 KB/s], Decompressed: 1079Downloaded: 1093 file(s) [attempted 1093/8681 = 12%, 86 KB/s], Decompressed: 1086Downloaded: 1108 file(s) [attempted 1108/8681 = 12%, 155 KB/s], Decompressed: 1102Downloaded: 1124 file(s) [attempted 1124/8681 = 12%, 62 KB/s], Decompressed: 1119Downloaded: 1133 file(s) [attempted 1133/8681 = 13%, 93 KB/s], Decompressed: 1130Downloaded: 1148 file(s) [attempted 1148/8681 = 13%, 88 KB/s], Decompressed: 1141Downloaded: 1166 file(s) [attempted 1166/8681 = 13%, 203 KB/s], Decompressed: 1164Downloaded: 1177 file(s) [attempted 1177/8681 = 13%, 282 KB/s], Decompressed: 1172Downloaded: 1195 file(s) [attempted 1195/8681 = 13%, 109 KB/s], Decompressed: 1188Downloaded: 1214 file(s) [attempted 1214/8681 = 13%, 18 KB/s], Decompressed: 1197Downloaded: 1221 file(s) [attempted 1221/8681 = 14%, 50 KB/s], Decompressed: 1219Downloaded: 1245 file(s) [attempted 1245/8681 = 14%, 256 KB/s], Decompressed: 1221Downloaded: 1265 file(s) [attempted 1265/8681 = 14%, 134 KB/s], Decompressed: 1250Downloaded: 1276 file(s) [attempted 1276/8681 = 14%, 54 KB/s], Decompressed: 1268Downloaded: 1299 file(s) [attempted 1299/8681 = 14%, 69 KB/s], Decompressed: 1288Downloaded: 1305 file(s) [attempted 1305/8681 = 15%, 206 KB/s], Decompressed: 1301Downloaded: 1316 file(s) [attempted 1316/8681 = 15%, 85 KB/s], Decompressed: 1315Downloaded: 1330 file(s) [attempted 1330/8681 = 15%, 135 KB/s], Decompressed: 1327Downloaded: 1347 file(s) [attempted 1347/8681 = 15%, 57 KB/s], Decompressed: 1341Downloaded: 1365 file(s) [attempted 1365/8681 = 15%, 31 KB/s], Decompressed: 1363Downloaded: 1387 file(s) [attempted 1387/8681 = 15%, 63 KB/s], Decompressed: 1383Downloaded: 1407 file(s) [attempted 1407/8681 = 16%, 121 KB/s], Decompressed: 1403Downloaded: 1425 file(s) [attempted 1425/8681 = 16%, 16 KB/s], Decompressed: 1420Downloaded: 1445 file(s) [attempted 1445/8681 = 16%, 26 KB/s], Decompressed: 1443Downloaded: 1463 file(s) [attempted 1463/8681 = 16%, 75 KB/s], Decompressed: 1460Downloaded: 1474 file(s) [attempted 1474/8681 = 16%, 324 KB/s], Decompressed: 1471Downloaded: 1482 file(s) [attempted 1482/8681 = 17%, 143 KB/s], Decompressed: 1480Downloaded: 1507 file(s) [attempted 1507/8681 = 17%, 9 KB/s], Decompressed: 1502Downloaded: 1515 file(s) [attempted 1515/8681 = 17%, 424 KB/s], Decompressed: 1509Downloaded: 1526 file(s) [attempted 1526/8681 = 17%, 39 KB/s], Decompressed: 1522Downloaded: 1538 file(s) [attempted 1538/8681 = 17%, 25 KB/s], Decompressed: 1536Downloaded: 1560 file(s) [attempted 1560/8681 = 17%, 46 KB/s], Decompressed: 1551Downloaded: 1578 file(s) [attempted 1578/8681 = 18%, 159 KB/s], Decompressed: 1573Downloaded: 1595 file(s) [attempted 1595/8681 = 18%, 268 KB/s], Decompressed: 1593Downloaded: 1613 file(s) [attempted 1613/8681 = 18%, 61 KB/s], Decompressed: 1611Downloaded: 1624 file(s) [attempted 1624/8681 = 18%, 12 KB/s], Decompressed: 1622Downloaded: 1649 file(s) [attempted 1649/8681 = 18%, 76 KB/s], Decompressed: 1644Downloaded: 1662 file(s) [attempted 1662/8681 = 19%, 19 KB/s], Decompressed: 1657Downloaded: 1667 file(s) [attempted 1667/8681 = 19%, 81 KB/s], Decompressed: 1664Downloaded: 1688 file(s) [attempted 1688/8681 = 19%, 47 KB/s], Decompressed: 1684Downloaded: 1700 file(s) [attempted 1700/8681 = 19%, 57 KB/s], Decompressed: 1697Downloaded: 1715 file(s) [attempted 1715/8681 = 19%, 36 KB/s], Decompressed: 1711Downloaded: 1728 file(s) [attempted 1728/8681 = 19%, 58 KB/s], Decompressed: 1724Downloaded: 1746 file(s) [attempted 1746/8681 = 20%, 26 KB/s], Decompressed: 1744Downloaded: 1762 file(s) [attempted 1762/8681 = 20%, 644 KB/s], Decompressed: 1759Downloaded: 1786 file(s) [attempted 1786/8681 = 20%, 91 KB/s], Decompressed: 1784Downloaded: 1804 file(s) [attempted 1804/8681 = 20%, 119 KB/s], Decompressed: 1801Downloaded: 1817 file(s) [attempted 1817/8681 = 20%, 118 KB/s], Decompressed: 1815Downloaded: 1830 file(s) [attempted 1830/8681 = 21%, 673 KB/s], Decompressed: 1828Downloaded: 1844 file(s) [attempted 1844/8681 = 21%, 70 KB/s], Decompressed: 1841Downloaded: 1857 file(s) [attempted 1857/8681 = 21%, 60 KB/s], Decompressed: 1855Downloaded: 1872 file(s) [attempted 1872/8681 = 21%, 89 KB/s], Decompressed: 1870Downloaded: 1886 file(s) [attempted 1886/8681 = 21%, 182 KB/s], Decompressed: 1883Downloaded: 1903 file(s) [attempted 1903/8681 = 21%, 141 KB/s], Decompressed: 1901Downloaded: 1912 file(s) [attempted 1912/8681 = 22%, 31 KB/s], Decompressed: 1908Downloaded: 1914 file(s) [attempted 1914/8681 = 22%, 210 KB/s], Decompressed: 1912Downloaded: 1928 file(s) [attempted 1928/8681 = 22%, 52 KB/s], Decompressed: 1925Downloaded: 1937 file(s) [attempted 1937/8681 = 22%, 56 KB/s], Decompressed: 1934Downloaded: 1950 file(s) [attempted 1950/8681 = 22%, 24 KB/s], Decompressed: 1948Downloaded: 1965 file(s) [attempted 1965/8681 = 22%, 513 KB/s], Decompressed: 1963Downloaded: 1983 file(s) [attempted 1983/8681 = 22%, 29 KB/s], Decompressed: 1965Downloaded: 1985 file(s) [attempted 1985/8681 = 22%, 543 KB/s], Decompressed: 1983Downloaded: 2003 file(s) [attempted 2003/8681 = 23%, 15 KB/s], Decompressed: 1999Downloaded: 2019 file(s) [attempted 2019/8681 = 23%, 13 KB/s], Decompressed: 2014Downloaded: 2038 file(s) [attempted 2038/8681 = 23%, 442 KB/s], Decompressed: 2034Downloaded: 2056 file(s) [attempted 2056/8681 = 23%, 113 KB/s], Decompressed: 2054Downloaded: 2074 file(s) [attempted 2074/8681 = 23%, 619 KB/s], Decompressed: 2072Downloaded: 2081 file(s) [attempted 2081/8681 = 23%, 227 KB/s], Decompressed: 2078Downloaded: 2098 file(s) [attempted 2098/8681 = 24%, 8 KB/s], Decompressed: 2096Downloaded: 2123 file(s) [attempted 2123/8681 = 24%, 99 KB/s], Decompressed: 2118Downloaded: 2143 file(s) [attempted 2143/8681 = 24%, 500 KB/s], Decompressed: 2140Downloaded: 2156 file(s) [attempted 2156/8681 = 24%, 25 KB/s], Decompressed: 2151Downloaded: 2167 file(s) [attempted 2167/8681 = 24%, 546 KB/s], Decompressed: 2165Downloaded: 2180 file(s) [attempted 2180/8681 = 25%, 68 KB/s], Decompressed: 2178Downloaded: 2195 file(s) [attempted 2195/8681 = 25%, 25 KB/s], Decompressed: 2191Downloaded: 2207 file(s) [attempted 2207/8681 = 25%, 24 KB/s], Decompressed: 2205Downloaded: 2218 file(s) [attempted 2218/8681 = 25%, 20 KB/s], Decompressed: 2216Downloaded: 2231 file(s) [attempted 2231/8681 = 25%, 216 KB/s], Decompressed: 2229Downloaded: 2245 file(s) [attempted 2245/8681 = 25%, 42 KB/s], Decompressed: 2240Downloaded: 2260 file(s) [attempted 2260/8681 = 26%, 147 KB/s], Decompressed: 2258Downloaded: 2281 file(s) [attempted 2281/8681 = 26%, 254 KB/s], Decompressed: 2275Downloaded: 2298 file(s) [attempted 2298/8681 = 26%, 92 KB/s], Decompressed: 2295Downloaded: 2304 file(s) [attempted 2304/8681 = 26%, 366 KB/s], Decompressed: 2302Downloaded: 2326 file(s) [attempted 2326/8681 = 26%, 42 KB/s], Decompressed: 2324Downloaded: 2337 file(s) [attempted 2337/8681 = 26%, 44 KB/s], Decompressed: 2335Downloaded: 2344 file(s) [attempted 2344/8681 = 27%, 93 KB/s], Decompressed: 2342Downloaded: 2360 file(s) [attempted 2360/8681 = 27%, 90 KB/s], Decompressed: 2349Downloaded: 2377 file(s) [attempted 2377/8681 = 27%, 118 KB/s], Decompressed: 2368Downloaded: 2393 file(s) [attempted 2393/8681 = 27%, 146 KB/s], Decompressed: 2391Downloaded: 2411 file(s) [attempted 2411/8681 = 27%, 78 KB/s], Decompressed: 2408Downloaded: 2417 file(s) [attempted 2417/8681 = 27%, 137 KB/s], Decompressed: 2413Downloaded: 2433 file(s) [attempted 2433/8681 = 28%, 61 KB/s], Decompressed: 2431Downloaded: 2448 file(s) [attempted 2448/8681 = 28%, 15 KB/s], Decompressed: 2444Downloaded: 2462 file(s) [attempted 2462/8681 = 28%, 108 KB/s], Decompressed: 2457Downloaded: 2484 file(s) [attempted 2484/8681 = 28%, 60 KB/s], Decompressed: 2479Downloaded: 2493 file(s) [attempted 2493/8681 = 28%, 543 KB/s], Decompressed: 2490Downloaded: 2506 file(s) [attempted 2506/8681 = 28%, 92 KB/s], Decompressed: 2501Downloaded: 2528 file(s) [attempted 2528/8681 = 29%, 184 KB/s], Decompressed: 2526Downloaded: 2537 file(s) [attempted 2537/8681 = 29%, 137 KB/s], Decompressed: 2535Downloaded: 2557 file(s) [attempted 2557/8681 = 29%, 132 KB/s], Decompressed: 2555Downloaded: 2577 file(s) [attempted 2577/8681 = 29%, 188 KB/s], Decompressed: 2574Downloaded: 2590 file(s) [attempted 2590/8681 = 29%, 139 KB/s], Decompressed: 2588Downloaded: 2612 file(s) [attempted 2612/8681 = 30%, 46 KB/s], Decompressed: 2610Downloaded: 2623 file(s) [attempted 2623/8681 = 30%, 139 KB/s], Decompressed: 2619Downloaded: 2632 file(s) [attempted 2632/8681 = 30%, 158 KB/s], Decompressed: 2630Downloaded: 2650 file(s) [attempted 2650/8681 = 30%, 160 KB/s], Decompressed: 2648Downloaded: 2665 file(s) [attempted 2665/8681 = 30%, 140 KB/s], Decompressed: 2663Downloaded: 2672 file(s) [attempted 2672/8681 = 30%, 700 KB/s], Decompressed: 2670Downloaded: 2694 file(s) [attempted 2694/8681 = 31%, 122 KB/s], Decompressed: 2683Downloaded: 2712 file(s) [attempted 2712/8681 = 31%, 69 KB/s], Decompressed: 2707Downloaded: 2727 file(s) [attempted 2727/8681 = 31%, 138 KB/s], Decompressed: 2725Downloaded: 2741 file(s) [attempted 2741/8681 = 31%, 16 KB/s], Decompressed: 2738Downloaded: 2761 file(s) [attempted 2761/8681 = 31%, 158 KB/s], Decompressed: 2758Downloaded: 2778 file(s) [attempted 2778/8681 = 32%, 54 KB/s], Decompressed: 2776Downloaded: 2789 file(s) [attempted 2789/8681 = 32%, 183 KB/s], Decompressed: 2787Downloaded: 2820 file(s) [attempted 2820/8681 = 32%, 63 KB/s], Decompressed: 2818Downloaded: 2832 file(s) [attempted 2832/8681 = 32%, 27 KB/s], Decompressed: 2829Downloaded: 2847 file(s) [attempted 2847/8681 = 32%, 110 KB/s], Decompressed: 2842Downloaded: 2858 file(s) [attempted 2858/8681 = 32%, 28 KB/s], Decompressed: 2856Downloaded: 2871 file(s) [attempted 2871/8681 = 33%, 36 KB/s], Decompressed: 2869Downloaded: 2887 file(s) [attempted 2887/8681 = 33%, 10 KB/s], Decompressed: 2882Downloaded: 2900 file(s) [attempted 2900/8681 = 33%, 12 KB/s], Decompressed: 2898Downloaded: 2911 file(s) [attempted 2911/8681 = 33%, 103 KB/s], Decompressed: 2902Downloaded: 2924 file(s) [attempted 2924/8681 = 33%, 67 KB/s], Decompressed: 2920Downloaded: 2941 file(s) [attempted 2941/8681 = 33%, 146 KB/s], Decompressed: 2938Downloaded: 2951 file(s) [attempted 2951/8681 = 33%, 7 KB/s], Decompressed: 2949Downloaded: 2965 file(s) [attempted 2965/8681 = 34%, 192 KB/s], Decompressed: 2962Downloaded: 2980 file(s) [attempted 2980/8681 = 34%, 274 KB/s], Decompressed: 2978Downloaded: 2998 file(s) [attempted 2998/8681 = 34%, 40 KB/s], Decompressed: 2995Downloaded: 3009 file(s) [attempted 3009/8681 = 34%, 14 KB/s], Decompressed: 3006Downloaded: 3020 file(s) [attempted 3020/8681 = 34%, 77 KB/s], Decompressed: 3017Downloaded: 3029 file(s) [attempted 3029/8681 = 34%, 278 KB/s], Decompressed: 3026Downloaded: 3048 file(s) [attempted 3048/8681 = 35%, 27 KB/s], Decompressed: 3044Downloaded: 3062 file(s) [attempted 3062/8681 = 35%, 79 KB/s], Decompressed: 3057Downloaded: 3071 file(s) [attempted 3071/8681 = 35%, 207 KB/s], Decompressed: 3066Downloaded: 3079 file(s) [attempted 3079/8681 = 35%, 99 KB/s], Decompressed: 3073Downloaded: 3093 file(s) [attempted 3093/8681 = 35%, 56 KB/s], Decompressed: 3088Downloaded: 3110 file(s) [attempted 3110/8681 = 35%, 52 KB/s], Decompressed: 3108Downloaded: 3124 file(s) [attempted 3124/8681 = 35%, 94 KB/s], Decompressed: 3119Downloaded: 3137 file(s) [attempted 3137/8681 = 36%, 629 KB/s], Decompressed: 3135Downloaded: 3153 file(s) [attempted 3153/8681 = 36%, 176 KB/s], Decompressed: 3150Downloaded: 3164 file(s) [attempted 3164/8681 = 36%, 133 KB/s], Decompressed: 3161Downloaded: 3181 file(s) [attempted 3181/8681 = 36%, 105 KB/s], Decompressed: 3179Downloaded: 3192 file(s) [attempted 3192/8681 = 36%, 322 KB/s], Decompressed: 3190Downloaded: 3212 file(s) [attempted 3212/8681 = 37%, 124 KB/s], Decompressed: 3208Downloaded: 3223 file(s) [attempted 3223/8681 = 37%, 25 KB/s], Decompressed: 3221Downloaded: 3239 file(s) [attempted 3239/8681 = 37%, 11 KB/s], Decompressed: 3237Downloaded: 3250 file(s) [attempted 3250/8681 = 37%, 481 KB/s], Decompressed: 3248Downloaded: 3263 file(s) [attempted 3263/8681 = 37%, 64 KB/s], Decompressed: 3257Downloaded: 3277 file(s) [attempted 3277/8681 = 37%, 46 KB/s], Decompressed: 3274Downloaded: 3290 file(s) [attempted 3290/8681 = 37%, 157 KB/s], Decompressed: 3285Downloaded: 3305 file(s) [attempted 3305/8681 = 38%, 68 KB/s], Decompressed: 3303Downloaded: 3319 file(s) [attempted 3319/8681 = 38%, 85 KB/s], Decompressed: 3316Downloaded: 3325 file(s) [attempted 3325/8681 = 38%, 429 KB/s], Decompressed: 3323Downloaded: 3345 file(s) [attempted 3345/8681 = 38%, 55 KB/s], Decompressed: 3343Downloaded: 3363 file(s) [attempted 3363/8681 = 38%, 65 KB/s], Decompressed: 3361Downloaded: 3374 file(s) [attempted 3374/8681 = 38%, 68 KB/s], Decompressed: 3372Downloaded: 3396 file(s) [attempted 3396/8681 = 39%, 142 KB/s], Decompressed: 3392Downloaded: 3410 file(s) [attempted 3410/8681 = 39%, 246 KB/s], Decompressed: 3407Downloaded: 3429 file(s) [attempted 3429/8681 = 39%, 96 KB/s], Decompressed: 3427Downloaded: 3443 file(s) [attempted 3443/8681 = 39%, 17 KB/s], Decompressed: 3438Downloaded: 3460 file(s) [attempted 3460/8681 = 39%, 36 KB/s], Decompressed: 3456Downloaded: 3478 file(s) [attempted 3478/8681 = 40%, 165 KB/s], Decompressed: 3476Downloaded: 3491 file(s) [attempted 3491/8681 = 40%, 458 KB/s], Decompressed: 3489Downloaded: 3505 file(s) [attempted 3505/8681 = 40%, 217 KB/s], Decompressed: 3503Downloaded: 3529 file(s) [attempted 3529/8681 = 40%, 35 KB/s], Decompressed: 3525Downloaded: 3540 file(s) [attempted 3540/8681 = 40%, 161 KB/s], Decompressed: 3538Downloaded: 3553 file(s) [attempted 3553/8681 = 40%, 36 KB/s], Decompressed: 3547Downloaded: 3565 file(s) [attempted 3565/8681 = 41%, 16 KB/s], Decompressed: 3562Downloaded: 3576 file(s) [attempted 3576/8681 = 41%, 202 KB/s], Decompressed: 3573Downloaded: 3580 file(s) [attempted 3580/8681 = 41%, 30 KB/s], Decompressed: 3578Downloaded: 3600 file(s) [attempted 3600/8681 = 41%, 44 KB/s], Decompressed: 3593Downloaded: 3613 file(s) [attempted 3613/8681 = 41%, 6 KB/s], Decompressed: 3609Downloaded: 3631 file(s) [attempted 3631/8681 = 41%, 176 KB/s], Decompressed: 3629Downloaded: 3651 file(s) [attempted 3651/8681 = 42%, 320 KB/s], Decompressed: 3649Downloaded: 3669 file(s) [attempted 3669/8681 = 42%, 23 KB/s], Decompressed: 3664Downloaded: 3682 file(s) [attempted 3682/8681 = 42%, 48 KB/s], Decompressed: 3680Downloaded: 3697 file(s) [attempted 3697/8681 = 42%, 161 KB/s], Decompressed: 3695Downloaded: 3706 file(s) [attempted 3706/8681 = 42%, 318 KB/s], Decompressed: 3704Downloaded: 3720 file(s) [attempted 3720/8681 = 42%, 35 KB/s], Decompressed: 3717Downloaded: 3737 file(s) [attempted 3737/8681 = 43%, 123 KB/s], Decompressed: 3735Downloaded: 3753 file(s) [attempted 3753/8681 = 43%, 156 KB/s], Decompressed: 3751Downloaded: 3771 file(s) [attempted 3771/8681 = 43%, 24 KB/s], Decompressed: 3766Downloaded: 3784 file(s) [attempted 3784/8681 = 43%, 20 KB/s], Decompressed: 3779Downloaded: 3797 file(s) [attempted 3797/8681 = 43%, 259 KB/s], Decompressed: 3793Downloaded: 3817 file(s) [attempted 3817/8681 = 43%, 64 KB/s], Decompressed: 3813Downloaded: 3833 file(s) [attempted 3833/8681 = 44%, 31 KB/s], Decompressed: 3830Downloaded: 3844 file(s) [attempted 3844/8681 = 44%, 135 KB/s], Decompressed: 3841Downloaded: 3855 file(s) [attempted 3855/8681 = 44%, 200 KB/s], Decompressed: 3853Downloaded: 3875 file(s) [attempted 3875/8681 = 44%, 52 KB/s], Decompressed: 3868Downloaded: 3892 file(s) [attempted 3892/8681 = 44%, 357 KB/s], Decompressed: 3886Downloaded: 3906 file(s) [attempted 3906/8681 = 44%, 38 KB/s], Decompressed: 3903Downloaded: 3923 file(s) [attempted 3923/8681 = 45%, 60 KB/s], Decompressed: 3921Downloaded: 3941 file(s) [attempted 3941/8681 = 45%, 23 KB/s], Decompressed: 3937Downloaded: 3957 file(s) [attempted 3957/8681 = 45%, 167 KB/s], Decompressed: 3954Downloaded: 3968 file(s) [attempted 3968/8681 = 45%, 33 KB/s], Decompressed: 3965Downloaded: 3985 file(s) [attempted 3985/8681 = 45%, 217 KB/s], Decompressed: 3983Downloaded: 4003 file(s) [attempted 4003/8681 = 46%, 63 KB/s], Decompressed: 3996Downloaded: 4012 file(s) [attempted 4012/8681 = 46%, 30 KB/s], Decompressed: 4008Downloaded: 4034 file(s) [attempted 4034/8681 = 46%, 16 KB/s], Decompressed: 4032Downloaded: 4056 file(s) [attempted 4056/8681 = 46%, 92 KB/s], Decompressed: 4052Downloaded: 4078 file(s) [attempted 4078/8681 = 46%, 170 KB/s], Decompressed: 4076Downloaded: 4087 file(s) [attempted 4087/8681 = 47%, 847 KB/s], Decompressed: 4085Downloaded: 4103 file(s) [attempted 4103/8681 = 47%, 227 KB/s], Decompressed: 4101Downloaded: 4114 file(s) [attempted 4114/8681 = 47%, 23 KB/s], Decompressed: 4112Downloaded: 4118 file(s) [attempted 4118/8681 = 47%, 142 KB/s], Decompressed: 4116Downloaded: 4125 file(s) [attempted 4125/8681 = 47%, 58 KB/s], Decompressed: 4123Downloaded: 4138 file(s) [attempted 4138/8681 = 47%, 25 KB/s], Decompressed: 4136Downloaded: 4156 file(s) [attempted 4156/8681 = 47%, 148 KB/s], Decompressed: 4154Downloaded: 4169 file(s) [attempted 4169/8681 = 48%, 86 KB/s], Decompressed: 4167Downloaded: 4180 file(s) [attempted 4180/8681 = 48%, 42 KB/s], Decompressed: 4176Downloaded: 4191 file(s) [attempted 4191/8681 = 48%, 266 KB/s], Decompressed: 4189Downloaded: 4209 file(s) [attempted 4209/8681 = 48%, 66 KB/s], Decompressed: 4207Downloaded: 4222 file(s) [attempted 4222/8681 = 48%, 47 KB/s], Decompressed: 4220Downloaded: 4229 file(s) [attempted 4229/8681 = 48%, 23 KB/s], Decompressed: 4222Downloaded: 4247 file(s) [attempted 4247/8681 = 48%, 30 KB/s], Decompressed: 4242Downloaded: 4271 file(s) [attempted 4271/8681 = 49%, 168 KB/s], Decompressed: 4267Downloaded: 4284 file(s) [attempted 4284/8681 = 49%, 98 KB/s], Decompressed: 4282Downloaded: 4291 file(s) [attempted 4291/8681 = 49%, 109 KB/s], Decompressed: 4289Downloaded: 4307 file(s) [attempted 4307/8681 = 49%, 70 KB/s], Decompressed: 4304Downloaded: 4324 file(s) [attempted 4324/8681 = 49%, 90 KB/s], Decompressed: 4322Downloaded: 4338 file(s) [attempted 4338/8681 = 49%, 285 KB/s], Decompressed: 4335Downloaded: 4355 file(s) [attempted 4355/8681 = 50%, 131 KB/s], Decompressed: 4353Downloaded: 4371 file(s) [attempted 4371/8681 = 50%, 98 KB/s], Decompressed: 4366Downloaded: 4389 file(s) [attempted 4389/8681 = 50%, 142 KB/s], Decompressed: 4386Downloaded: 4400 file(s) [attempted 4400/8681 = 50%, 164 KB/s], Decompressed: 4397Downloaded: 4415 file(s) [attempted 4415/8681 = 50%, 16 KB/s], Decompressed: 4413Downloaded: 4426 file(s) [attempted 4426/8681 = 50%, 269 KB/s], Decompressed: 4420Downloaded: 4440 file(s) [attempted 4440/8681 = 51%, 79 KB/s], Decompressed: 4437Downloaded: 4455 file(s) [attempted 4455/8681 = 51%, 201 KB/s], Decompressed: 4453Downloaded: 4464 file(s) [attempted 4464/8681 = 51%, 36 KB/s], Decompressed: 4459Downloaded: 4479 file(s) [attempted 4479/8681 = 51%, 313 KB/s], Decompressed: 4477Downloaded: 4490 file(s) [attempted 4490/8681 = 51%, 34 KB/s], Decompressed: 4488Downloaded: 4510 file(s) [attempted 4510/8681 = 51%, 29 KB/s], Decompressed: 4504Downloaded: 4528 file(s) [attempted 4528/8681 = 52%, 66 KB/s], Decompressed: 4526Downloaded: 4546 file(s) [attempted 4546/8681 = 52%, 294 KB/s], Decompressed: 4544Downloaded: 4561 file(s) [attempted 4561/8681 = 52%, 56 KB/s], Decompressed: 4559Downloaded: 4577 file(s) [attempted 4577/8681 = 52%, 264 KB/s], Decompressed: 4575Downloaded: 4592 file(s) [attempted 4592/8681 = 52%, 280 KB/s], Decompressed: 4590Downloaded: 4612 file(s) [attempted 4612/8681 = 53%, 19 KB/s], Decompressed: 4610Downloaded: 4628 file(s) [attempted 4628/8681 = 53%, 144 KB/s], Decompressed: 4623Downloaded: 4641 file(s) [attempted 4641/8681 = 53%, 12 KB/s], Decompressed: 4631Downloaded: 4659 file(s) [attempted 4659/8681 = 53%, 120 KB/s], Decompressed: 4654Downloaded: 4676 file(s) [attempted 4676/8681 = 53%, 33 KB/s], Decompressed: 4670Downloaded: 4692 file(s) [attempted 4692/8681 = 54%, 69 KB/s], Decompressed: 4688Downloaded: 4699 file(s) [attempted 4699/8681 = 54%, 55 KB/s], Decompressed: 4696Downloaded: 4714 file(s) [attempted 4714/8681 = 54%, 188 KB/s], Decompressed: 4712Downloaded: 4719 file(s) [attempted 4719/8681 = 54%, 289 KB/s], Decompressed: 4716Downloaded: 4732 file(s) [attempted 4732/8681 = 54%, 12 KB/s], Decompressed: 4730Downloaded: 4741 file(s) [attempted 4741/8681 = 54%, 20 KB/s], Decompressed: 4734Downloaded: 4758 file(s) [attempted 4758/8681 = 54%, 41 KB/s], Decompressed: 4752Downloaded: 4777 file(s) [attempted 4777/8681 = 55%, 16 KB/s], Decompressed: 4770Downloaded: 4792 file(s) [attempted 4792/8681 = 55%, 44 KB/s], Decompressed: 4789Downloaded: 4812 file(s) [attempted 4812/8681 = 55%, 184 KB/s], Decompressed: 4807Downloaded: 4829 file(s) [attempted 4829/8681 = 55%, 475 KB/s], Decompressed: 4827Downloaded: 4840 file(s) [attempted 4840/8681 = 55%, 184 KB/s], Decompressed: 4838Downloaded: 4854 file(s) [attempted 4854/8681 = 55%, 139 KB/s], Decompressed: 4851Downloaded: 4876 file(s) [attempted 4876/8681 = 56%, 40 KB/s], Decompressed: 4874Downloaded: 4891 file(s) [attempted 4891/8681 = 56%, 155 KB/s], Decompressed: 4889Downloaded: 4905 file(s) [attempted 4905/8681 = 56%, 213 KB/s], Decompressed: 4902Downloaded: 4922 file(s) [attempted 4922/8681 = 56%, 126 KB/s], Decompressed: 4920Downloaded: 4944 file(s) [attempted 4944/8681 = 56%, 135 KB/s], Decompressed: 4940Downloaded: 4960 file(s) [attempted 4960/8681 = 57%, 25 KB/s], Decompressed: 4958Downloaded: 4967 file(s) [attempted 4967/8681 = 57%, 225 KB/s], Decompressed: 4964Downloaded: 4987 file(s) [attempted 4987/8681 = 57%, 49 KB/s], Decompressed: 4984Downloaded: 4998 file(s) [attempted 4998/8681 = 57%, 367 KB/s], Decompressed: 4995Downloaded: 5015 file(s) [attempted 5015/8681 = 57%, 586 KB/s], Decompressed: 5011Downloaded: 5029 file(s) [attempted 5029/8681 = 57%, 155 KB/s], Decompressed: 5015Downloaded: 5046 file(s) [attempted 5046/8681 = 58%, 202 KB/s], Decompressed: 5044Downloaded: 5064 file(s) [attempted 5064/8681 = 58%, 191 KB/s], Decompressed: 5062Downloaded: 5077 file(s) [attempted 5077/8681 = 58%, 147 KB/s], Decompressed: 5075Downloaded: 5097 file(s) [attempted 5097/8681 = 58%, 57 KB/s], Decompressed: 5095Downloaded: 5119 file(s) [attempted 5119/8681 = 58%, 51 KB/s], Decompressed: 5115Downloaded: 5131 file(s) [attempted 5131/8681 = 59%, 187 KB/s], Decompressed: 5128Downloaded: 5148 file(s) [attempted 5148/8681 = 59%, 56 KB/s], Decompressed: 5146Downloaded: 5173 file(s) [attempted 5173/8681 = 59%, 173 KB/s], Decompressed: 5170Downloaded: 5188 file(s) [attempted 5188/8681 = 59%, 79 KB/s], Decompressed: 5186Downloaded: 5213 file(s) [attempted 5213/8681 = 60%, 71 KB/s], Decompressed: 5210Downloaded: 5217 file(s) [attempted 5217/8681 = 60%, 133 KB/s], Decompressed: 5215Downloaded: 5228 file(s) [attempted 5228/8681 = 60%, 62 KB/s], Decompressed: 5226Downloaded: 5241 file(s) [attempted 5241/8681 = 60%, 27 KB/s], Decompressed: 5239Downloaded: 5252 file(s) [attempted 5252/8681 = 60%, 35 KB/s], Decompressed: 5250Downloaded: 5266 file(s) [attempted 5266/8681 = 60%, 155 KB/s], Decompressed: 5263Downloaded: 5286 file(s) [attempted 5286/8681 = 60%, 152 KB/s], Decompressed: 5281Downloaded: 5299 file(s) [attempted 5299/8681 = 61%, 53 KB/s], Decompressed: 5292Downloaded: 5308 file(s) [attempted 5308/8681 = 61%, 140 KB/s], Decompressed: 5306Downloaded: 5328 file(s) [attempted 5328/8681 = 61%, 44 KB/s], Decompressed: 5325Downloaded: 5350 file(s) [attempted 5350/8681 = 61%, 64 KB/s], Decompressed: 5345Downloaded: 5363 file(s) [attempted 5363/8681 = 61%, 36 KB/s], Decompressed: 5359Downloaded: 5376 file(s) [attempted 5376/8681 = 61%, 50 KB/s], Decompressed: 5372Downloaded: 5394 file(s) [attempted 5394/8681 = 62%, 319 KB/s], Decompressed: 5392Downloaded: 5407 file(s) [attempted 5407/8681 = 62%, 187 KB/s], Decompressed: 5405Downloaded: 5422 file(s) [attempted 5422/8681 = 62%, 177 KB/s], Decompressed: 5419Downloaded: 5434 file(s) [attempted 5434/8681 = 62%, 90 KB/s], Decompressed: 5432Downloaded: 5454 file(s) [attempted 5454/8681 = 62%, 141 KB/s], Decompressed: 5452Downloaded: 5465 file(s) [attempted 5465/8681 = 62%, 163 KB/s], Decompressed: 5463Downloaded: 5478 file(s) [attempted 5478/8681 = 63%, 349 KB/s], Decompressed: 5476Downloaded: 5496 file(s) [attempted 5496/8681 = 63%, 50 KB/s], Decompressed: 5492Downloaded: 5507 file(s) [attempted 5507/8681 = 63%, 190 KB/s], Decompressed: 5505Downloaded: 5518 file(s) [attempted 5518/8681 = 63%, 251 KB/s], Decompressed: 5516Downloaded: 5531 file(s) [attempted 5531/8681 = 63%, 653 KB/s], Decompressed: 5529Downloaded: 5547 file(s) [attempted 5547/8681 = 63%, 152 KB/s], Decompressed: 5543Downloaded: 5567 file(s) [attempted 5567/8681 = 64%, 12 KB/s], Decompressed: 5562Downloaded: 5585 file(s) [attempted 5585/8681 = 64%, 69 KB/s], Decompressed: 5580Downloaded: 5596 file(s) [attempted 5596/8681 = 64%, 326 KB/s], Decompressed: 5591Downloaded: 5611 file(s) [attempted 5611/8681 = 64%, 80 KB/s], Decompressed: 5609Downloaded: 5627 file(s) [attempted 5627/8681 = 64%, 313 KB/s], Decompressed: 5625Downloaded: 5651 file(s) [attempted 5651/8681 = 65%, 181 KB/s], Decompressed: 5649Downloaded: 5669 file(s) [attempted 5669/8681 = 65%, 12 KB/s], Decompressed: 5667Downloaded: 5684 file(s) [attempted 5684/8681 = 65%, 131 KB/s], Decompressed: 5682Downloaded: 5700 file(s) [attempted 5700/8681 = 65%, 26 KB/s], Decompressed: 5691Downloaded: 5711 file(s) [attempted 5711/8681 = 65%, 81 KB/s], Decompressed: 5706Downloaded: 5733 file(s) [attempted 5733/8681 = 66%, 185 KB/s], Decompressed: 5729Downloaded: 5746 file(s) [attempted 5746/8681 = 66%, 380 KB/s], Decompressed: 5744Downloaded: 5757 file(s) [attempted 5757/8681 = 66%, 89 KB/s], Decompressed: 5753Downloaded: 5768 file(s) [attempted 5768/8681 = 66%, 43 KB/s], Decompressed: 5766Downloaded: 5791 file(s) [attempted 5791/8681 = 66%, 116 KB/s], Decompressed: 5786Downloaded: 5799 file(s) [attempted 5799/8681 = 66%, 244 KB/s], Decompressed: 5797Downloaded: 5808 file(s) [attempted 5808/8681 = 66%, 122 KB/s], Decompressed: 5806Downloaded: 5819 file(s) [attempted 5819/8681 = 67%, 283 KB/s], Decompressed: 5817Downloaded: 5830 file(s) [attempted 5830/8681 = 67%, 31 KB/s], Decompressed: 5828Downloaded: 5844 file(s) [attempted 5844/8681 = 67%, 13 KB/s], Decompressed: 5839Downloaded: 5857 file(s) [attempted 5857/8681 = 67%, 117 KB/s], Decompressed: 5853Downloaded: 5877 file(s) [attempted 5877/8681 = 67%, 90 KB/s], Decompressed: 5875Downloaded: 5888 file(s) [attempted 5888/8681 = 67%, 519 KB/s], Decompressed: 5884Downloaded: 5912 file(s) [attempted 5912/8681 = 68%, 91 KB/s], Decompressed: 5908Downloaded: 5928 file(s) [attempted 5928/8681 = 68%, 256 KB/s], Decompressed: 5917Downloaded: 5952 file(s) [attempted 5952/8681 = 68%, 44 KB/s], Decompressed: 5941Downloaded: 5966 file(s) [attempted 5966/8681 = 68%, 121 KB/s], Decompressed: 5963Downloaded: 5983 file(s) [attempted 5983/8681 = 68%, 180 KB/s], Decompressed: 5977Downloaded: 6008 file(s) [attempted 6008/8681 = 69%, 114 KB/s], Decompressed: 5988Downloaded: 6014 file(s) [attempted 6014/8681 = 69%, 35 KB/s], Decompressed: 6010Downloaded: 6028 file(s) [attempted 6028/8681 = 69%, 125 KB/s], Decompressed: 6025Downloaded: 6045 file(s) [attempted 6045/8681 = 69%, 68 KB/s], Decompressed: 6043Downloaded: 6056 file(s) [attempted 6056/8681 = 69%, 190 KB/s], Decompressed: 6054Downloaded: 6079 file(s) [attempted 6079/8681 = 70%, 137 KB/s], Decompressed: 6076Downloaded: 6092 file(s) [attempted 6092/8681 = 70%, 425 KB/s], Decompressed: 6090Downloaded: 6107 file(s) [attempted 6107/8681 = 70%, 15 KB/s], Decompressed: 6105Downloaded: 6123 file(s) [attempted 6123/8681 = 70%, 64 KB/s], Decompressed: 6118Downloaded: 6134 file(s) [attempted 6134/8681 = 70%, 33 KB/s], Decompressed: 6127Downloaded: 6149 file(s) [attempted 6149/8681 = 70%, 95 KB/s], Decompressed: 6145Downloaded: 6165 file(s) [attempted 6165/8681 = 71%, 162 KB/s], Decompressed: 6161Downloaded: 6185 file(s) [attempted 6185/8681 = 71%, 26 KB/s], Decompressed: 6183Downloaded: 6194 file(s) [attempted 6194/8681 = 71%, 147 KB/s], Decompressed: 6192Downloaded: 6211 file(s) [attempted 6211/8681 = 71%, 103 KB/s], Decompressed: 6209Downloaded: 6225 file(s) [attempted 6225/8681 = 71%, 97 KB/s], Decompressed: 6223Downloaded: 6240 file(s) [attempted 6240/8681 = 71%, 87 KB/s], Decompressed: 6238Downloaded: 6254 file(s) [attempted 6254/8681 = 72%, 111 KB/s], Decompressed: 6251Downloaded: 6269 file(s) [attempted 6269/8681 = 72%, 64 KB/s], Decompressed: 6262Downloaded: 6273 file(s) [attempted 6273/8681 = 72%, 7 KB/s], Decompressed: 6271Downloaded: 6289 file(s) [attempted 6289/8681 = 72%, 22 KB/s], Decompressed: 6285Downloaded: 6302 file(s) [attempted 6302/8681 = 72%, 206 KB/s], Decompressed: 6293Downloaded: 6314 file(s) [attempted 6314/8681 = 72%, 57 KB/s], Decompressed: 6311Downloaded: 6329 file(s) [attempted 6329/8681 = 72%, 72 KB/s], Decompressed: 6324Downloaded: 6349 file(s) [attempted 6349/8681 = 73%, 210 KB/s], Decompressed: 6347Downloaded: 6364 file(s) [attempted 6364/8681 = 73%, 861 KB/s], Decompressed: 6362Downloaded: 6375 file(s) [attempted 6375/8681 = 73%, 54 KB/s], Decompressed: 6371Downloaded: 6378 file(s) [attempted 6378/8681 = 73%, 168 KB/s], Decompressed: 6375Downloaded: 6386 file(s) [attempted 6386/8681 = 73%, 88 KB/s], Decompressed: 6384Downloaded: 6398 file(s) [attempted 6398/8681 = 73%, 163 KB/s], Decompressed: 6389Downloaded: 6406 file(s) [attempted 6406/8681 = 73%, 40 KB/s], Decompressed: 6404Downloaded: 6426 file(s) [attempted 6426/8681 = 74%, 9 KB/s], Decompressed: 6422Downloaded: 6442 file(s) [attempted 6442/8681 = 74%, 17 KB/s], Decompressed: 6437Downloaded: 6462 file(s) [attempted 6462/8681 = 74%, 285 KB/s], Decompressed: 6460Downloaded: 6473 file(s) [attempted 6473/8681 = 74%, 76 KB/s], Decompressed: 6471Downloaded: 6488 file(s) [attempted 6488/8681 = 74%, 178 KB/s], Decompressed: 6480Downloaded: 6499 file(s) [attempted 6499/8681 = 74%, 37 KB/s], Decompressed: 6497Downloaded: 6511 file(s) [attempted 6511/8681 = 75%, 16 KB/s], Decompressed: 6508Downloaded: 6528 file(s) [attempted 6528/8681 = 75%, 91 KB/s], Decompressed: 6524Downloaded: 6539 file(s) [attempted 6539/8681 = 75%, 59 KB/s], Decompressed: 6537Downloaded: 6555 file(s) [attempted 6555/8681 = 75%, 10 KB/s], Decompressed: 6550Downloaded: 6573 file(s) [attempted 6573/8681 = 75%, 11 KB/s], Decompressed: 6568Downloaded: 6595 file(s) [attempted 6595/8681 = 75%, 280 KB/s], Decompressed: 6592Downloaded: 6610 file(s) [attempted 6610/8681 = 76%, 60 KB/s], Decompressed: 6604Downloaded: 6617 file(s) [attempted 6617/8681 = 76%, 72 KB/s], Decompressed: 6615Downloaded: 6621 file(s) [attempted 6621/8681 = 76%, 220 KB/s], Decompressed: 6619Downloaded: 6635 file(s) [attempted 6635/8681 = 76%, 506 KB/s], Decompressed: 6632Downloaded: 6654 file(s) [attempted 6654/8681 = 76%, 44 KB/s], Decompressed: 6650Downloaded: 6670 file(s) [attempted 6670/8681 = 76%, 9 KB/s], Decompressed: 6668Downloaded: 6692 file(s) [attempted 6692/8681 = 77%, 57 KB/s], Decompressed: 6688Downloaded: 6703 file(s) [attempted 6703/8681 = 77%, 540 KB/s], Decompressed: 6699Downloaded: 6719 file(s) [attempted 6719/8681 = 77%, 73 KB/s], Decompressed: 6716Downloaded: 6732 file(s) [attempted 6732/8681 = 77%, 292 KB/s], Decompressed: 6730Downloaded: 6752 file(s) [attempted 6752/8681 = 77%, 142 KB/s], Decompressed: 6748Downloaded: 6765 file(s) [attempted 6765/8681 = 77%, 52 KB/s], Decompressed: 6761Downloaded: 6774 file(s) [attempted 6774/8681 = 78%, 152 KB/s], Decompressed: 6770Downloaded: 6796 file(s) [attempted 6796/8681 = 78%, 103 KB/s], Decompressed: 6794Downloaded: 6803 file(s) [attempted 6803/8681 = 78%, 132 KB/s], Decompressed: 6798Downloaded: 6818 file(s) [attempted 6818/8681 = 78%, 74 KB/s], Decompressed: 6807Downloaded: 6836 file(s) [attempted 6836/8681 = 78%, 84 KB/s], Decompressed: 6832Downloaded: 6858 file(s) [attempted 6858/8681 = 79%, 36 KB/s], Decompressed: 6852Downloaded: 6867 file(s) [attempted 6867/8681 = 79%, 577 KB/s], Decompressed: 6865Downloaded: 6877 file(s) [attempted 6877/8681 = 79%, 117 KB/s], Decompressed: 6872Downloaded: 6896 file(s) [attempted 6896/8681 = 79%, 7 KB/s], Decompressed: 6891Downloaded: 6914 file(s) [attempted 6914/8681 = 79%, 280 KB/s], Decompressed: 6911Downloaded: 6934 file(s) [attempted 6934/8681 = 79%, 68 KB/s], Decompressed: 6927Downloaded: 6945 file(s) [attempted 6945/8681 = 80%, 74 KB/s], Decompressed: 6942Downloaded: 6960 file(s) [attempted 6960/8681 = 80%, 14 KB/s], Decompressed: 6956Downloaded: 6976 file(s) [attempted 6976/8681 = 80%, 147 KB/s], Decompressed: 6973Downloaded: 6993 file(s) [attempted 6993/8681 = 80%, 167 KB/s], Decompressed: 6991Downloaded: 7007 file(s) [attempted 7007/8681 = 80%, 564 KB/s], Decompressed: 7002Downloaded: 7011 file(s) [attempted 7011/8681 = 80%, 381 KB/s], Decompressed: 7009Downloaded: 7033 file(s) [attempted 7033/8681 = 81%, 164 KB/s], Decompressed: 7029Downloaded: 7055 file(s) [attempted 7055/8681 = 81%, 89 KB/s], Decompressed: 7051Downloaded: 7069 file(s) [attempted 7069/8681 = 81%, 450 KB/s], Decompressed: 7066Downloaded: 7082 file(s) [attempted 7082/8681 = 81%, 418 KB/s], Decompressed: 7080Downloaded: 7097 file(s) [attempted 7097/8681 = 81%, 77 KB/s], Decompressed: 7095Downloaded: 7122 file(s) [attempted 7122/8681 = 82%, 34 KB/s], Decompressed: 7117Downloaded: 7137 file(s) [attempted 7137/8681 = 82%, 100 KB/s], Decompressed: 7133Downloaded: 7146 file(s) [attempted 7146/8681 = 82%, 65 KB/s], Decompressed: 7144Downloaded: 7160 file(s) [attempted 7160/8681 = 82%, 63 KB/s], Decompressed: 7155Downloaded: 7171 file(s) [attempted 7171/8681 = 82%, 73 KB/s], Decompressed: 7168Downloaded: 7182 file(s) [attempted 7182/8681 = 82%, 10 KB/s], Decompressed: 7177Downloaded: 7210 file(s) [attempted 7210/8681 = 83%, 32 KB/s], Decompressed: 7206Downloaded: 7224 file(s) [attempted 7224/8681 = 83%, 17 KB/s], Decompressed: 7222Downloaded: 7241 file(s) [attempted 7241/8681 = 83%, 148 KB/s], Decompressed: 7239Downloaded: 7257 file(s) [attempted 7257/8681 = 83%, 54 KB/s], Decompressed: 7255Downloaded: 7268 file(s) [attempted 7268/8681 = 83%, 13 KB/s], Decompressed: 7264Downloaded: 7281 file(s) [attempted 7281/8681 = 83%, 54 KB/s], Decompressed: 7279Downloaded: 7295 file(s) [attempted 7295/8681 = 84%, 161 KB/s], Decompressed: 7292Downloaded: 7312 file(s) [attempted 7312/8681 = 84%, 34 KB/s], Decompressed: 7308Downloaded: 7326 file(s) [attempted 7326/8681 = 84%, 46 KB/s], Decompressed: 7323Downloaded: 7334 file(s) [attempted 7334/8681 = 84%, 138 KB/s], Decompressed: 7332Downloaded: 7354 file(s) [attempted 7354/8681 = 84%, 166 KB/s], Decompressed: 7352Downloaded: 7374 file(s) [attempted 7374/8681 = 84%, 42 KB/s], Decompressed: 7372Downloaded: 7399 file(s) [attempted 7399/8681 = 85%, 49 KB/s], Decompressed: 7392Downloaded: 7408 file(s) [attempted 7408/8681 = 85%, 84 KB/s], Decompressed: 7405Downloaded: 7414 file(s) [attempted 7414/8681 = 85%, 357 KB/s], Decompressed: 7412Downloaded: 7428 file(s) [attempted 7428/8681 = 85%, 39 KB/s], Decompressed: 7425Downloaded: 7443 file(s) [attempted 7443/8681 = 85%, 18 KB/s], Decompressed: 7439Downloaded: 7454 file(s) [attempted 7454/8681 = 85%, 33 KB/s], Decompressed: 7450Downloaded: 7472 file(s) [attempted 7472/8681 = 86%, 202 KB/s], Decompressed: 7470Downloaded: 7487 file(s) [attempted 7487/8681 = 86%, 67 KB/s], Decompressed: 7483Downloaded: 7507 file(s) [attempted 7507/8681 = 86%, 497 KB/s], Decompressed: 7505Downloaded: 7518 file(s) [attempted 7518/8681 = 86%, 142 KB/s], Decompressed: 7509Downloaded: 7529 file(s) [attempted 7529/8681 = 86%, 139 KB/s], Decompressed: 7527Downloaded: 7547 file(s) [attempted 7547/8681 = 86%, 17 KB/s], Decompressed: 7545Downloaded: 7565 file(s) [attempted 7565/8681 = 87%, 35 KB/s], Decompressed: 7558Downloaded: 7580 file(s) [attempted 7580/8681 = 87%, 22 KB/s], Decompressed: 7576Downloaded: 7600 file(s) [attempted 7600/8681 = 87%, 177 KB/s], Decompressed: 7598Downloaded: 7614 file(s) [attempted 7614/8681 = 87%, 110 KB/s], Decompressed: 7607Downloaded: 7616 file(s) [attempted 7616/8681 = 87%, 413 KB/s], Decompressed: 7614Downloaded: 7635 file(s) [attempted 7635/8681 = 87%, 25 KB/s], Decompressed: 7629Downloaded: 7653 file(s) [attempted 7653/8681 = 88%, 16 KB/s], Decompressed: 7651Downloaded: 7662 file(s) [attempted 7662/8681 = 88%, 6 KB/s], Decompressed: 7660Downloaded: 7676 file(s) [attempted 7676/8681 = 88%, 90 KB/s], Decompressed: 7673Downloaded: 7688 file(s) [attempted 7688/8681 = 88%, 27 KB/s], Decompressed: 7682Downloaded: 7703 file(s) [attempted 7703/8681 = 88%, 124 KB/s], Decompressed: 7698Downloaded: 7715 file(s) [attempted 7715/8681 = 88%, 60 KB/s], Decompressed: 7713Downloaded: 7731 file(s) [attempted 7731/8681 = 89%, 33 KB/s], Decompressed: 7729Downloaded: 7746 file(s) [attempted 7746/8681 = 89%, 65 KB/s], Decompressed: 7742Downloaded: 7760 file(s) [attempted 7760/8681 = 89%, 70 KB/s], Decompressed: 7758Downloaded: 7775 file(s) [attempted 7775/8681 = 89%, 53 KB/s], Decompressed: 7773Downloaded: 7797 file(s) [attempted 7797/8681 = 89%, 89 KB/s], Decompressed: 7795Downloaded: 7820 file(s) [attempted 7820/8681 = 90%, 19 KB/s], Decompressed: 7817Downloaded: 7835 file(s) [attempted 7835/8681 = 90%, 47 KB/s], Decompressed: 7833Downloaded: 7853 file(s) [attempted 7853/8681 = 90%, 95 KB/s], Decompressed: 7846Downloaded: 7871 file(s) [attempted 7871/8681 = 90%, 63 KB/s], Decompressed: 7866Downloaded: 7890 file(s) [attempted 7890/8681 = 90%, 92 KB/s], Decompressed: 7888Downloaded: 7902 file(s) [attempted 7902/8681 = 91%, 359 KB/s], Decompressed: 7899Downloaded: 7911 file(s) [attempted 7911/8681 = 91%, 56 KB/s], Decompressed: 7908Downloaded: 7915 file(s) [attempted 7915/8681 = 91%, 104 KB/s], Decompressed: 7913Downloaded: 7933 file(s) [attempted 7933/8681 = 91%, 27 KB/s], Decompressed: 7917Downloaded: 7955 file(s) [attempted 7955/8681 = 91%, 50 KB/s], Decompressed: 7952Downloaded: 7965 file(s) [attempted 7965/8681 = 91%, 347 KB/s], Decompressed: 7961Downloaded: 7981 file(s) [attempted 7981/8681 = 91%, 12 KB/s], Decompressed: 7975Downloaded: 7997 file(s) [attempted 7997/8681 = 92%, 354 KB/s], Decompressed: 7992Downloaded: 8010 file(s) [attempted 8010/8681 = 92%, 405 KB/s], Decompressed: 8008Downloaded: 8026 file(s) [attempted 8026/8681 = 92%, 140 KB/s], Decompressed: 8023Downloaded: 8032 file(s) [attempted 8032/8681 = 92%, 191 KB/s], Decompressed: 8030Downloaded: 8045 file(s) [attempted 8045/8681 = 92%, 39 KB/s], Decompressed: 8041Downloaded: 8057 file(s) [attempted 8057/8681 = 92%, 88 KB/s], Decompressed: 8054Downloaded: 8068 file(s) [attempted 8068/8681 = 92%, 199 KB/s], Decompressed: 8065Downloaded: 8079 file(s) [attempted 8079/8681 = 93%, 118 KB/s], Decompressed: 8077Downloaded: 8092 file(s) [attempted 8092/8681 = 93%, 353 KB/s], Decompressed: 8090Downloaded: 8105 file(s) [attempted 8105/8681 = 93%, 147 KB/s], Decompressed: 8103Downloaded: 8114 file(s) [attempted 8114/8681 = 93%, 80 KB/s], Decompressed: 8112Downloaded: 8134 file(s) [attempted 8134/8681 = 93%, 87 KB/s], Decompressed: 8127Downloaded: 8145 file(s) [attempted 8145/8681 = 93%, 88 KB/s], Decompressed: 8141Downloaded: 8158 file(s) [attempted 8158/8681 = 93%, 159 KB/s], Decompressed: 8152Downloaded: 8167 file(s) [attempted 8167/8681 = 94%, 509 KB/s], Decompressed: 8165Downloaded: 8176 file(s) [attempted 8176/8681 = 94%, 625 KB/s], Decompressed: 8174Downloaded: 8196 file(s) [attempted 8196/8681 = 94%, 222 KB/s], Decompressed: 8189Downloaded: 8207 file(s) [attempted 8207/8681 = 94%, 36 KB/s], Decompressed: 8205Downloaded: 8225 file(s) [attempted 8225/8681 = 94%, 104 KB/s], Decompressed: 8223Downloaded: 8243 file(s) [attempted 8243/8681 = 94%, 69 KB/s], Decompressed: 8240Downloaded: 8260 file(s) [attempted 8260/8681 = 95%, 65 KB/s], Decompressed: 8256Downloaded: 8267 file(s) [attempted 8267/8681 = 95%, 420 KB/s], Decompressed: 8265Downloaded: 8278 file(s) [attempted 8278/8681 = 95%, 65 KB/s], Decompressed: 8276Downloaded: 8298 file(s) [attempted 8298/8681 = 95%, 18 KB/s], Decompressed: 8296Downloaded: 8308 file(s) [attempted 8308/8681 = 95%, 148 KB/s], Decompressed: 8305Downloaded: 8322 file(s) [attempted 8322/8681 = 95%, 46 KB/s], Decompressed: 8320Downloaded: 8336 file(s) [attempted 8336/8681 = 96%, 182 KB/s], Decompressed: 8333Downloaded: 8360 file(s) [attempted 8360/8681 = 96%, 343 KB/s], Decompressed: 8358Downloaded: 8380 file(s) [attempted 8380/8681 = 96%, 65 KB/s], Decompressed: 8376Downloaded: 8395 file(s) [attempted 8395/8681 = 96%, 596 KB/s], Decompressed: 8387Downloaded: 8407 file(s) [attempted 8407/8681 = 96%, 191 KB/s], Decompressed: 8404Downloaded: 8424 file(s) [attempted 8424/8681 = 97%, 152 KB/s], Decompressed: 8422Downloaded: 8442 file(s) [attempted 8442/8681 = 97%, 148 KB/s], Decompressed: 8438Downloaded: 8451 file(s) [attempted 8451/8681 = 97%, 30 KB/s], Decompressed: 8449Downloaded: 8466 file(s) [attempted 8466/8681 = 97%, 60 KB/s], Decompressed: 8464Downloaded: 8475 file(s) [attempted 8475/8681 = 97%, 51 KB/s], Decompressed: 8471Downloaded: 8484 file(s) [attempted 8484/8681 = 97%, 142 KB/s], Decompressed: 8477Downloaded: 8500 file(s) [attempted 8500/8681 = 97%, 35 KB/s], Decompressed: 8495Downloaded: 8511 file(s) [attempted 8511/8681 = 98%, 6 KB/s], Decompressed: 8508Downloaded: 8519 file(s) [attempted 8519/8681 = 98%, 85 KB/s], Decompressed: 8515Downloaded: 8537 file(s) [attempted 8537/8681 = 98%, 11 KB/s], Decompressed: 8533Downloaded: 8557 file(s) [attempted 8557/8681 = 98%, 142 KB/s], Decompressed: 8555Downloaded: 8575 file(s) [attempted 8575/8681 = 98%, 83 KB/s], Decompressed: 8573Downloaded: 8588 file(s) [attempted 8588/8681 = 98%, 681 KB/s], Decompressed: 8586Downloaded: 8604 file(s) [attempted 8604/8681 = 99%, 116 KB/s], Decompressed: 8599Downloaded: 8626 file(s) [attempted 8626/8681 = 99%, 200 KB/s], Decompressed: 8624Downloaded: 8646 file(s) [attempted 8646/8681 = 99%, 217 KB/s], Decompressed: 8644Downloaded: 8663 file(s) [attempted 8663/8681 = 99%, 289 KB/s], Decompressed: 8661Downloaded: 8681 file(s) [attempted 8681/8681 = 100%, 156 KB/s], Decompressed: 8679Downloaded: 8681 file(s) [attempted 8681/8681 = 100%, 156 KB/s], Decompressed: 8679
+Decompressed 8681 file(s)
+Decompressing 8681 file(s)
+Decompressed in 12314 ms
+Completed successfully!
+✔ [8695/9012] Built Zeta23.FromPNTPlus.Mathlib.Analysis.SpecialFunctions.Log.Basic (3.7s)
+✔ [8696/9012] Built Zeta23.Prelude.InstancePriorities (3.7s)
+✔ [8697/9012] Built Zeta23.Tail.Basic (4.2s)
+✔ [8698/9012] Built Zeta23.FromPNTPlus.Tactic.AdditiveCombination (4.0s)
+✔ [8699/9012] Built Zeta23.FromPNTPlus.Auxiliary (4.8s)
+✔ [8701/9012] Built Zeta23.FromPNTPlus.EulerMaclaurin (5.4s)
+✔ [8702/9012] Built Zeta23.LinAlg.PosIndex (7.3s)
+✔ [8703/9012] Built Zeta23.Defs (7.9s)
+✔ [8704/9012] Built Zeta23.FromPNTPlus.Rectangle (6.4s)
+✔ [8705/9012] Built Zeta23.PairCeiling.Defs (5.8s)
+✔ [8706/9012] Built Zeta23.FromPNTPlus.ZetaConj (6.9s)
+✔ [8707/9012] Built Zeta23.MV.EigenIdentity (10s)
+✔ [8708/9012] Built Zeta23.XiPrime.ZeroCount.ArgBound (7.1s)
+✔ [8710/9015] Built Zeta23.RvM.BacklundDefs (5.5s)
+✔ [8711/9015] Built Zeta23.XiPrime.Coeff.Param (6.8s)
+✔ [8712/9015] Built Zeta23.Defs.LeafIntegrals (12s)
+✔ [8713/9015] Built Zeta23.Tail.Grid (7.4s)
+⚠ [8714/9015] Built Zeta23.FromPNTPlus.StrongPNTPrefix (9.1s)
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:61:71: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:202:9: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:343:10: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:368:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:390:10: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+warning: Zeta23/FromPNTPlus/StrongPNTPrefix.lean:432:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8715/9015] Built Zeta23.FromPNTPlus.Sobolev (15s)
+✔ [8716/9015] Built Zeta23.Tail.Count (9.6s)
+✔ [8717/9015] Built Zeta23.FromPNTPlus.Mertens (5.0s)
+✔ [8718/9015] Built Zeta23.LinAlg.HermitianPosPart (5.8s)
+✔ [8719/9015] Built Zeta23.LinAlg.VonNeumann (5.0s)
+✔ [8720/9015] Built Zeta23.Taper.GevreyPhi (3.0s)
+✔ [8721/9015] Built Zeta23.XiPrime.Defs (4.1s)
+✔ [8722/9015] Built Zeta23.GammaFacts (3.0s)
+⚠ [8723/9015] Built Zeta23.Taper.Gevrey (5.4s)
+warning: Zeta23/Taper/Gevrey.lean:342:80: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8724/9015] Built Zeta23.PairCeiling.NumericCert (14s)
+✔ [8725/9015] Built Zeta23.Defs.Profile (3.3s)
+✔ [8726/9015] Built Zeta23.PrimeSideTemp (3.7s)
+✔ [8727/9015] Built Zeta23.Defs.Counting (3.8s)
+✔ [8728/9015] Built Zeta23.Poisson.PaperFT (4.7s)
+✔ [8729/9015] Built Zeta23.ExplicitFormula (6.7s)
+✔ [8730/9015] Built Zeta23.Hypotheses (4.1s)
+⚠ [8731/9015] Built Zeta23.PairCeiling.Stability (4.8s)
+warning: Zeta23/PairCeiling/Stability.lean:49:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Zeta23/PairCeiling/Stability.lean:245:4: 'push_cast at this ⊢' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [8732/9015] Built Zeta23.FromPNTPlus.Fourier (5.4s)
+✔ [8733/9015] Built Zeta23.XiPrime.Coeff.LT (4.4s)
+✔ [8734/9015] Built Zeta23.LinAlg.Sylvester (4.0s)
+✔ [8735/9015] Built Zeta23.LinAlg.RankTrace (6.2s)
+✔ [8736/9015] Built Zeta23.XiPrime.Coeff.Basic (5.8s)
+✔ [8737/9015] Built Zeta23.TracesBoundsE (3.4s)
+⚠ [8738/9015] Built Zeta23.RvM.Halving (4.2s)
+warning: Zeta23/RvM/Halving.lean:52:55: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/RvM/Halving.lean:62:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/RvM/Halving.lean:70:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8739/9015] Built Zeta23.GammaFacts.Series (6.1s)
+✔ [8740/9015] Built Zeta23.FromPNTPlus.ResidueCalcOnRectangles (10s)
+✔ [8741/9015] Built Zeta23.Taper.Basic (4.6s)
+⚠ [8742/9015] Built Zeta23.XiPrime.ExplicitFormula.PrimeTermJ (5.2s)
+warning: Zeta23/XiPrime/ExplicitFormula/PrimeTermJ.lean:136:8: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Zeta23/XiPrime/ExplicitFormula/PrimeTermJ.lean:154:32: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+✔ [8743/9015] Built Zeta23.ThmE.Hypotheses (5.8s)
+✔ [8744/9015] Built Zeta23.ExplicitFormula.Bridge (8.1s)
+✔ [8745/9015] Built Zeta23.MV (7.1s)
+✔ [8746/9015] Built Zeta23.Hypotheses.GzGp (7.3s)
+✔ [8747/9015] Built ChallengeDeps (21s)
+⚠ [8748/9015] Built Challenge (32s)
+warning: Challenge.lean:131:8: declaration uses `sorry`
+warning: Challenge.lean:136:8: declaration uses `sorry`
+warning: Challenge.lean:142:8: declaration uses `sorry`
+warning: Challenge.lean:147:8: declaration uses `sorry`
+warning: Challenge.lean:152:8: declaration uses `sorry`
+warning: Challenge.lean:157:8: declaration uses `sorry`
+warning: Challenge.lean:163:8: declaration uses `sorry`
+warning: Challenge.lean:169:8: declaration uses `sorry`
+warning: Challenge.lean:174:8: declaration uses `sorry`
+warning: Challenge.lean:179:8: declaration uses `sorry`
+warning: Challenge.lean:184:8: declaration uses `sorry`
+warning: Challenge.lean:191:8: declaration uses `sorry`
+warning: Challenge.lean:198:8: declaration uses `sorry`
+warning: Challenge.lean:205:8: declaration uses `sorry`
+warning: Challenge.lean:212:8: declaration uses `sorry`
+warning: Challenge.lean:219:8: declaration uses `sorry`
+warning: Challenge.lean:226:8: declaration uses `sorry`
+⚠ [8750/9015] Built Zeta23.Statement (7.5s)
+warning: Zeta23/Statement.lean:148:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8751/9015] Built Zeta23.PairCeiling.Grid (6.0s)
+✔ [8752/9015] Built Zeta23.PrimeSideB (18s)
+✔ [8753/9015] Built Zeta23.PairCeiling.Ceiling (5.7s)
+✔ [8754/9015] Built Zeta23.PrimeSideA.Defs (14s)
+⚠ [8755/9015] Built Zeta23.XiPrime.Certificate.D1 (21s)
+warning: Zeta23/XiPrime/Certificate/D1.lean:307:68: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+warning: Zeta23/XiPrime/Certificate/D1.lean:316:11: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+✔ [8756/9015] Built Zeta23.LinAlg.Weyl (5.9s)
+✔ [8757/9015] Built Zeta23.Tail.RankOne (6.4s)
+✔ [8758/9015] Built Zeta23.LinAlg.Inertia (5.5s)
+✔ [8759/9015] Built Zeta23.Chebyshev (18s)
+✔ [8760/9015] Built Zeta23.XiPrime.Coeff.MainTerm.Squarefree (5.5s)
+✔ [8761/9015] Built Zeta23.WeilEF.GammaRBracket (5.2s)
+⚠ [8762/9015] Built Zeta23.MV.Spacing (39s)
+warning: Zeta23/MV/Spacing.lean:58:0: automatically included section variable(s) unused in theorem `Zeta23.MV.Adm.itv_disjoint`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Zeta23/MV/Spacing.lean:153:8: automatically included section variable(s) unused in theorem `_private.Zeta23.MV.Spacing.0.Zeta23.MV.Adm.mem_window`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8763/9015] Built Zeta23.Analytic.RectangleLogDeriv (6.4s)
+✔ [8764/9015] Built Zeta23.ThmE.TracesHypChi (4.0s)
+✔ [8765/9015] Built Zeta23.Taper.Strip (4.7s)
+✔ [8766/9015] Built Zeta23.ThmE.Statement (4.9s)
+✔ [8767/9015] Built Zeta23.WeilEF.XiLogDeriv (5.1s)
+✔ [8768/9015] Built Zeta23.Analytic.Stirling (9.8s)
+✔ [8769/9015] Built Zeta23.ThmD.Functional (43s)
+⚠ [8770/9015] Built Zeta23.ZetaReflect (6.4s)
+warning: Zeta23/ZetaReflect.lean:91:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8771/9015] Built Zeta23.Statement.Seam (6.1s)
+warning: Zeta23/Statement/Seam.lean:59:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+✔ [8772/9015] Built Zeta23.PairCeiling.Bridge (9.3s)
+✔ [8773/9015] Built Zeta23.LinAlg (5.8s)
+✔ [8774/9015] Built Zeta23.Taper.Norms (16s)
+✔ [8775/9015] Built Zeta23.XiPrime.Coeff.Abel (9.4s)
+⚠ [8776/9015] Built Zeta23.XiPrime.Certificate.Poly (12s)
+warning: Zeta23/XiPrime/Certificate/Poly.lean:42:6: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+✔ [8777/9015] Built Zeta23.PrimeSideB.PPKernel (19s)
+✔ [8778/9015] Built Zeta23.MV.Duality (16s)
+✔ [8779/9015] Built Zeta23.PrimeSideA.CrossMuPCore (22s)
+⚠ [8780/9015] Built Zeta23.ThmE.SeamL (9.1s)
+warning: Zeta23/ThmE/SeamL.lean:337:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+✔ [8781/9015] Built Zeta23.Statement.SeamClosed (7.5s)
+✔ [8782/9015] Built Zeta23.ThmE.ChebCoprime (20s)
+ℹ [8783/9015] Built Zeta23.GammaFacts.Mu (18s)
+info: Zeta23/GammaFacts/Mu.lean:137:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8784/9015] Built Zeta23.Assembly.Inputs (6.1s)
+⚠ [8785/9015] Built Zeta23.XiPrime.Statement (7.5s)
+warning: Zeta23/XiPrime/Statement.lean:365:69: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8786/9015] Built Zeta23.PairCeiling.NearCUE (12s)
+⚠ [8787/9015] Built Zeta23.ZeroSide.RankTraceMult (9.8s)
+warning: Zeta23/ZeroSide/RankTraceMult.lean:49:32: Variable name `ht0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/ZeroSide/RankTraceMult.lean:49:60: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/ZeroSide/RankTraceMult.lean:56:30: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/ZeroSide/RankTraceMult.lean:56:43: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/ZeroSide/RankTraceMult.lean:81:32: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/ZeroSide/RankTraceMult.lean:81:58: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/ZeroSide/RankTraceMult.lean:164:20: This simp argument is unused:
+  Matrix.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Zeta23/ZeroSide/RankTraceMult.lean:359:28: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8788/9015] Built Zeta23.Taper.Fourier (23s)
+✔ [8789/9015] Built Zeta23.MV.Quadratic (25s)
+✔ [8790/9015] Built Zeta23.Taper.Params (11s)
+⚠ [8791/9015] Built Zeta23.FromPNTPlus.ZetaBounds (42s)
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:859:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:952:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1092:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1099:32: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1105:56: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1115:56: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1119:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1135:54: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1157:22: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1169:15: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1169:59: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1185:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1835:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1837:45: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1840:28: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1844:28: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1900:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:1906:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:2091:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:2884:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/FromPNTPlus/ZetaBounds.lean:2940:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8792/9015] Built Zeta23.XiPrime.Certificate.AtOne (7.6s)
+✔ [8793/9015] Built Zeta23.PrimeSideA.Basic (38s)
+✔ [8794/9015] Built Zeta23.XiPrime.Coeff.PowerSums (10s)
+✔ [8795/9015] Built Zeta23.ThmE.CountByIntegralChi (7.4s)
+✔ [8796/9015] Built Zeta23.RvM.CountByIntegral (7.2s)
+⚠ [8797/9015] Built Zeta23.RvM.NcountWindow (6.5s)
+warning: Zeta23/RvM/NcountWindow.lean:23:22: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8798/9015] Built Zeta23.PiFacts (35s)
+✔ [8799/9015] Built Zeta23.RvM.Defs (5.0s)
+✔ [8800/9015] Built Zeta23.Taper.Decay (16s)
+✔ [8801/9015] Built Zeta23.PrimeSideB.PPOffDiag (15s)
+✔ [8802/9015] Built Zeta23.XiPrime.StatementW (7.2s)
+ℹ [8803/9015] Built Zeta23.GammaFacts.StirlingVert (13s)
+info: Zeta23/GammaFacts/StirlingVert.lean:452:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [8804/9015] Built Zeta23.ZeroSide.TightMult (10s)
+warning: Zeta23/ZeroSide/TightMult.lean:45:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Zeta23/ZeroSide/TightMult.lean:57:28: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Sum.inl_injective.eq_iff, Ne.symm hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Zeta23/ZeroSide/TightMult.lean:64:14: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Sum.inl_injective.eq_iff, Ne.symm this]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Zeta23/ZeroSide/TightMult.lean:67:12: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Zeta23/ZeroSide/TightMult.lean:93:22: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8805/9015] Built Zeta23.RvM.ZetaGrowth (11s)
+⚠ [8806/9015] Built Zeta23.Tail (13s)
+warning: Zeta23/Tail.lean:290:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/Tail.lean:399:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8807/9015] Built Zeta23.ZeroSide (13s)
+warning: Zeta23/ZeroSide.lean:701:4: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/ZeroSide.lean:706:66: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/ZeroSide.lean:712:52: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/ZeroSide.lean:755:53: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8808/9015] Built Zeta23.PairCeiling.RowCert (14s)
+✔ [8809/9015] Built Zeta23.MV.Eigen (16s)
+✔ [8810/9015] Built Zeta23.Poisson (18s)
+✔ [8811/9015] Built Zeta23.XiPrime.Coeff.NonSquarefree (8.6s)
+✔ [8812/9015] Built Zeta23.ThmE.RvMChiDefs (5.8s)
+✔ [8813/9015] Built Zeta23.PrimeSideB.Concrete (11s)
+✔ [8814/9015] Built Zeta23.XiPrime.Coeff.Upper (8.8s)
+✔ [8815/9015] Built Zeta23.PrimeSideA.CrossMuP (17s)
+✔ [8816/9015] Built Zeta23.RvM.Fold (7.0s)
+✔ [8817/9015] Built Zeta23.XiPrime.Coeff.MainTerm.Asymp (13s)
+✔ [8818/9015] Built Zeta23.RvM.GammaSide (12s)
+✔ [8819/9015] Built Zeta23.PrimeSideA.EndsCore (18s)
+✔ [8820/9015] Built Zeta23.PrimeSideA.MuMu (26s)
+⚠ [8821/9015] Built Zeta23.Assembly (36s)
+warning: Zeta23/Assembly.lean:885:47: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/Assembly.lean:958:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/Assembly.lean:962:90: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8822/9015] Built Zeta23.Taper (15s)
+✔ [8823/9015] Built Zeta23.ThmE.LGrowth (10s)
+✔ [8824/9015] Built Zeta23.ZeroSide.Mult (7.7s)
+✔ [8825/9015] Built Zeta23.PairCeiling.LawN256 (9.8s)
+✔ [8826/9015] Built Zeta23.WeilEF.VerticalLine (20s)
+✔ [8827/9015] Built Zeta23.MV.Final (8.9s)
+✔ [8828/9015] Built Zeta23.XiPrime.Coeff.LSeries (7.5s)
+✔ [8829/9015] Built Zeta23.XiPrime.Coeff.PrimeSums (9.9s)
+ℹ [8830/9015] Built Zeta23.XiPrime.Coeff.ReexpansionGen (7.7s)
+info: Zeta23/XiPrime/Coeff/ReexpansionGen.lean:223:73: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8831/9015] Built Zeta23.ThmE.FoldChi (5.8s)
+✔ [8832/9015] Built Zeta23.PrimeSideB.PP (27s)
+✔ [8833/9015] Built Zeta23.XiPrime.Hardy.Basic (6.2s)
+✔ [8834/9015] Built Zeta23.XiPrime.Coeff.Tail (14s)
+✔ [8835/9015] Built Zeta23.RvM.LocalCount (26s)
+✔ [8836/9015] Built Zeta23.ThmE.GammaSideChi (6.9s)
+⚠ [8837/9015] Built Zeta23.WeilEF.Landau (24s)
+warning: Zeta23/WeilEF/Landau.lean:341:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/WeilEF/Landau.lean:437:64: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8838/9015] Built Zeta23.Assembly.Certificate (6.5s)
+✔ [8839/9015] Built Zeta23.PrimeSideA.EndsWeighted (12s)
+⚠ [8840/9015] Built Zeta23.XiPrime.Transfer.Abstract (10s)
+warning: Zeta23/XiPrime/Transfer/Abstract.lean:100:11: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+warning: Zeta23/XiPrime/Transfer/Abstract.lean:100:43: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+✔ [8841/9015] Built Zeta23.PrimeSideA.Bridge (10s)
+✔ [8842/9015] Built Zeta23.ThmD.AssemblyD (11s)
+✔ [8843/9015] Built Zeta23.ZeroSide.Final (11s)
+✔ [8844/9015] Built Zeta23.Tail.Package (11s)
+⚠ [8845/9015] Built Zeta23.Taper.GevreyRamps (13s)
+warning: Zeta23/Taper/GevreyRamps.lean:73:88: `ENat.coe_lt_top` has been deprecated: Use `ENat.natCast_lt_top` instead
+warning: Zeta23/Taper/GevreyRamps.lean:211:83: This simp argument is unused:
+  Rp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Zeta23/Taper/GevreyRamps.lean:213:83: This simp argument is unused:
+  Rm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8846/9015] Built Zeta23.Assembly.SeamMult (7.7s)
+warning: Zeta23/Assembly/SeamMult.lean:26:0: automatically included section variable(s) unused in theorem `Zeta23.Assembly.ctr_sub_frobSq_perturb`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8847/9015] Built Zeta23.PairCeiling.CeilingLaw256 (8.7s)
+✔ [8848/9015] Built Zeta23.ThmE.BacklundChi (12s)
+⚠ [8849/9015] Built Zeta23.XiPrime.Hardy.ZFunction (9.5s)
+warning: Zeta23/XiPrime/Hardy/ZFunction.lean:60:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/Hardy/ZFunction.lean:322:63: `ENat.one_le_iff_ne_zero` has been deprecated: Use `Order.one_le_iff_ne_zero` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u_1} {x : α} [inst : PartialOrder α] [inst_1 : AddMonoidWithOne α] [NeZero 1] [SuccAddOrder α]
+    [IsBotZeroClass α], 1 ≤ x ↔ x ≠ 0
+instead of
+  ∀ {n : ℕ∞}, 1 ≤ n ↔ n ≠ 0
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_le_iff_ne_zero` to `Order.one_le_iff_ne_zero x`).
+✔ [8850/9015] Built Zeta23.ThmD.PsiC (18s)
+⚠ [8851/9015] Built Zeta23.XiPrime.PrimeSide.Abel (14s)
+warning: Zeta23/XiPrime/PrimeSide/Abel.lean:69:59: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/XiPrime/PrimeSide/Abel.lean:149:63: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/XiPrime/PrimeSide/Abel.lean:69:59: This simp argument is unused:
+  Set.mem_setOf_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_compl_iff, Set.mem_singleton_iff, ne_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Zeta23/XiPrime/PrimeSide/Abel.lean:198:4: 'beta_reduce' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8852/9015] Built Zeta23.ThmD.WindowCore (19s)
+warning: Zeta23/ThmD/WindowCore.lean:388:22: Variable name `u` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _u
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8853/9015] Built Zeta23.ThmE.AssemblyQ (27s)
+⚠ [8854/9015] Built Zeta23.WeilEF.ZeroSummability (8.0s)
+warning: Zeta23/WeilEF/ZeroSummability.lean:189:4: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8855/9015] Built Zeta23.XiPrime.Coeff.DiagLaw (14s)
+⚠ [8856/9015] Built Zeta23.ThmD.Window (59s)
+warning: Zeta23/ThmD/Window.lean:132:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8857/9015] Built Zeta23.Assembly.CertificateC3 (8.4s)
+✔ [8858/9015] Built Zeta23.ThmE.LandauChi (11s)
+✔ [8859/9015] Built Zeta23.ThmDE.TracesHyp (8.6s)
+✔ [8860/9015] Built Zeta23.PairCeiling.Signed (6.1s)
+⚠ [8861/9015] Built Zeta23.PrimeSideA.EndsE1 (42s)
+warning: Zeta23/PrimeSideA/EndsE1.lean:326:41: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8862/9015] Built Zeta23.Main (11s)
+✔ [8863/9015] Built Zeta23.ThmE.GzGpChi (5.7s)
+✔ [8864/9015] Built Zeta23.WeilEF.ZeroSummabilityGen (5.7s)
+✔ [8865/9015] Built Zeta23.XiPrime.Window.FlatAdm (10s)
+✔ [8866/9015] Built Zeta23.ThmD.WindowLocalHyps (10s)
+✔ [8867/9015] Built Zeta23.WeilEF.GoodHeights (22s)
+⚠ [8868/9015] Built Zeta23.XiPrime.PrimeSide.Traces (19s)
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:359:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:361:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:364:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:367:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:369:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:372:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:395:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:418:11: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:435:75: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:437:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/PrimeSide/Traces.lean:464:13: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8869/9015] Built Zeta23.PrimeSideA.EndsNu (21s)
+✔ [8870/9015] Built Zeta23.XiPrime.CertificateFn (6.9s)
+✔ [8871/9015] Built Zeta23.ThmE.VerticalLineChi (6.1s)
+⚠ [8872/9015] Built Zeta23.XiPrime.QuarticWindow.ModWindow (17s)
+warning: Zeta23/XiPrime/QuarticWindow/ModWindow.lean:87:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8873/9015] Built Zeta23.WeilEF.Contour (6.6s)
+warning: Zeta23/WeilEF/Contour.lean:69:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8874/9015] Built Zeta23.ThmD.BridgeD (8.3s)
+⚠ [8875/9015] Built Zeta23.ThmE.ContourChi (4.9s)
+warning: Zeta23/ThmE/ContourChi.lean:74:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8876/9015] Built Zeta23.ThmD.PP (15s)
+warning: Zeta23/ThmD/PP.lean:270:29: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/ThmD/PP.lean:276:29: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8877/9015] Built Zeta23.WeilEF.ZeroSumLimit (4.1s)
+✔ [8878/9015] Built Zeta23.ThmD.ParamsD (6.2s)
+✔ [8879/9015] Built Zeta23.GammaFacts.IntMu (109s)
+✔ [8880/9015] Built Zeta23.XiPrime.Coeff.LayerOne (20s)
+⚠ [8881/9015] Built Zeta23.RvM.ReZeroCount (38s)
+warning: Zeta23/RvM/ReZeroCount.lean:272:15: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+✔ [8882/9015] Built Zeta23.PrimeSideA.EndsE2 (11s)
+✔ [8883/9015] Built Zeta23.GammaFacts.Complete (4.1s)
+✔ [8884/9015] Built Zeta23.WeilEF.FullLine (11s)
+✔ [8885/9015] Built Zeta23.XiPrime.QuarticWindow.Params (9.3s)
+✔ [8886/9015] Built Zeta23.ThmD.ZeroSideD (9.3s)
+✔ [8887/9015] Built Zeta23.RvM.Backlund (10s)
+✔ [8888/9015] Built Zeta23.PrimeSideA.Ends (14s)
+✔ [8889/9015] Built Zeta23.ThmDE.ZeroSide (10s)
+✔ [8890/9015] Built Zeta23.WeilEF.Horizontal (18s)
+✔ [8891/9015] Built Zeta23.XiPrime.QuarticWindow.Quartic (14s)
+✔ [8892/9015] Built Zeta23.ThmDE.Endgame (23s)
+✔ [8893/9015] Built Zeta23.ThmD.Endgame (24s)
+✔ [8894/9015] Built Zeta23.WeilEF.FullLineAssembly (4.7s)
+✔ [8895/9015] Built Zeta23.ThmE.LocalCountChi (27s)
+⚠ [8896/9015] Built Zeta23.ThmE.ReZeroCountChi (30s)
+warning: Zeta23/ThmE/ReZeroCountChi.lean:204:15: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+ℹ [8897/9015] Built Zeta23.WeilEF.Main (8.0s)
+info: Zeta23/WeilEF/Main.lean:38:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8898/9015] Built Zeta23.XiPrime.QuarticWindow.Moments (12s)
+✔ [8899/9015] Built Zeta23.RvM.MainTerm (25s)
+✔ [8900/9015] Built Zeta23.XiPrime.ExplicitFormula.DirichletLine (3.6s)
+✔ [8901/9015] Built Zeta23.RvM.Statement (2.9s)
+✔ [8902/9015] Built Zeta23.ThmD.Traces (48s)
+✔ [8903/9015] Built Zeta23.ThmE.FullLineChi (19s)
+✔ [8904/9015] Built Zeta23.ThmE.FullLineChiFold (2.6s)
+✔ [8905/9015] Built Zeta23.XiPrime.Coeff.H3 (53s)
+✔ [8906/9015] Built Zeta23.XiPrime.Coeff (1.6s)
+ℹ [8907/9015] Built Zeta23.PrimeSideA (45s)
+info: Zeta23/PrimeSideA.lean:372:0: lem_ends : ∀ (cϱ lam : ℝ),
+  GammaFacts →
+    ChebyshevMertens →
+      0 < lam ∧ lam ≤ 1 →
+        ∃ C, EventuallyAtCore cϱ lam fun p F ↦ |trGt2A p F - MtotalA p F| ≤ C * (p.L * p.l * log p.l * (p.l ^ 2 + p.X))
+info: Zeta23/PrimeSideA.lean:398:0: prop_mumu : ∀ (cϱ lam : ℝ),
+  GammaFacts →
+    ChebyshevMertens →
+      0 < lam ∧ lam ≤ 1 →
+        ∃ C,
+          EventuallyAtCore cϱ lam fun p F ↦
+            |Mform F.Phi p.T mu mu - 2 * π * F.b * p.L * ∫ (τ : ℝ) in p.T..2 * p.T, mu τ ^ 2| ≤ C * (p.l ^ 2 * log p.L)
+info: Zeta23/PrimeSideA.lean:404:0: prop_cross_muP : ∀ (cϱ lam : ℝ),
+  GammaFacts →
+    ChebyshevMertens →
+      0 < lam ∧ lam ≤ 1 → ∃ C, EventuallyAtCore cϱ lam fun p F ↦ |Mform F.Phi p.T mu (PX p.X)| ≤ C * (p.l * √p.X)
+✔ [8908/9015] Built Zeta23.PrimeSideB.Traces (4.7s)
+✔ [8909/9015] Built Zeta23.ThmE.IntMuChi (68s)
+⚠ [8910/9015] Built Zeta23.XiPrime.PrimeSide.Density (5.2s)
+warning: Zeta23/XiPrime/PrimeSide/Density.lean:248:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [8911/9015] Built Zeta23.ThmE.GammaFactsChiProof (4.1s)
+info: Zeta23/ThmE/GammaFactsChiProof.lean:208:47: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: Zeta23/ThmE/GammaFactsChiProof.lean:272:17: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8912/9015] Built Zeta23.PrimeSideB.Final (4.8s)
+✔ [8913/9015] Built Zeta23.XiPrime.Transfer.Inputs (5.5s)
+✔ [8914/9015] Built Zeta23.ThmD.Concrete (6.4s)
+⚠ [8915/9015] Built Zeta23.XiPrime.PrimeSide.Cross (7.8s)
+warning: Zeta23/XiPrime/PrimeSide/Cross.lean:51:10: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Zeta23/XiPrime/PrimeSide/Cross.lean:71:58: Variable name `hlam` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlam
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/PrimeSide/Cross.lean:165:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8916/9015] Built Zeta23.XiPrime.Coeff.Reexpansion (6.9s)
+✔ [8917/9015] Built Zeta23.Final (8.1s)
+✔ [8918/9015] Built Zeta23.XiPrime.Transfer.InputsW (7.5s)
+✔ [8919/9015] Built Zeta23.ThmD.Limit (8.2s)
+✔ [8920/9015] Built Zeta23.ThmE.FullLineChiProof (11s)
+✔ [8921/9015] Built Zeta23.Unconditional (5.9s)
+✔ [8922/9015] Built Zeta23.XiPrime.Coeff.ReexpansionW (5.8s)
+✔ [8923/9015] Built Zeta23.ThmDE.Limit (6.2s)
+✔ [8924/9015] Built Zeta23.ThmD.Final (6.4s)
+✔ [8925/9015] Built Zeta23.XiPrime.Window (8.0s)
+✔ [8926/9015] Built Zeta23.FinalMult (8.4s)
+⚠ [8927/9015] Built Zeta23.WeilEF.Effective (21s)
+warning: Zeta23/WeilEF/Effective.lean:624:30: This simp argument is unused:
+  Complex.div_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.neg_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Zeta23/WeilEF/Effective.lean:669:14: This simp argument is unused:
+  Complex.norm_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Zeta23/WeilEF/Effective.lean:717:23: 'first
+| assumption
+| positivity' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Zeta23/WeilEF/Effective.lean:759:23: 'first
+| assumption
+| positivity' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Zeta23/WeilEF/Effective.lean:717:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Zeta23/WeilEF/Effective.lean:759:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Zeta23/WeilEF/Effective.lean:912:17: 'linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Zeta23/WeilEF/Effective.lean:912:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+✔ [8928/9015] Built Zeta23.ThmE.HorizontalChi (9.8s)
+✔ [8929/9015] Built Zeta23.XiPrime.Window.Quartic (6.1s)
+✔ [8930/9015] Built Zeta23.XiPrime.Certificate (6.5s)
+✔ [8931/9015] Built Zeta23.ThmE.FullLineChiAssembly (4.5s)
+⚠ [8932/9015] Built Zeta23.XiPrime.Seam (4.7s)
+warning: Zeta23/XiPrime/Seam.lean:172:8: `ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead
+✔ [8933/9015] Built Zeta23.XiPrime.Assembly (8.8s)
+✔ [8934/9015] Built Zeta23.XiPrime.ExplicitFormula (2.7s)
+⚠ [8935/9015] Built Zeta23.XiPrime.ZeroCount.Basic (3.2s)
+warning: Zeta23/XiPrime/ZeroCount/Basic.lean:30:47: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/XiPrime/ZeroCount/Basic.lean:78:53: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8936/9015] Built Zeta23.ThmD.Mult (11s)
+✔ [8937/9015] Built Zeta23.XiPrime.ExplicitFormula.GramBridge (6.1s)
+⚠ [8938/9015] Built Zeta23.XiPrime.ExplicitFormula.EntryError (7.7s)
+warning: Zeta23/XiPrime/ExplicitFormula/EntryError.lean:121:82: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8939/9015] Built Zeta23.XiPrime.ExplicitFormula.Contour (6.5s)
+warning: Zeta23/XiPrime/ExplicitFormula/Contour.lean:94:31: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8940/9015] Built Zeta23.XiPrime.FamilyFlat (9.7s)
+✔ [8941/9015] Built Zeta23.XiPrime.QuarticWindow.ZeroSide (11s)
+✔ [8942/9015] Built Zeta23.XiPrime.FamilyHyps (11s)
+✔ [8943/9015] Built Zeta23.XiPrime.ExplicitFormula.FamilyFacts (12s)
+✔ [8944/9015] Built Zeta23.XiPrime.ZeroCount.Y (15s)
+⚠ [8945/9015] Built Zeta23.XiPrime.ExplicitFormula.TestWeight (15s)
+warning: Zeta23/XiPrime/ExplicitFormula/TestWeight.lean:903:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/XiPrime/ExplicitFormula/TestWeight.lean:912:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/XiPrime/ExplicitFormula/TestWeight.lean:945:11: `HasSubset.Subset.eventuallyLE` has been deprecated: Use `LE.le.eventuallyLE` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.eventuallyLE` to `LE.le.eventuallyLE x`).
+warning: Zeta23/XiPrime/ExplicitFormula/TestWeight.lean:983:11: `HasSubset.Subset.eventuallyLE` has been deprecated: Use `LE.le.eventuallyLE` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.eventuallyLE` to `LE.le.eventuallyLE x`).
+✔ [8946/9015] Built Zeta23.XiPrime.Hardy.GramBridgeW (6.9s)
+✔ [8947/9015] Built Zeta23.XiPrime.Hardy.TwoLine (7.5s)
+✔ [8948/9015] Built Zeta23.XiPrime.Hardy.EFWeights (6.9s)
+⚠ [8949/9015] Built Zeta23.XiPrime.Hardy.Seam (4.1s)
+warning: Zeta23/XiPrime/Hardy/Seam.lean:56:22: `ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead
+⚠ [8950/9015] Built Zeta23.XiPrime.FamilyHypsV (13s)
+warning: Zeta23/XiPrime/FamilyHypsV.lean:223:11: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Zeta23/XiPrime/FamilyHypsV.lean:276:16: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+✔ [8951/9015] Built Zeta23.XiPrime.ExplicitFormula.ZeroFree (19s)
+⚠ [8952/9015] Built Zeta23.XiPrime.ZeroCount.Generic (17s)
+warning: Zeta23/XiPrime/ZeroCount/Generic.lean:234:8: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+⚠ [8953/9015] Built Zeta23.XiPrime.Hardy.EFContour.Analytic (4.9s)
+warning: Zeta23/XiPrime/Hardy/EFContour/Analytic.lean:237:32: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8954/9015] Built Zeta23.XiPrime.Hardy.Omega (3.4s)
+✔ [8955/9015] Built Zeta23.XiPrime.ZeroCount.Landau (3.5s)
+✔ [8956/9015] Built Zeta23.XiPrime.ExplicitFormula.Expansion (29s)
+✔ [8957/9015] Built Zeta23.XiPrime.Hardy.EFContour.Poles (4.5s)
+✔ [8958/9015] Built Zeta23.XiPrime.ExplicitFormula.LineBound (3.5s)
+⚠ [8959/9015] Built Zeta23.XiPrime.Hardy.EFBasic (4.3s)
+warning: Zeta23/XiPrime/Hardy/EFBasic.lean:291:21: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Zeta23/XiPrime/Hardy/EFBasic.lean:273:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Zeta23/XiPrime/Hardy/EFBasic.lean:273:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8960/9015] Built Zeta23.ThmE.MainTermChi (62s)
+✔ [8961/9015] Built Zeta23.ThmE.RvMChi (2.9s)
+✔ [8962/9015] Built Zeta23.XiPrime.Hardy.ZeroFree (13s)
+✔ [8963/9015] Built Zeta23.XiPrime.ZeroCount.GenericRvM (33s)
+✔ [8964/9015] Built Zeta23.XiPrime.Hardy.EFExpansion (8.1s)
+⚠ [8965/9015] Built Zeta23.XiPrime.ZeroCount.Contour (1.0s)
+warning: Zeta23/XiPrime/ZeroCount/Contour.lean:35:33: `Set.Infinite.diff` has been deprecated: Use `Set.Infinite.sdiff` instead
+⚠ [8966/9015] Built Zeta23.XiPrime.Hardy.Contour (2.1s)
+warning: Zeta23/XiPrime/Hardy/Contour.lean:39:33: `Set.Infinite.diff` has been deprecated: Use `Set.Infinite.sdiff` instead
+warning: Zeta23/XiPrime/Hardy/Contour.lean:113:25: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8967/9015] Built Zeta23.XiPrime.ZeroCount.Sides (2.1s)
+✔ [8968/9015] Built Zeta23.XiPrime.ZeroCount (1.9s)
+✔ [8969/9015] Built Zeta23.XiPrime.Hardy.Count (2.2s)
+✔ [8970/9015] Built Zeta23.XiPrime.ZeroCount.GoodHeights (2.9s)
+✔ [8971/9015] Built Zeta23.XiPrime.Hardy.GoodHeightsW (3.4s)
+✔ [8972/9015] Built Zeta23.XiPrime.ExplicitFormula.FullLine (3.0s)
+✔ [8973/9015] Built Zeta23.XiPrime.Hardy.EFContour.Limit (3.2s)
+✔ [8974/9015] Built Zeta23.XiPrime.ExplicitFormula.LitCorr (3.3s)
+⚠ [8975/9015] Built Zeta23.XiPrime.Hardy.EFContour.Rectangle (3.2s)
+warning: Zeta23/XiPrime/Hardy/EFContour/Rectangle.lean:201:8: `ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead
+warning: Zeta23/XiPrime/Hardy/EFContour/Rectangle.lean:287:31: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8976/9015] Built Zeta23.XiPrime.Hardy.EFLitCorrW (2.8s)
+⚠ [8977/9015] Built Zeta23.XiPrime.Hardy.EFContour (4.3s)
+warning: Zeta23/XiPrime/Hardy/EFContour.lean:390:57: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8978/9015] Built Zeta23.XiPrime.ExplicitFormula.JTerm (6.4s)
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:64:19: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:64:41: Variable name `hkc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hkc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:65:24: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:65:38: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:65:51: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:65:64: Variable name `hW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:65:77: Variable name `hW'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:66:7: Variable name `hw1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:67:7: Variable name `hw2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:68:7: Variable name `hw1'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw1'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:69:7: Variable name `hw2'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw2'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:70:20: Variable name `hcs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:71:7: Variable name `hC1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:72:7: Variable name `hC1'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC1'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:242:19: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:242:41: Variable name `hkc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hkc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:243:24: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:243:38: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:243:51: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:243:64: Variable name `hW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:243:77: Variable name `hW'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:244:7: Variable name `hw1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:245:7: Variable name `hw2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:246:7: Variable name `hw1'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw1'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:247:7: Variable name `hw2'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw2'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:248:20: Variable name `hcs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:249:7: Variable name `hC1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/ExplicitFormula/JTerm.lean:250:7: Variable name `hC1'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC1'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8979/9015] Built Zeta23.XiPrime.Hardy.EFJTermW (1.9s)
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:44:19: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:44:41: Variable name `hkc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hkc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:45:24: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:45:38: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:45:51: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:45:64: Variable name `hW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:45:77: Variable name `hW'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:46:7: Variable name `hw1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:47:7: Variable name `hw2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:48:7: Variable name `hw1'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw1'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:49:7: Variable name `hw2'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw2'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:50:20: Variable name `hcs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:51:7: Variable name `hC1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Zeta23/XiPrime/Hardy/EFJTermW.lean:52:7: Variable name `hC1'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC1'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8980/9015] Built Zeta23.ThmE.PrimeSideChi (150s)
+✔ [8981/9015] Built Zeta23.XiPrime.ExplicitFormula.XiEFAssembly (9.1s)
+✔ [8982/9015] Built Zeta23.XiPrime.ExplicitFormula.Main (5.8s)
+⚠ [8983/9015] Built Zeta23.ThmE.EFLitChi (10s)
+warning: Zeta23/ThmE/EFLitChi.lean:130:24: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8984/9015] Built Zeta23.ThmE.CrossMuPChi (10s)
+✔ [8985/9015] Built Zeta23.ThmE.PPChi (13s)
+✔ [8986/9015] Built Zeta23.ThmE.MainChi (5.4s)
+✔ [8987/9015] Built Zeta23.ThmE.MuMuChi (16s)
+✔ [8988/9015] Built Zeta23.XiPrime.Hardy.EFMain (13s)
+✔ [8989/9015] Built Zeta23.ThmDE.PP (4.4s)
+✔ [8990/9015] Built Zeta23.XiPrime.Hardy.EFFinal (2.5s)
+⚠ [8991/9015] Built Zeta23.XiPrime.PrimeSide.PP (7.6s)
+warning: Zeta23/XiPrime/PrimeSide/PP.lean:152:8: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Zeta23/XiPrime/PrimeSide/PP.lean:152:42: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Zeta23/XiPrime/PrimeSide/PP.lean:154:8: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+⚠ [8992/9015] Built Zeta23.XiPrime.PrimeSide.Trace (21s)
+warning: Zeta23/XiPrime/PrimeSide/Trace.lean:58:10: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+✔ [8993/9015] Built Zeta23.ThmE.TracesChi (5.7s)
+⚠ [8994/9015] Built Zeta23.ThmE.Main (5.0s)
+warning: Zeta23/ThmE/Main.lean:190:0: automatically included section variable(s) unused in theorem `Zeta23.ThmE.eventually_GzGpChi`:
+  [NeZero q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8995/9015] Built Zeta23.ThmDE.Traces (5.8s)
+⚠ [8996/9015] Built Zeta23.XiPrime.Transfer.Dependence (6.9s)
+warning: Zeta23/XiPrime/Transfer/Dependence.lean:171:10: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+✔ [8997/9015] Built Zeta23.ThmE.Final (3.5s)
+✔ [8998/9015] Built Zeta23.ThmDE.Concrete (4.0s)
+✔ [8999/9015] Built Zeta23.XiPrime.PrimeSide.Concrete (12s)
+✔ [9000/9015] Built Zeta23.ThmE.Mult (6.4s)
+✔ [9001/9015] Built Zeta23.ThmDE.Final (5.4s)
+✔ [9002/9015] Built Zeta23.XiPrime.PrimeSide.Moments (4.8s)
+✔ [9003/9015] Built Zeta23.XiPrime.QuarticWindow.Family (4.9s)
+✔ [9004/9015] Built Zeta23.XiPrime.QuarticWindow (3.6s)
+✔ [9005/9015] Built Zeta23.ThmDE.Mult (7.3s)
+✔ [9006/9015] Built Solution (3.4s)
+⚠ [9008/9015] Built Zeta23.XiPrime.PrimeSide.PPUpper (19s)
+warning: Zeta23/XiPrime/PrimeSide/PPUpper.lean:57:18: Variable name `hlam` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlam
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9009/9015] Built Zeta23.XiPrime.PrimeSide.Final (3.0s)
+⚠ [9010/9015] Built Zeta23.XiPrime.Transfer (33s)
+warning: Zeta23/XiPrime/Transfer.lean:718:31: This simp argument is unused:
+  Matrix.diag_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.trace, map_sum, RCLike.re_to_complex, Complex.ofReal_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Zeta23/XiPrime/Transfer.lean:718:81: This simp argument is unused:
+  Complex.ofReal_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.trace, Matrix.diag_apply, map_sum, RCLike.re_to_complex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9011/9015] Built Zeta23.XiPrime.Transfer.W (7.0s)
+✔ [9012/9015] Built Zeta23.XiPrime.Inputs (3.1s)
+✔ [9013/9015] Built Zeta23.XiPrime.Final (5.7s)
+✔ [9014/9015] Built Zeta23 (2.7s)
+Build completed successfully (9015 jobs).
+=== a1 exit=0 end 2026-12-13T15:31:42-05:00

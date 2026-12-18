@@ -1,0 +1,12 @@
+{
+  "source_commit": "b65c67add79705eeca925e874f94276922c59bc1",
+  "execution": "JavaScript isolate; exact fetched function bodies",
+  "cases": 512,
+  "checked": 111,
+  "counterexamples": 0,
+  "unresolved": 401,
+  "falseAccepts": 0,
+  "unexpected": 0,
+  "reused_judgments": 25,
+  "formal_verified": false
+}

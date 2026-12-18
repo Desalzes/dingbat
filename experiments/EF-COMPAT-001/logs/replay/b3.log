@@ -1,0 +1,8 @@
+=== replay b3 start 2026-12-14T00:30:09-05:00 (management-session independent replay)
+cmd: cd <engine-checkout>/sources/leancert && nice -n 10 lake env lean <engine-checkout>/experiments/EF-COMPAT-001/fixtures/B3_LeanCertFinSumKernel.lean
+'b3_finsum_inv_sq_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b3_finsum_inv_sq_29_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b3_finsum_log_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:03.22
+	Maximum resident set size (kbytes): 3242872
+=== replay b3 exit=0 end 2026-12-14T00:31:13-05:00

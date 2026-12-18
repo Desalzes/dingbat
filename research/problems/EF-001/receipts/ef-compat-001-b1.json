@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "cert_id": "EF-COMPAT-001-B1",
+  "problem_id": "EF-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "8efed8fca4e6255f4da85963e6b23ed6bae71b99",
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "recorded_at": "2026-12-14T05:35:04Z",
+    "source_pins": [
+      {
+        "name": "leancert",
+        "url": "https://github.com/alerad/leancert",
+        "commit": "fe6aa4903b16e9b27209deac8a64302abd62e030",
+        "toolchain": "leanprover/lean4:v4.36.0"
+      },
+      {
+        "name": "mathlib",
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "toolchain": "leanprover/lean4:v4.36.0"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "b1_log2_interval",
+    "module": "B1_LeanCertLogKernel",
+    "statement_summary": "LeanCert kernel-mode enclosure fixture on v4.36.0: b1_log2_upper (Real.log 2 < 7/10), b1_log2_lower (69/100 < Real.log 2), b1_log2_interval (forall x in Set.Icc 2 3, Real.log x <= 11/10), each with #assert_trust kernel.",
+    "statement_sha256": "bf048807123191cbb197d7ca95b8bf51e4c52d59327fc2c824317c6b3586d286"
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "cd <engine-checkout>/sources/leancert && nice -n 10 lake env lean <engine-checkout>/experiments/EF-COMPAT-001/fixtures/B1_LeanCertLogKernel.lean",
+    "replay_exit_code": 0,
+    "log_path": "experiments/EF-COMPAT-001/logs/replay/b1.log",
+    "log_sha256": "d9dd5c11dc3243b5fc59bae8dd1b887fb20203ffb8494393af3b40e43a40b625"
+  },
+  "witness": {
+    "witness_type": "interval_enclosure",
+    "summary": "Independent management-session replay (exit 0, peak RSS 3.22 GB). The 3 theorems b1_log2_upper, b1_log2_lower, b1_log2_interval all depend exclusively on [propext, Classical.choice, Quot.sound] under trust := kernel; zero sorryAx, zero errors. The enclosing LeanCert build (lake build LeanCert, 8620 jobs) was run once by the implementation session and is recorded in experiments/EF-COMPAT-001/logs/b1.log; this replay reuses those built .olean files without rebuilding.",
+    "intervals": [
+      {
+        "label": "Real.log 2 (b1_log2_lower, b1_log2_upper)",
+        "low_num": "69",
+        "low_den": "100",
+        "high_num": "7",
+        "high_den": "10"
+      }
+    ]
+  }
+}

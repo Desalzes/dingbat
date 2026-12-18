@@ -1,0 +1,61 @@
+#!/usr/bin/env bash
+# Standing Lean check for the hub. Exits non-zero on any failure.
+#   1. lake build            (CalcTheory and CalcAudit, the default targets)
+#   2. lake env lean CalcTheory.lean
+#      re-elaborates the root file, so `#audit_project CalcTheory strict` runs fresh
+#      instead of being replayed from the build cache; it fails on sorry, native_decide,
+#      custom axioms, a proof whose type is not its statement, or an unproved statement
+#   3. scripts/test_audit.sh (the audit command's own fixtures), unless --no-fixtures
+# Any "declaration uses 'sorry'" warning in the build also fails the check.
+set -u
+cd "$(dirname "$0")/.."
+export PATH="$HOME/.elan/bin:$PATH"
+
+fixtures=1
+[[ ${1:-} == --no-fixtures ]] && fixtures=0
+
+if ! command -v lake >/dev/null 2>&1; then
+  echo "lean-check: FAIL: lake not on PATH (install elan; toolchain in lean-toolchain)"
+  exit 2
+fi
+
+log=$(mktemp)
+trap 'rm -f "$log"' EXIT
+
+echo "lean-check: lake build"
+if ! lake build >"$log" 2>&1; then
+  grep -v -E '^warning:|^⚠' "$log" | tail -40
+  echo "lean-check: FAIL (build)"
+  exit 1
+fi
+# The audit only sees declarations made before `#audit_project` runs, so a sorry placed after
+# it in the root file would pass the audit. Lean warns on every sorry; treat that as failure.
+if grep -q -E "declaration uses .sorry." "$log"; then
+  grep -E "declaration uses .sorry." "$log"
+  echo "lean-check: FAIL (sorry in a built file)"
+  exit 1
+fi
+
+echo "lean-check: strict audit"
+if ! lake env lean CalcTheory.lean >"$log" 2>&1; then
+  cat "$log"
+  echo "lean-check: FAIL (audit)"
+  exit 1
+fi
+if ! grep -E 'audit of .*: [0-9]+ proved, 0 open' "$log"; then
+  cat "$log"
+  echo "lean-check: FAIL (no clean audit summary)"
+  exit 1
+fi
+
+if (( fixtures )); then
+  echo "lean-check: audit fixtures"
+  if ! bash scripts/test_audit.sh >"$log" 2>&1; then
+    cat "$log"
+    echo "lean-check: FAIL (audit fixtures)"
+    exit 1
+  fi
+  tail -1 "$log"
+fi
+
+echo "lean-check: OK"

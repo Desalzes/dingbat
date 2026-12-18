@@ -1,4 +1,4 @@
-# Contributing to Dingbat (Calc_Theory)
+# Contributing to Dingbat
 
 Most contributions are one of two kinds:
 
@@ -7,17 +7,17 @@ Most contributions are one of two kinds:
 - **Everything else**: a bug in a validator, a correction to a document, a new capsule proposal.
   Open an issue first so the shape is agreed before the work.
 
-Read `AGENTS.md` scope rails before anything: synthetic known-answer instances only, no third-party
+Read the scope rails in `AGENTS.md` before anything: synthetic known-answer instances only, no third-party
 keys, no secrets in git. They bind humans and agents alike.
 
 ## Setup
 
 Node 22 for the validators, Python 3 for scripts, and Lean 4 only if your assignment is formal
-(the hub pins `lean-toolchain`; some capsules pin a different toolchain and say so).
+(`formal/calc-theory/lean-toolchain` pins the project toolchain; some capsules pin a different toolchain and say so).
 
 ```bash
-git clone <this repository> && cd Calc_Theory
-node --test tools/research/*.test.mjs
+git clone https://github.com/Desalzes/dingbat && cd dingbat
+bash scripts/check.sh
 node tools/research/validate.mjs research/problems/EF-001/problem.json
 ```
 
@@ -25,7 +25,7 @@ node tools/research/validate.mjs research/problems/EF-001/problem.json
 
 1. Read `research/problems/<ID>/CAPSULE.md`. Pick one assignment. Check `problem.json` and the
    capsule's `reviews/` for work already done; do not repeat it.
-2. Branch: `git switch -c cap/<id>-<assignment>-<handle> origin/master`.
+2. Branch: `git switch -c cap/<id>-<assignment>-<handle> origin/main`.
 3. Work in `research/problems/<ID>/submissions/<handle>-<assignment>/`. Put scripts, results,
    receipts and a `REPORT.md` there. Pin every external source by URL, version or commit, and
    record each claim with its evidence status (`REPLICATED`, `SOURCE_CHECKED`, `CONDITIONAL`,

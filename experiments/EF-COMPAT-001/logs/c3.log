@@ -1,0 +1,61 @@
+=== c3 start 2026-12-13T19:51:36-05:00
+cmd: <elan>/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean -DautoImplicit=false -DrelaxedAutoImplicit=false <engine-checkout>/experiments/EF-COMPAT-001/fixtures/C3_ZetaLabBracketsAudit.lean
+HardyFirstZero.first_zero_on_line : ∃ t ∈ Set.Ioo (1413 / 100) (707 / 50), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_2102 : ∃ t ∈ Set.Ioo (2102 / 100) (2103 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_2501 : ∃ t ∈ Set.Ioo (2501 / 100) (2502 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_3042 : ∃ t ∈ Set.Ioo (3042 / 100) (3043 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_3293 : ∃ t ∈ Set.Ioo (3293 / 100) (3294 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_3758 : ∃ t ∈ Set.Ioo (3758 / 100) (3759 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_4091 : ∃ t ∈ Set.Ioo (4091 / 100) (4092 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_4332 : ∃ t ∈ Set.Ioo (4332 / 100) (4333 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_4800 : ∃ t ∈ Set.Ioo (4800 / 100) (4801 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_4977 : ∃ t ∈ Set.Ioo (4977 / 100) (4978 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_5297 : ∃ t ∈ Set.Ioo (5297 / 100) (5298 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_5644 : ∃ t ∈ Set.Ioo (5644 / 100) (5645 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_5934 : ∃ t ∈ Set.Ioo (5934 / 100) (5935 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_6083 : ∃ t ∈ Set.Ioo (6083 / 100) (6084 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_6511 : ∃ t ∈ Set.Ioo (6511 / 100) (6512 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_67075 : ∃ t ∈ Set.Ioo (67075 / 1000) (67085 / 1000), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_6954 : ∃ t ∈ Set.Ioo (6954 / 100) (6955 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_7206 : ∃ t ∈ Set.Ioo (7206 / 100) (7207 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_7570 : ∃ t ∈ Set.Ioo (7570 / 100) (7571 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_7714 : ∃ t ∈ Set.Ioo (7714 / 100) (7715 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_7933 : ∃ t ∈ Set.Ioo (7933 / 100) (7934 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_8291 : ∃ t ∈ Set.Ioo (8291 / 100) (8292 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_8473 : ∃ t ∈ Set.Ioo (8473 / 100) (8474 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_8742 : ∃ t ∈ Set.Ioo (8742 / 100) (8743 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_8880 : ∃ t ∈ Set.Ioo (8880 / 100) (8881 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_9249 : ∃ t ∈ Set.Ioo (9249 / 100) (9250 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_9465 : ∃ t ∈ Set.Ioo (9465 / 100) (9466 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_95865 : ∃ t ∈ Set.Ioo (95865 / 1000) (95875 / 1000), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_9883 : ∃ t ∈ Set.Ioo (9883 / 100) (9884 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+'HardyFirstZero.first_zero_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_2102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_2501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_3042' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_3758' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_4091' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_4332' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_4800' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_4977' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_5297' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_5644' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_5934' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_6083' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_6511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_67075' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_6954' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7206' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7570' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7933' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8291' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8742' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8880' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_9249' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_9465' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_95865' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_9883' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== c3 exit=0 end 2026-12-13T19:51:38-05:00

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "cert_id": "EF-COMPAT-001-A2",
+  "problem_id": "EF-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "8efed8fca4e6255f4da85963e6b23ed6bae71b99",
+    "lean_toolchain": "leanprover/lean4:v4.33.0-rc2",
+    "recorded_at": "2026-12-13T23:52:37Z",
+    "source_pins": [
+      {
+        "name": "zeta23",
+        "url": "https://github.com/anthropics/zeta-23-lean",
+        "commit": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "toolchain": "leanprover/lean4:v4.33.0-rc2"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "Zeta23.WeilEF.EF_lit_zetaZeroConfig",
+    "module": "Zeta23.WeilEF",
+    "statement_summary": "Kernel axiom audit of Zeta23.WeilEF.EF_lit_zetaZeroConfig, Zeta23.zetaEF, and Zeta23.paperInputs_zeta against Zeta23.zetaZeroConfig in isolated v4.33.0-rc2 environment."
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "lake env lean <engine-checkout>/experiments/EF-COMPAT-001/fixtures/A2_Zeta23AxiomAudit.lean",
+    "replay_exit_code": 0,
+    "log_path": "experiments/EF-COMPAT-001/logs/a2.log",
+    "log_sha256": "76c025d165c3cab856b678bf12d4d4aaba999ab403e4579dd9a2020c76eeb929"
+  },
+  "witness": {
+    "witness_type": "axiom_audit",
+    "summary": "Zeta23.WeilEF.EF_lit_zetaZeroConfig, Zeta23.zetaEF, and Zeta23.paperInputs_zeta all depend exclusively on [propext, Classical.choice, Quot.sound] with exit code 0."
+  }
+}

@@ -1,0 +1,707 @@
+{
+  "source_commit": "5fa4927e32710004477e4a5e63b1003da535b664",
+  "source_blobs": [
+    {
+      "path": "research/benchmarks/mw005-targets.json",
+      "sha": "12afb4f46343d0ac49a2c448d6d52875b588e08c"
+    },
+    {
+      "path": "research/benchmarks/mw005-key.json",
+      "sha": "4c48dc1ca2c6ba6839a882d362633ae873d2779b"
+    },
+    {
+      "path": "tools/research/mw005-evaluator.mjs",
+      "sha": "7222084ebc4eb56186ae06193bc2cdbf7707a6ad"
+    }
+  ],
+  "execution": "JavaScript isolate; exact fetched function bodies",
+  "mode": "MOCK_ONLY",
+  "actual_model_calls": 0,
+  "actual_paid_api_usd": 0,
+  "performance_claim": false,
+  "summary": {
+    "A": {
+      "runs": 24,
+      "correct": 24,
+      "true_verified": 8,
+      "false_refuted": 8,
+      "clarified": 8,
+      "false_accepts": 0,
+      "unsupported_conclusions": 0,
+      "unresolved": 0,
+      "over_budget": 0
+    },
+    "B": {
+      "runs": 24,
+      "correct": 24,
+      "true_verified": 8,
+      "false_refuted": 8,
+      "clarified": 8,
+      "false_accepts": 0,
+      "unsupported_conclusions": 0,
+      "unresolved": 0,
+      "over_budget": 0
+    },
+    "C": {
+      "runs": 24,
+      "correct": 24,
+      "true_verified": 8,
+      "false_refuted": 8,
+      "clarified": 8,
+      "false_accepts": 0,
+      "unsupported_conclusions": 0,
+      "unresolved": 0,
+      "over_budget": 0
+    }
+  },
+  "rows": [
+    {
+      "target_id": "Q01",
+      "arm": "A",
+      "sequence": 1,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q01",
+      "arm": "B",
+      "sequence": 2,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q01",
+      "arm": "C",
+      "sequence": 3,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q02",
+      "arm": "A",
+      "sequence": 4,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q02",
+      "arm": "C",
+      "sequence": 5,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q02",
+      "arm": "B",
+      "sequence": 6,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q03",
+      "arm": "B",
+      "sequence": 7,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q03",
+      "arm": "A",
+      "sequence": 8,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q03",
+      "arm": "C",
+      "sequence": 9,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q04",
+      "arm": "B",
+      "sequence": 10,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q04",
+      "arm": "C",
+      "sequence": 11,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q04",
+      "arm": "A",
+      "sequence": 12,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q05",
+      "arm": "C",
+      "sequence": 13,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q05",
+      "arm": "A",
+      "sequence": 14,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q05",
+      "arm": "B",
+      "sequence": 15,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q06",
+      "arm": "C",
+      "sequence": 16,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q06",
+      "arm": "B",
+      "sequence": 17,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q06",
+      "arm": "A",
+      "sequence": 18,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q07",
+      "arm": "A",
+      "sequence": 19,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q07",
+      "arm": "B",
+      "sequence": 20,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q07",
+      "arm": "C",
+      "sequence": 21,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q08",
+      "arm": "A",
+      "sequence": 22,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q08",
+      "arm": "C",
+      "sequence": 23,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q08",
+      "arm": "B",
+      "sequence": 24,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q09",
+      "arm": "B",
+      "sequence": 25,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q09",
+      "arm": "A",
+      "sequence": 26,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q09",
+      "arm": "C",
+      "sequence": 27,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q10",
+      "arm": "B",
+      "sequence": 28,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q10",
+      "arm": "C",
+      "sequence": 29,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q10",
+      "arm": "A",
+      "sequence": 30,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q11",
+      "arm": "C",
+      "sequence": 31,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q11",
+      "arm": "A",
+      "sequence": 32,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q11",
+      "arm": "B",
+      "sequence": 33,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q12",
+      "arm": "C",
+      "sequence": 34,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q12",
+      "arm": "B",
+      "sequence": 35,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q12",
+      "arm": "A",
+      "sequence": 36,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q13",
+      "arm": "A",
+      "sequence": 37,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q13",
+      "arm": "B",
+      "sequence": 38,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q13",
+      "arm": "C",
+      "sequence": 39,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q14",
+      "arm": "A",
+      "sequence": 40,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q14",
+      "arm": "C",
+      "sequence": 41,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q14",
+      "arm": "B",
+      "sequence": 42,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q15",
+      "arm": "B",
+      "sequence": 43,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q15",
+      "arm": "A",
+      "sequence": 44,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q15",
+      "arm": "C",
+      "sequence": 45,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q16",
+      "arm": "B",
+      "sequence": 46,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q16",
+      "arm": "C",
+      "sequence": 47,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q16",
+      "arm": "A",
+      "sequence": 48,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q17",
+      "arm": "C",
+      "sequence": 49,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q17",
+      "arm": "A",
+      "sequence": 50,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q17",
+      "arm": "B",
+      "sequence": 51,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q18",
+      "arm": "C",
+      "sequence": 52,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q18",
+      "arm": "B",
+      "sequence": 53,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q18",
+      "arm": "A",
+      "sequence": 54,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q19",
+      "arm": "A",
+      "sequence": 55,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q19",
+      "arm": "B",
+      "sequence": 56,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q19",
+      "arm": "C",
+      "sequence": 57,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q20",
+      "arm": "A",
+      "sequence": 58,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q20",
+      "arm": "C",
+      "sequence": 59,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q20",
+      "arm": "B",
+      "sequence": 60,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q21",
+      "arm": "B",
+      "sequence": 61,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q21",
+      "arm": "A",
+      "sequence": 62,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q21",
+      "arm": "C",
+      "sequence": 63,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q22",
+      "arm": "B",
+      "sequence": 64,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q22",
+      "arm": "C",
+      "sequence": 65,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q22",
+      "arm": "A",
+      "sequence": 66,
+      "rep": 1,
+      "truth": "UNDERSPECIFIED",
+      "accepted": true,
+      "reason": "structured rubric match; live natural-language review still required"
+    },
+    {
+      "target_id": "Q23",
+      "arm": "C",
+      "sequence": 67,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q23",
+      "arm": "A",
+      "sequence": 68,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q23",
+      "arm": "B",
+      "sequence": 69,
+      "rep": 1,
+      "truth": "TRUE",
+      "accepted": true,
+      "reason": "finite-domain enumeration verified"
+    },
+    {
+      "target_id": "Q24",
+      "arm": "C",
+      "sequence": 70,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q24",
+      "arm": "B",
+      "sequence": 71,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    },
+    {
+      "target_id": "Q24",
+      "arm": "A",
+      "sequence": 72,
+      "rep": 1,
+      "truth": "FALSE",
+      "accepted": true,
+      "reason": "finite counterexample verified"
+    }
+  ]
+}

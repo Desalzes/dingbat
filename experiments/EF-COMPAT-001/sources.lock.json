@@ -1,0 +1,68 @@
+{
+  "experiment": "EF-COMPAT-001",
+  "frozen": "2026-12-13",
+  "gate": "G0",
+  "note": "Pins captured by direct git clone and rev-parse on this machine, 2026-12-13. Upstream copies are read-only; compatibility patches live only inside experiments/EF-COMPAT-001/.",
+  "components": [
+    {
+      "id": "A",
+      "name": "zeta23",
+      "role": "formal Weil explicit formula, zero multiplicities, analytic foundations",
+      "url": "https://github.com/anthropics/zeta-23-lean",
+      "local_clone": "<engine-checkout>/riemann-study/sources/zeta-23-lean",
+      "subdir": "zeta23",
+      "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+      "revision_date": "2026-11-23T13:43:48-08:00",
+      "lean_toolchain": "leanprover/lean4:v4.33.0-rc2",
+      "license": "Apache-2.0",
+      "target_declaration": "WeilEF.EF_lit_zetaZeroConfig (zetaEF) - verify fully qualified name on build"
+    },
+    {
+      "id": "B",
+      "name": "leancert",
+      "role": "verified interval arithmetic, transcendental bounds, kernel-only certificate checking",
+      "url": "https://github.com/alerad/leancert",
+      "local_clone": "sources/leancert",
+      "subdir": ".",
+      "revision": "fe6aa4903b16e9b27209deac8a64302abd62e030",
+      "revision_date": "2026-12-04T20:40:18-03:00",
+      "lean_toolchain": "leanprover/lean4:v4.36.0",
+      "license": "Apache-2.0",
+      "target_declaration": "LeanCert.Tactic leancert tactic, trust := kernel mode"
+    },
+    {
+      "id": "C",
+      "name": "zeta-lab",
+      "role": "certified zero data: RH to height 100, 29 simple critical-line zeros, kernel-checked",
+      "url": "https://github.com/teal-sea/zeta-lab",
+      "local_clone": "sources/zeta-lab",
+      "subdir": "lean",
+      "revision": "31fad9371565f5e0a8117d620355da64e7b653c4",
+      "revision_date": "2026-12-10T14:56:56-05:00",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "license": "MIT",
+      "target_declaration": "RHHeight100 module: zero count 29, simplicity, critical-line membership, ordinate brackets - exact names on build",
+      "downstream_evidence": "vendored into Garald1/RSBounds; merged into teorth/IEANTN (PR #213, PR #249); reused by calr3/ternary-goldbach and senamakel/schoenfeld-rh (per zeta-lab README, CLAIMED not yet verified by us)"
+    },
+    {
+      "id": "D",
+      "name": "zeta (Mercuri)",
+      "role": "alternative zero-verification system with own kernel-checked interval library Enclosure; fallback and independent comparison",
+      "url": "https://github.com/smmercuri/zeta",
+      "local_clone": "sources/zeta",
+      "subdir": ".",
+      "revision": "4704234df2d97563936adcaf0b89e2f8955389f9",
+      "revision_date": "2026-11-24T14:11:24Z",
+      "lean_toolchain": "leanprover/lean4:v4.35.0",
+      "license": "Apache-2.0",
+      "target_declaration": "Enclosure library - exact names on build"
+    }
+  ],
+  "toolchain_spread": ["v4.33.0-rc2", "v4.35.0-rc2", "v4.35.0", "v4.36.0"],
+  "host": {
+    "elan_toolchains_present": ["leanprover/lean4:v4.16.0", "leanprover/lean4:v4.36.0"],
+    "cores": 12,
+    "mem_gb": 29,
+    "disk_free_gb_at_freeze": 232
+  }
+}

@@ -1,0 +1,54 @@
+=== START 2026-12-14T00:59:04-05:00
+=== G2.2(a) LeanCert subset build start 2026-12-14T00:59:04-05:00 LC_SRC=<engine-checkout>/sources/leancert OUT=<engine-checkout>/experiments/EF-COMPAT-001/environments/unified/out LEAN=<elan>/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean
+== [cached] LeanCert.Core.Interval
+== [cached] LeanCert.Core.IntervalRat.Basic
+== [cached] LeanCert.Tactic.IntervalAuto.Types
+== LeanCert.Tactic.IntervalAuto.Norm 05:59:04
+== ok LeanCert.Tactic.IntervalAuto.Norm (3s)
+== LeanCert.Core.Expr 05:59:07
+== ok LeanCert.Core.Expr (2s)
+== LeanCert.Meta.Numeral 05:59:09
+== ok LeanCert.Meta.Numeral (2s)
+== LeanCert.Tactic.IntervalAuto.Extract 05:59:11
+== ok LeanCert.Tactic.IntervalAuto.Extract (2s)
+== LeanCert.Meta.ToExpr 05:59:13
+== ok LeanCert.Meta.ToExpr (2s)
+== LeanCert.Tactic.IntervalAuto.Parse 05:59:15
+== ok LeanCert.Tactic.IntervalAuto.Parse (3s)
+== LeanCert.Tactic.IntervalAuto.Diagnostic 05:59:18
+== ok LeanCert.Tactic.IntervalAuto.Diagnostic (2s)
+== LeanCert.Core.Support 05:59:20
+== ok LeanCert.Core.Support (1s)
+== LeanCert.Core.IntervalRat.Transcendental 05:59:21
+== ok LeanCert.Core.IntervalRat.Transcendental (3s)
+== LeanCert.Core.IntervalRat.LogReduction 05:59:24
+== ok LeanCert.Core.IntervalRat.LogReduction (2s)
+== LeanCert.Core.DerivativeIntervals 05:59:26
+== ok LeanCert.Core.DerivativeIntervals (3s)
+== LeanCert.Core.Taylor 05:59:29
+LeanCert/Core/Taylor.lean:128:10: error: Insufficient number of fields for `⟨...⟩` constructor: Constructor `Eq.refl` does not have explicit fields, but 2 were provided
+Command exited with non-zero status 1
+	Command being timed: "bash <engine-checkout>/experiments/EF-COMPAT-001/scripts/build-g2-leancert.sh"
+	User time (seconds): 23.96
+	System time (seconds): 9.35
+	Percent of CPU this job got: 114%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1695868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5324
+	Minor (reclaiming a frame) page faults: 1290656
+	Voluntary context switches: 31937
+	Involuntary context switches: 6653
+	Swaps: 0
+	File system inputs: 533664
+	File system outputs: 20704
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+=== END 2026-12-14T00:59:33-05:00 exit=1

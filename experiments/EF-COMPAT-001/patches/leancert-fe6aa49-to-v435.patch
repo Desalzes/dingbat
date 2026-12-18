@@ -1,0 +1,33 @@
+--- a/LeanCert/Core/Taylor.lean
++++ b/LeanCert/Core/Taylor.lean
+@@ -125,7 +125,7 @@
+   congr 1
+   have heq : (Set.Icc a b : Set ℝ) =ᶠ[𝓝 x] (Set.univ : Set ℝ) := by
+     filter_upwards [h_nhds] with y hy
+-    exact ⟨fun _ => trivial, fun _ => hy⟩
++    exact propext ⟨fun _ => trivial, fun _ => hy⟩
+   rw [iteratedFDerivWithin_congr_set heq n, iteratedFDerivWithin_univ]
+ 
+ /-- At the left endpoint of [c, x], iteratedDerivWithin equals iteratedDeriv for ContDiff functions. -/
+--- a/LeanCert/Engine/RootFinding/Krawczyk.lean
++++ b/LeanCert/Engine/RootFinding/Krawczyk.lean
+@@ -392,7 +392,7 @@
+   apply NNReal.coe_le_coe.mpr
+   refine Finset.sup_le fun i _ => ?_
+   apply NNReal.coe_le_coe.mp
+-  simp only [NNReal.coe_sum, coe_nnNorm]
++  simp only [NNReal.coe_sum, coe_nnnorm]
+   change (∑ j, |R i j|) ≤ (intervalMatrixBound A : ℝ)
+   calc
+     (∑ j, |R i j|) ≤ ∑ j, (intervalAbsBound (A i j) : ℝ) :=
+--- a/LeanCert/Tactic/FinsetIntervalSimproc.lean
++++ b/LeanCert/Tactic/FinsetIntervalSimproc.lean
+@@ -9,7 +9,7 @@
+ public import Mathlib.Algebra.Order.Interval.Finset.SuccPred
+ public import Mathlib.Data.Int.Interval
+ public import Mathlib.Order.Interval.Finset.Nat
+-public import Mathlib.Order.SuccPred.Int
++public import Mathlib.Data.Int.SuccPred
+ 
+ /-!
+ # Simprocs computing intervals of numerals

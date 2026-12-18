@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "ISP-001",
+  "title": "Isolated kernel replay of the ISP-LP invariant-subspace counterexample formalization",
+  "route": "invariant subspace theorem reproduction and methodology (P4)",
+  "status": "CONJECTURED",
+  "novelty": "KNOWN_NOT_INDEPENDENTLY_VERIFIED",
+  "scope": "Reproduction only. Build and axiom-audit the upstream Lean 4 formalization at a pinned commit in an isolated toolchain; align its exported statements with the paper's abstract. No new mathematics is claimed and the hub Lean toolchain is not changed.",
+  "statement": {
+    "status": "FROZEN_PENDING_ALIGNMENT",
+    "text": "For every real p with 1 < p < infinity there is a bounded linear operator T with norm at most 1 on the complex Banach space L^p(N x [0,1), C) whose only closed invariant subspaces are {0} and the whole space (arXiv:2612.12033v1, Theorem as exported by Statement.lean of DaidipyaMathur/ISP-LP at commit 8412216e82c9f065ce9e0a5c9c1fd1cf2d9f6d03). The capsule asks whether the pinned formalization's eight exported Solution theorems compile under Lean v4.34.1 with only the axioms propext, Classical.choice and Quot.sound, and whether their statements match the abstract without vacuity.",
+    "source": "research_notes/p4-isp-lp-static-audit-2026-12.md",
+    "source_commit": "ad6a2069d5d8a70acda063a297504f688e967af5"
+  },
+  "evidence": [
+    {
+      "kind": "static_audit_report",
+      "path": "research_notes/p4-isp-lp-static-audit-2026-12.md",
+      "commit": "ad6a2069d5d8a70acda063a297504f688e967af5",
+      "replayed": false,
+      "blob_sha": "14e39d2451af687e2495e03017c860ce738bd515",
+      "role": "direct"
+    }
+  ],
+  "graph": {
+    "root": "G1",
+    "nodes": [
+      {"id": "G1", "kind": "OR", "status": "OPEN", "children": ["P1"], "note": "Formalization independently replayed and aligned."},
+      {"id": "P1", "kind": "AND", "status": "OPEN", "children": ["G2", "G3", "G4"]},
+      {"id": "G2", "kind": "OR", "status": "OPEN", "children": [], "note": "Isolated lake build of Solution at the pinned commit on v4.34.1 succeeds; exit code and log hash recorded."},
+      {"id": "G3", "kind": "OR", "status": "OPEN", "children": [], "note": "Audit.lean axiom output is exactly {propext, Classical.choice, Quot.sound} for all eight exported theorems; cert-receipt/v1 emitted."},
+      {"id": "G4", "kind": "OR", "status": "OPEN", "children": [], "note": "Statement.lean declarations aligned with the abstract; non-vacuity guards checked by a reader who did not run the build."}
+    ]
+  },
+  "next": "Assignment A (isolated build and axiom audit) after the P0 sequential Lean build slot is free; assignment C (statement alignment) can start now."
+}

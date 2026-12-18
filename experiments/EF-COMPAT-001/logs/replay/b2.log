@@ -1,0 +1,18 @@
+=== replay b2 start 2026-12-14T00:31:50-05:00 (management-session independent replay)
+cmd: cd <engine-checkout>/sources/leancert && nice -n 10 lake env lean <engine-checkout>/experiments/EF-COMPAT-001/fixtures/B2_LeanCertTrigIntegralKernel.lean
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'b2_cos_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b2_sin_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b2_cos_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b2_poly_kernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b2_transcendental_integral_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b2_transcendental_integral_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b2_sin_integral_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:39.93
+	Maximum resident set size (kbytes): 3796276
+=== replay b2 exit=0 end 2026-12-14T00:32:30-05:00

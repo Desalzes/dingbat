@@ -1,0 +1,41 @@
+=== replay g2_3 start 2026-12-14T10:14:57-05:00 (management-session independent replay)
+cmd: bash experiments/EF-COMPAT-001/scripts/replay-unified.sh experiments/EF-COMPAT-001/fixtures/G2_2_ABCJoint.lean
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'g2_2_ef_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_rh100_via_zeroConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_first_bracket_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_last_bracket_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_milli_brackets_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_extreme_brackets_in_zeroConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_first_bracket_cos_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_first_bracket_cos_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_first_zero_cos_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_poly_kernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_log2_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_2_finsum_29_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.06
+	Maximum resident set size (kbytes): 3760352
+=== replay g2_3 exit=0 end 2026-12-14T10:15:05-05:00

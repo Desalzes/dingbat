@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "AC-001",
+  "title": "Equality-edge tensor flattening rank identity",
+  "route": "algebraic complexity and tensor geometry",
+  "status": "PROOF_CANDIDATE",
+  "novelty": "UNASSESSED",
+  "scope": "Synthetic finite-field controls; no general complexity or performance claim.",
+  "statement": {
+    "status": "FROZEN_PENDING_ALIGNMENT",
+    "text": "Let G be a finite simple undirected graph and d a positive integer. Give each edge an equality tensor delta(i,j) on d labels; group incident half-edge indices into one mode per vertex. For a vertex bipartition S|T, let b be its number of crossing edges. The flattening rank of this tensor over any field is d^b.",
+    "source": "research/notes/ac001-tensor-geometry-2026-11-26.md",
+    "source_commit": "a175bcb8e37a185605465354eb79fffaa5c2e590"
+  },
+  "evidence": [
+    {
+      "kind": "report",
+      "path": "research/notes/ac001-tensor-geometry-2026-11-26.md",
+      "commit": "a175bcb8e37a185605465354eb79fffaa5c2e590",
+      "replayed": false,
+      "blob_sha": "fbf5b0bbf5f72477d7e3e61f55d32a446795e995",
+      "role": "direct"
+    },
+    {
+      "kind": "report",
+      "path": "research/notes/ac001-weighted-control-results-2026-11-26.md",
+      "commit": "a175bcb8e37a185605465354eb79fffaa5c2e590",
+      "replayed": false,
+      "blob_sha": "c8871d579d12e173dc45265ebe874b80626590eb",
+      "role": "related_control_not_proof"
+    },
+    {
+      "kind": "report",
+      "path": "research/notes/ac001-blind-factor-results-2026-11-26.md",
+      "commit": "a175bcb8e37a185605465354eb79fffaa5c2e590",
+      "replayed": false,
+      "blob_sha": "6ecf32615a6615198ec7f76ce546ebe7330403e8",
+      "role": "related_control_not_proof"
+    }
+  ],
+  "graph": {
+    "root": "G1",
+    "nodes": [
+      {
+        "id": "G1",
+        "kind": "OR",
+        "status": "OPEN",
+        "children": [
+          "P1"
+        ]
+      },
+      {
+        "id": "P1",
+        "kind": "AND",
+        "status": "OPEN",
+        "children": [
+          "G2",
+          "G3",
+          "G4"
+        ]
+      },
+      {
+        "id": "G2",
+        "kind": "OR",
+        "status": "OPEN",
+        "children": [],
+        "note": "Exact target and assumptions independently aligned."
+      },
+      {
+        "id": "G3",
+        "kind": "OR",
+        "status": "OPEN",
+        "children": [],
+        "note": "Formal proof and kernel verification."
+      },
+      {
+        "id": "G4",
+        "kind": "OR",
+        "status": "OPEN",
+        "children": [],
+        "note": "Audit dependency closure and checked composition."
+      }
+    ]
+  },
+  "next": "MW-001A: independent target alignment, validator replay, then manager acceptance."
+}

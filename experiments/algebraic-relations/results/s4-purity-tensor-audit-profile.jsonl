@@ -1,0 +1,23 @@
+{"kind": "environment", "python": "3.14.4", "machine": "x86_64", "seed": 20261117}
+{"part": "s4_purity_328_curves", "primes": [5, 7, 11, 13], "total_curves": 328, "elapsed_ns": 22682910631, "peak_traced_bytes": 4357912}
+{"part": "null_calibration", "track": "AR-008", "order": 103, "p": 107, "elapsed_ns": 12295668, "peak_traced_bytes": 21206}
+{"part": "null_calibration", "track": "AR-008", "order": 271, "p": 251, "elapsed_ns": 18311516, "peak_traced_bytes": 21048}
+{"part": "null_calibration", "track": "AR-008", "order": 571, "p": 541, "elapsed_ns": 19795770, "peak_traced_bytes": 38480}
+{"part": "null_calibration", "track": "AR-008", "order": 2083, "p": 2029, "elapsed_ns": 48027525, "peak_traced_bytes": 109724}
+{"part": "null_calibration", "track": "AR-008", "order": 7901, "p": 8017, "elapsed_ns": 120759751, "peak_traced_bytes": 469900}
+{"part": "null_calibration", "track": "AR-019_j0", "basis_mode": "weierstrass_random", "order": 571, "p": 541, "elapsed_ns": 14513028, "peak_traced_bytes": 61204}
+{"part": "null_calibration", "track": "AR-019_j0", "basis_mode": "weierstrass_aut6_reps", "order": 571, "p": 541, "elapsed_ns": 13505110, "peak_traced_bytes": 61012}
+{"part": "null_calibration", "track": "AR-019_j0", "basis_mode": "weierstrass_aut6_closed", "order": 571, "p": 541, "elapsed_ns": 169238533, "peak_traced_bytes": 54188}
+{"part": "aut6_corank_sweep", "order": 571, "p": 541, "elapsed_ns": 85039537, "peak_traced_bytes": 47684}
+{"part": "null_calibration", "track": "AR-019_j0", "basis_mode": "weierstrass_random", "order": 1951, "p": 2029, "elapsed_ns": 20543684, "peak_traced_bytes": 99284}
+{"part": "null_calibration", "track": "AR-019_j0", "basis_mode": "weierstrass_aut6_reps", "order": 1951, "p": 2029, "elapsed_ns": 20599229, "peak_traced_bytes": 99612}
+{"part": "null_calibration", "track": "AR-019_j0", "basis_mode": "weierstrass_aut6_closed", "order": 1951, "p": 2029, "elapsed_ns": 312684755, "peak_traced_bytes": 144608}
+{"part": "aut6_corank_sweep", "order": 1951, "p": 2029, "elapsed_ns": 212166954, "peak_traced_bytes": 172676}
+{"part": "null_calibration", "track": "AR-019_j0", "basis_mode": "weierstrass_random", "order": 8191, "p": 8011, "elapsed_ns": 50555866, "peak_traced_bytes": 424188}
+{"part": "null_calibration", "track": "AR-019_j0", "basis_mode": "weierstrass_aut6_reps", "order": 8191, "p": 8011, "elapsed_ns": 51036680, "peak_traced_bytes": 421284}
+{"part": "null_calibration", "track": "AR-019_j0", "basis_mode": "weierstrass_aut6_closed", "order": 8191, "p": 8011, "elapsed_ns": 1169278104, "peak_traced_bytes": 601328}
+{"part": "aut6_corank_sweep", "order": 8191, "p": 8011, "elapsed_ns": 694643856, "peak_traced_bytes": 798876}
+{"part": "null_calibration", "track": "AR-019_coord", "order": 541, "p": 2081, "elapsed_ns": 24170205, "peak_traced_bytes": 114836}
+{"part": "null_calibration", "track": "AR-019_coord", "order": 1933, "p": 7901, "elapsed_ns": 51528376, "peak_traced_bytes": 418004}
+{"part": "null_calibration", "track": "AR-019_coord", "order": 2081, "p": 8161, "elapsed_ns": 51621744, "peak_traced_bytes": 427604}
+{"part": "null_calibration", "track": "AR-019_coord", "order": 7873, "p": 31721, "elapsed_ns": 166041470, "peak_traced_bytes": 1892140}

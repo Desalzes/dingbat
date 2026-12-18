@@ -1,0 +1,26 @@
+{
+  "seed": 20261117,
+  "targets_per_curve": 10,
+  "pollard_branches": 16,
+  "degrees": [1, 2, 3],
+  "random_trial_cap_multiplier": 8,
+  "bootstrap_resamples": 2000,
+  "slope_min_order": 571,
+  "audit_exhaustive": [
+    {"p": 11, "a": 1, "b": 6, "order": 13, "degrees": [1, 2, 3, 4]},
+    {"p": 17, "a": 2, "b": 2, "order": 19, "degrees": [1, 2, 3, 4]}
+  ],
+  "audit_sampled": [
+    {"p": 107, "a": 5, "b": 2, "order": 103, "degrees": [1, 2, 3], "samples": 20000},
+    {"p": 251, "a": 1, "b": 4, "order": 271, "degrees": [1, 2, 3], "samples": 20000}
+  ],
+  "fixtures": [
+    {"p": 107, "a": 5, "b": 2, "order": 103, "generator": [32, 9]},
+    {"p": 251, "a": 1, "b": 4, "order": 271, "generator": [85, 45]},
+    {"p": 541, "a": 0, "b": 2, "order": 571, "generator": [180, 217]},
+    {"p": 2029, "a": 1, "b": 1, "order": 2083, "generator": [702, 883]},
+    {"p": 8017, "a": 3, "b": 5, "order": 7901, "generator": [2634, 3871]},
+    {"p": 25031, "a": 1, "b": 1, "order": 24977, "generator": [0, 1]},
+    {"p": 25057, "a": 0, "b": 5, "order": 24979, "generator": [8305, 6235]}
+  ]
+}

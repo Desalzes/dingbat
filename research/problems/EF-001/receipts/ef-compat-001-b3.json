@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "cert_id": "EF-COMPAT-001-B3",
+  "problem_id": "EF-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "8efed8fca4e6255f4da85963e6b23ed6bae71b99",
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "recorded_at": "2026-12-14T05:35:04Z",
+    "source_pins": [
+      {
+        "name": "leancert",
+        "url": "https://github.com/alerad/leancert",
+        "commit": "fe6aa4903b16e9b27209deac8a64302abd62e030",
+        "toolchain": "leanprover/lean4:v4.36.0"
+      },
+      {
+        "name": "mathlib",
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "toolchain": "leanprover/lean4:v4.36.0"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "b3_finsum_inv_sq_29",
+    "module": "B3_LeanCertFinSumKernel",
+    "statement_summary": "LeanCert kernel-mode finite-sum fixture on v4.36.0: b3_finsum_inv_sq_29 (sum over Icc 1 29 of 1/(k*k) <= 17/10), b3_finsum_inv_sq_29_lower (16/10 <= same sum), b3_finsum_log_10 (sum over Icc 1 10 of Real.log k <= 16), each via finsum_bound (trust := kernel).",
+    "statement_sha256": "70160e52ef61ee4b05f275a494676abeed03f98051be0ec9c74bf6977f4d6386"
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "cd <engine-checkout>/sources/leancert && nice -n 10 lake env lean <engine-checkout>/experiments/EF-COMPAT-001/fixtures/B3_LeanCertFinSumKernel.lean",
+    "replay_exit_code": 0,
+    "log_path": "experiments/EF-COMPAT-001/logs/replay/b3.log",
+    "log_sha256": "4f5f112ee0ff727ce4217a865a24eff589937b963ff71ad6fffb9ab5cef886c7"
+  },
+  "witness": {
+    "witness_type": "interval_enclosure",
+    "summary": "Independent management-session replay (exit 0, peak RSS 3.09 GB). The 3 theorems b3_finsum_inv_sq_29, b3_finsum_inv_sq_29_lower, b3_finsum_log_10 all depend exclusively on [propext, Classical.choice, Quot.sound] under trust := kernel; zero sorryAx, zero errors.",
+    "intervals": [
+      {
+        "label": "sum_{k=1}^{29} 1/k^2 (b3_finsum_inv_sq_29_lower, b3_finsum_inv_sq_29)",
+        "low_num": "16",
+        "low_den": "10",
+        "high_num": "17",
+        "high_den": "10"
+      }
+    ]
+  }
+}

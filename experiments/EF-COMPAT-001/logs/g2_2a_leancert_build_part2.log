@@ -1,0 +1,171 @@
+=== START 2026-12-14T01:05:14-05:00
+=== G2.2(a) LeanCert subset build start 2026-12-14T01:05:14-05:00 LC_SRC=<engine-checkout>/experiments/EF-COMPAT-001/environments/unified/leancert-src OUT=<engine-checkout>/experiments/EF-COMPAT-001/environments/unified/out LEAN=<elan>/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean
+== [cached] LeanCert.Core.Interval
+== [cached] LeanCert.Core.IntervalRat.Basic
+== [cached] LeanCert.Tactic.IntervalAuto.Types
+== [cached] LeanCert.Tactic.IntervalAuto.Norm
+== [cached] LeanCert.Core.Expr
+== [cached] LeanCert.Meta.Numeral
+== [cached] LeanCert.Tactic.IntervalAuto.Extract
+== [cached] LeanCert.Meta.ToExpr
+== [cached] LeanCert.Tactic.IntervalAuto.Parse
+== [cached] LeanCert.Tactic.IntervalAuto.Diagnostic
+== [cached] LeanCert.Core.Support
+== [cached] LeanCert.Core.IntervalRat.Transcendental
+== [cached] LeanCert.Core.IntervalRat.LogReduction
+== [cached] LeanCert.Core.DerivativeIntervals
+== [cached] LeanCert.Core.Taylor
+== [cached] LeanCert.Core.IntervalRat.Taylor
+== [cached] LeanCert.Core.IntervalReal
+== [cached] LeanCert.Core.IntervalRealEndpoints
+== [cached] LeanCert.Core.TrigReduction
+== [cached] LeanCert.Core.IntervalRat.TrigReduced
+== [cached] LeanCert.Engine.Eval.Core
+== [cached] LeanCert.Engine.Eval.Result
+== [cached] LeanCert.Engine.Eval.Extended
+== [cached] LeanCert.Engine.Bounds.Lemmas
+== [cached] LeanCert.Engine.IntervalEval
+== [cached] LeanCert.Engine.AD.Basic
+== [cached] LeanCert.Engine.AD.Transcendental
+== [cached] LeanCert.Engine.AD.Eval
+== [cached] LeanCert.Engine.AD.Correctness
+== [cached] LeanCert.Contrib.Sinc
+== [cached] LeanCert.Engine.AD.PartialCorrectness
+== [cached] LeanCert.Engine.AD.Computable
+== [cached] LeanCert.Engine.AD.DomainChecked
+== [cached] LeanCert.Core.Dyadic
+== [cached] LeanCert.Core.IntervalDyadic
+== [cached] LeanCert.Engine.IntervalEvalDyadic
+== [cached] LeanCert.Engine.AD.Dyadic
+== [cached] LeanCert.Engine.AD
+== [cached] LeanCert.Meta.ProveSupported
+== [cached] LeanCert.Tactic.Verification
+== [cached] LeanCert.Tactic.LeanCert.Bridge.Environment
+== [cached] LeanCert.Tactic.LeanCert.Normalize
+== [cached] LeanCert.Tactic.IntervalAuto.ProveCommon
+== [cached] LeanCert.Tactic.IntervalAuto.Basic
+== [cached] LeanCert.Tactic.NumericalRefinement
+== [cached] LeanCert.Engine.TaylorModel.Core
+== [cached] LeanCert.Engine.TaylorModel.Trig
+== [cached] LeanCert.Engine.TaylorModel.ExpLog
+== [cached] LeanCert.Engine.TaylorModel.Hyperbolic
+== [cached] LeanCert.Engine.TaylorModel.Special
+== [cached] LeanCert.Engine.TaylorModel.Functions
+== [cached] LeanCert.Engine.TaylorModel.Expr
+== [cached] LeanCert.Engine.Integrate
+== [cached] LeanCert.Engine.TaylorModel.Integral
+== [cached] LeanCert.Engine.TaylorModel
+== [cached] LeanCert.Engine.IntervalEvalRefined
+== [cached] LeanCert.Engine.Affine.Basic
+== [cached] LeanCert.Engine.Affine.Nonlinear
+== [cached] LeanCert.Engine.Affine.Transcendental
+== [cached] LeanCert.Engine.IntervalEvalAffine
+== [cached] LeanCert.Engine.Affine.Environment
+== [cached] LeanCert.Engine.Optimization.Box
+== [cached] LeanCert.Engine.Optimize
+== [cached] LeanCert.Engine.Optimization.Gradient
+== [cached] LeanCert.Engine.Optimization.Global
+== [cached] LeanCert.Engine.RootFinding.Basic
+== [cached] LeanCert.Engine.RootFinding.Bisection
+== [cached] LeanCert.Engine.RootFinding.Newton
+== [cached] LeanCert.Engine.RootFinding.MVTBounds
+== [cached] LeanCert.Engine.RootFinding.Contraction
+== [cached] LeanCert.Engine.RootFinding.Krawczyk
+== [cached] LeanCert.Engine.RootFinding.Main
+== [cached] LeanCert.Meta.ProveContinuous
+== [cached] LeanCert.Validity.Bounds.Core
+== [cached] LeanCert.Validity.Bounds.Checked
+== [cached] LeanCert.Validity.Bounds.Smart
+== [cached] LeanCert.Validity.Bounds.Bridge
+== [cached] LeanCert.Validity.Bounds.Basic
+== [cached] LeanCert.Validity.Integration
+== [cached] LeanCert.Validity.Bounds
+== [cached] LeanCert.Validity.DyadicBounds
+== [cached] LeanCert.Engine.Optimization.BoundVerify
+== [cached] LeanCert.Tactic.IntervalAuto.Bound
+== [cached] LeanCert.Engine.Algebra.QPoly
+== [cached] LeanCert.Engine.Algebra.QPolyBernstein
+== [cached] LeanCert.Engine.Algebra.QPolyIntegral
+== [cached] LeanCert.Validity.Bernstein
+== [cached] LeanCert.Tactic.IntervalAuto.Bernstein
+== [cached] LeanCert.Tactic.IntervalAuto.Multivariate
+== [cached] LeanCert.Tactic.IntervalAuto.OptBound
+== [cached] LeanCert.Tactic.IntervalAuto.RootBound
+== [cached] LeanCert.Tactic.IntervalAuto.PointIneq
+== [cached] LeanCert.Core.DyadicCell
+== [cached] LeanCert.Core.DyadicFrontier
+== [cached] LeanCert.Tactic.IntervalAuto.Subdiv
+== [cached] LeanCert.Tactic.IntervalAuto.Adaptive
+== [cached] LeanCert.Tactic.IntervalAuto
+== [cached] LeanCert.Engine.FinSumDyadic
+== [cached] LeanCert.Tactic.FinsetParse
+== [cached] LeanCert.Engine.WitnessSum
+== [cached] LeanCert.Tactic.BridgeNative
+== [cached] LeanCert.Tactic.FinSumWitness
+== [cached] LeanCert.Tactic.FinSumBound
+== [cached] LeanCert.Tactic.LeanCert.Semantic.Domain
+== [cached] LeanCert.Tactic.LeanCert.Semantic.Goal
+== [cached] LeanCert.Tactic.LeanCert.Semantic.Parse.Comparison
+== [cached] LeanCert.Tactic.LeanCert.Semantic.Parse.Bound
+== [cached] LeanCert.Validity.Krawczyk
+== [cached] LeanCert.Tactic.LeanCert.Semantic.Parse
+== [cached] LeanCert.Tactic.Extension.Protocol
+== [cached] LeanCert.Tactic.Extension.Registry
+== [cached] LeanCert.Tactic.LeanCert.Bridge.ReifiedFunction
+== [cached] LeanCert.Tactic.LeanCert.Semantic.Prepare
+== [cached] LeanCert.Tactic.LeanCert.Diagnostic.Evidence
+== [cached] LeanCert.Tactic.LeanCert.Config
+== [cached] LeanCert.Tactic.LeanCert.Solver.Protocol
+== [cached] LeanCert.Tactic.LeanCert.Diagnostic.Render
+== [cached] LeanCert.Tactic.LeanCert.Integral
+== [cached] LeanCert.Tactic.Extension.Execute
+== [cached] LeanCert.Validity.Types
+== [cached] LeanCert.Discovery.Find
+== [cached] LeanCert.Engine.FloatEval
+== [cached] LeanCert.Engine.Search.Heuristic
+== [cached] LeanCert.Engine.Optimization.Guided
+== [cached] LeanCert.Tactic.Discovery
+== [cached] LeanCert.Tactic.VecUtil
+== LeanCert.Tactic.FinsetIntervalSimproc 06:05:14
+== ok LeanCert.Tactic.FinsetIntervalSimproc (2s)
+== LeanCert.Tactic.FinSumExpand 06:05:16
+== ok LeanCert.Tactic.FinSumExpand (1s)
+== LeanCert.Validity.Eventual 06:05:17
+== ok LeanCert.Validity.Eventual (2s)
+== LeanCert.Tactic.EventualBound 06:05:19
+== ok LeanCert.Tactic.EventualBound (2s)
+== LeanCert.Engine.RootFinding.KrawczykCandidate 06:05:21
+== ok LeanCert.Engine.RootFinding.KrawczykCandidate (2s)
+== LeanCert.Tactic.Krawczyk 06:05:23
+== ok LeanCert.Tactic.Krawczyk (3s)
+== LeanCert.Engine.Search.CounterExample 06:05:26
+== ok LeanCert.Engine.Search.CounterExample (1s)
+== LeanCert.Tactic.LeanCert.Router 06:05:27
+== ok LeanCert.Tactic.LeanCert.Router (5s)
+== LeanCert.Tactic.LeanCert 06:05:32
+== ok LeanCert.Tactic.LeanCert (2s)
+=== G2.2(a) LeanCert subset build done 2026-12-14T01:05:34-05:00
+	Command being timed: "env LC_SRC=<engine-checkout>/experiments/EF-COMPAT-001/environments/unified/leancert-src bash <engine-checkout>/experiments/EF-COMPAT-001/scripts/build-g2-leancert.sh"
+	User time (seconds): 15.54
+	System time (seconds): 7.10
+	Percent of CPU this job got: 112%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2130596
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 227
+	Minor (reclaiming a frame) page faults: 993867
+	Voluntary context switches: 11588
+	Involuntary context switches: 832
+	Swaps: 0
+	File system inputs: 35256
+	File system outputs: 28992
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== END 2026-12-14T01:05:34-05:00 exit=0

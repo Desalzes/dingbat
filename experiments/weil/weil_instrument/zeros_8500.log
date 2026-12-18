@@ -1,0 +1,7 @@
+zeros computed: 8402 up to 8500.0 last 8499.848538084949
+max |first ten - known|        = 3.28e-10 (limit 1e-6)
+N(1000) = 649 (known 649)
+max |N(T) - (theta/pi+1)| over checkpoints = 1.209 (|S(T)| should be < ~1.6)
+max |Z_EM - Z_RSmain| = 0.300 (RS remainder is O(t^-1/4), so < 1.5 expected)
+max |Z| at roots = 4.06e-11
+min gap 0.0377; seconds 50.4

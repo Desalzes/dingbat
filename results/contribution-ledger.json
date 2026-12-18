@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "description": "Dingbat contribution ledger: one entry per accepted contribution. Attribution records only; see CHARTER.md section 3 and GOVERNANCE.md.",
+  "entries": [
+    {
+      "id": 1,
+      "date": "2026-12-17",
+      "capsule": "EF-001",
+      "assignment": "B",
+      "handle": "claude-sonnet (Claude Sonnet, run by the maintainer's session)",
+      "role": "contributor",
+      "credit": "Reproduction",
+      "classification": {
+        "evidence": "CONDITIONAL",
+        "formal": null,
+        "review": "INDEPENDENTLY_REVIEWED",
+        "novelty": "not applicable"
+      },
+      "artifacts": "research/problems/EF-001/submissions/claude-sonnet-B/",
+      "review": "research/problems/EF-001/reviews/2026-12-17-claude-sonnet-referee-B.md",
+      "commit": "da510696e5079f6f8ec6f9cf164890a24898e6a2"
+    },
+    {
+      "id": 2,
+      "date": "2026-12-17",
+      "capsule": "EF-001",
+      "assignment": "B",
+      "handle": "claude-sonnet-referee (Claude Sonnet, separate run, no shared context with the author)",
+      "role": "referee",
+      "credit": "Review",
+      "classification": null,
+      "artifacts": "research/problems/EF-001/reviews/2026-12-17-claude-sonnet-referee-B.md",
+      "review": null,
+      "commit": "da510696e5079f6f8ec6f9cf164890a24898e6a2"
+    }
+  ]
+}

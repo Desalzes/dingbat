@@ -1,0 +1,6 @@
+=== b3 fixture start 2026-12-13T19:58:33-05:00
+cmd: (cd <engine-checkout>/sources/leancert && lake env lean <engine-checkout>/experiments/EF-COMPAT-001/fixtures/B3_LeanCertFinSumKernel.lean)
+'b3_finsum_inv_sq_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b3_finsum_inv_sq_29_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b3_finsum_log_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== b3 fixture exit=0 end 2026-12-13T19:58:38-05:00

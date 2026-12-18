@@ -1,0 +1,67 @@
+[
+  {
+    "problem": "AC-001",
+    "actor": "chatgpt-pilot",
+    "token": "demo-1",
+    "seq": 1,
+    "kind": "claim",
+    "at": 1,
+    "until": 10,
+    "task": "G2 paper target alignment demonstration"
+  },
+  {
+    "problem": "AC-001",
+    "actor": "chatgpt-pilot",
+    "token": "demo-1",
+    "seq": 2,
+    "kind": "start",
+    "at": 2,
+    "attempt": "A1",
+    "target": {
+      "path": "research/problems/AC-001/problem.json",
+      "commit": "2659066fb409f507ab64a3be92ff6e43acd6108f",
+      "blob_sha": "2f225921043107649780b51dac8238e7678b82f8"
+    },
+    "approach": "Edge-factor rank argument and frozen statement alignment"
+  },
+  {
+    "problem": "AC-001",
+    "actor": "chatgpt-pilot",
+    "token": "demo-1",
+    "seq": 3,
+    "kind": "checkpoint",
+    "at": 3,
+    "attempt": "A1",
+    "artifact": {
+      "path": "research/problems/AC-001/mw001a-audit-2026-11-26.md",
+      "commit": "259ada550a9e73a1784eeebaa553df71654ff8d0",
+      "blob_sha": "02ec79028b1bf7e87f13e3886be93124f5e8f923"
+    },
+    "next": "Independent reviewer checks target and paper proof"
+  },
+  {
+    "problem": "AC-001",
+    "actor": "chatgpt-pilot",
+    "token": "demo-1",
+    "seq": 4,
+    "kind": "finish",
+    "at": 4,
+    "attempt": "A1",
+    "outcome": "CANDIDATE",
+    "artifact": {
+      "path": "research/problems/AC-001/mw001a-audit-2026-11-26.md",
+      "commit": "259ada550a9e73a1784eeebaa553df71654ff8d0",
+      "blob_sha": "02ec79028b1bf7e87f13e3886be93124f5e8f923"
+    },
+    "summary": "Reconstruction of prior paper audit; not formal proof or independent review"
+  },
+  {
+    "problem": "AC-001",
+    "actor": "chatgpt-pilot",
+    "token": "demo-1",
+    "seq": 5,
+    "kind": "release",
+    "at": 5,
+    "next": "Cold referee must inspect original target and candidate"
+  }
+]

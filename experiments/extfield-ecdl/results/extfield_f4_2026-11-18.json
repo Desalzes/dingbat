@@ -1,0 +1,72 @@
+[
+  {
+    "p": 11,
+    "n": 1381,
+    "m": 5,
+    "probes": 186,
+    "rels": 13,
+    "probes_per_rel": 14.31,
+    "ic_fp_ops": 343120443,
+    "ops_per_probe": 1844733.6,
+    "rho_fp_ops": 102042,
+    "ic_over_rho": 3362.54,
+    "ic_sec": 3.05,
+    "rho_sec": 0.0003
+  },
+  {
+    "p": 19,
+    "n": 6829,
+    "m": 7,
+    "probes": 318,
+    "rels": 15,
+    "probes_per_rel": 21.2,
+    "ic_fp_ops": 632301264,
+    "ops_per_probe": 1988368.8,
+    "rho_fp_ops": 156780,
+    "ic_over_rho": 4033.05,
+    "ic_sec": 4.106,
+    "rho_sec": 0.0005
+  },
+  {
+    "p": 31,
+    "n": 30091,
+    "m": 13,
+    "probes": 219,
+    "rels": 21,
+    "probes_per_rel": 10.43,
+    "ic_fp_ops": 453104681,
+    "ops_per_probe": 2068971.1,
+    "rho_fp_ops": 305469,
+    "ic_over_rho": 1483.31,
+    "ic_sec": 3.456,
+    "rho_sec": 0.0013
+  },
+  {
+    "p": 47,
+    "n": 103643,
+    "m": 29,
+    "probes": 134,
+    "rels": 37,
+    "probes_per_rel": 3.62,
+    "ic_fp_ops": 282827820,
+    "ops_per_probe": 2110655.4,
+    "rho_fp_ops": 326466,
+    "ic_over_rho": 866.33,
+    "ic_sec": 1.973,
+    "rho_sec": 0.0008
+  },
+  {
+    "p": 67,
+    "n": 300749,
+    "m": 41,
+    "probes": 188,
+    "rels": 49,
+    "probes_per_rel": 3.84,
+    "ic_fp_ops": 399946079,
+    "ops_per_probe": 2127372.8,
+    "rho_fp_ops": 1004193,
+    "ic_over_rho": 398.28,
+    "ic_sec": 2.911,
+    "rho_sec": 0.0034
+  }
+]

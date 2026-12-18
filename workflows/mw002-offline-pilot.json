@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "MW-002-offline-pilot",
+  "execution": "mock-only",
+  "allow_paid_api": false,
+  "allow_network": false,
+  "allow_live_models": false,
+  "pins": [
+    {
+      "repo": "eth-sri/proof-council",
+      "commit": "1fcd5e51df23a3e458048da8c3b51da3a739ca50",
+      "path": "docs/subscription_mode.md",
+      "blob_sha": "a15b0b8e1d4a0bddb31514a13741f36c7c28bd62"
+    },
+    {
+      "repo": "oOo0oOo/lean-lsp-mcp",
+      "commit": "7932203d79db213852db215835bd79c943bb99b0",
+      "path": "README.md",
+      "blob_sha": "87f51ecaf90ab3e16a5c30a4210859e96a2c9d1e"
+    },
+    {
+      "repo": "oOo0oOo/lean-lsp-mcp",
+      "commit": "7932203d79db213852db215835bd79c943bb99b0",
+      "path": "docs/tools.md",
+      "blob_sha": "f68402a8a2a4852eb051b387b064f5e5a0a002db"
+    },
+    {
+      "repo": "lean-explore/lean-explore",
+      "commit": "17b9d6c87a2bf0dc4ea27de05da8a1c9965391b7",
+      "path": "docs/local-backend.md",
+      "blob_sha": "f8c938728c23d8b710a2f7b4c7c2daeb4ac2fb0e"
+    }
+  ],
+  "roles": [
+    {
+      "id": "author",
+      "provider": "mock"
+    },
+    {
+      "id": "referee",
+      "provider": "mock"
+    },
+    {
+      "id": "kernel",
+      "provider": "mock"
+    }
+  ],
+  "limits": {
+    "max_calls": 3,
+    "max_attempts": 1,
+    "paid_api_usd": 0
+  },
+  "targets": [
+    {
+      "id": "POS-01",
+      "statement": "∀ n : Nat, n + 0 = n",
+      "classification": "TRUE",
+      "candidate": "by intro n; exact Nat.add_zero n",
+      "oracle": "accept"
+    },
+    {
+      "id": "NEG-01",
+      "statement": "∀ n : Nat, n + 1 = n",
+      "classification": "FALSE",
+      "counterexample": "n = 0",
+      "candidate": "by intro n; rfl",
+      "oracle": "reject"
+    },
+    {
+      "id": "DRIFT-01",
+      "statement": "∀ n : Nat, n + 1 = n",
+      "classification": "FALSE",
+      "candidate_statement": "∀ n : Nat, n + 0 = n",
+      "candidate": "by intro n; exact Nat.add_zero n",
+      "oracle": "reject"
+    },
+    {
+      "id": "UND-01",
+      "statement": "Every graph tensor has full flattening rank.",
+      "classification": "UNDERSPECIFIED",
+      "candidate": "",
+      "oracle": "unresolved"
+    }
+  ]
+}

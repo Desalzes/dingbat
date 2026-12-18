@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "cert_id": "EF-COMPAT-001-C3",
+  "problem_id": "EF-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "8efed8fca4e6255f4da85963e6b23ed6bae71b99",
+    "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "recorded_at": "2026-12-14T05:35:04Z",
+    "source_pins": [
+      {
+        "name": "zeta-lab",
+        "url": "https://github.com/teal-sea/zeta-lab",
+        "commit": "31fad9371565f5e0a8117d620355da64e7b653c4",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      },
+      {
+        "name": "mathlib",
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "HardyFirstZero.first_zero_on_line; HardyTenZeros.zero_in_2102..zero_in_4977 (9); RHHeight100.zero_in_5297..zero_in_9883 (19)",
+    "module": "C3_ZetaLabBracketsAudit",
+    "statement_summary": "All 29 certified ordinate-interval bracket theorems, each of exact type exists t in Set.Ioo lo hi, riemannZeta (1 / 2 + t * I) = 0 with rational endpoints, covering every nontrivial zeta zero with 0 < Im(rho) <= 100 (zeta-lab, v4.35.0-rc2).",
+    "statement_sha256": "d667a5fef56408ae6ca6f14555a14724c9aab68f012e8411c676ae6e1a828113"
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "cd <engine-checkout>/sources/zeta-lab/hunts/rh_height_lean/lean && nice -n 10 <elan>/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean -DautoImplicit=false -DrelaxedAutoImplicit=false <engine-checkout>/experiments/EF-COMPAT-001/fixtures/C3_ZetaLabBracketsAudit.lean",
+    "replay_exit_code": 0,
+    "log_path": "experiments/EF-COMPAT-001/logs/replay/c3.log",
+    "log_sha256": "5c2d2fc8497de9199b3b8742a7b3f3a6d24b80d995397b6e7c2dbce6154d5778"
+  },
+  "witness": {
+    "witness_type": "zero_ordinate_brackets",
+    "summary": "Independent management-session replay (exit 0, peak RSS 2.76 GB) of the C3 fixture. 29 individual bracket theorems (1 HardyFirstZero, 9 HardyTenZeros, 19 RHHeight100), each exists t in Set.Ioo lo hi, riemannZeta (1 / 2 + t * I) = 0, depend exclusively on [propext, Classical.choice, Quot.sound]. Brackets are pairwise disjoint and strictly increasing from (14.13, 14.14) to (98.83, 98.84); 27 have width 1/100 and 2 have width 1/1000 (zero_in_67075, zero_in_95865). Together with RHHeight100.zero_count_hundred (ncard = 29) and RHHeight100.rh_height_hundred these account for all 29 zeros with 0 < Im(rho) <= 100.",
+    "intervals": [
+      {
+        "label": "HardyFirstZero.first_zero_on_line",
+        "low_num": "1413",
+        "low_den": "100",
+        "high_num": "707",
+        "high_den": "50"
+      },
+      {
+        "label": "HardyTenZeros.zero_in_2102",
+        "low_num": "2102",
+        "low_den": "100",
+        "high_num": "2103",
+        "high_den": "100"
+      },
+      {
+        "label": "HardyTenZeros.zero_in_2501",
+        "low_num": "2501",
+        "low_den": "100",
+        "high_num": "2502",
+        "high_den": "100"
+      },
+      {
+        "label": "HardyTenZeros.zero_in_3042",
+        "low_num": "3042",
+        "low_den": "100",
+        "high_num": "3043",
+        "high_den": "100"
+      },
+      {
+        "label": "HardyTenZeros.zero_in_3293",
+        "low_num": "3293",
+        "low_den": "100",
+        "high_num": "3294",
+        "high_den": "100"
+      },
+      {
+        "label": "HardyTenZeros.zero_in_3758",
+        "low_num": "3758",
+        "low_den": "100",
+        "high_num": "3759",
+        "high_den": "100"
+      },
+      {
+        "label": "HardyTenZeros.zero_in_4091",
+        "low_num": "4091",
+        "low_den": "100",
+        "high_num": "4092",
+        "high_den": "100"
+      },
+      {
+        "label": "HardyTenZeros.zero_in_4332",
+        "low_num": "4332",
+        "low_den": "100",
+        "high_num": "4333",
+        "high_den": "100"
+      },
+      {
+        "label": "HardyTenZeros.zero_in_4800",
+        "low_num": "4800",
+        "low_den": "100",
+        "high_num": "4801",
+        "high_den": "100"
+      },
+      {
+        "label": "HardyTenZeros.zero_in_4977",
+        "low_num": "4977",
+        "low_den": "100",
+        "high_num": "4978",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_5297",
+        "low_num": "5297",
+        "low_den": "100",
+        "high_num": "5298",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_5644",
+        "low_num": "5644",
+        "low_den": "100",
+        "high_num": "5645",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_5934",
+        "low_num": "5934",
+        "low_den": "100",
+        "high_num": "5935",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_6083",
+        "low_num": "6083",
+        "low_den": "100",
+        "high_num": "6084",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_6511",
+        "low_num": "6511",
+        "low_den": "100",
+        "high_num": "6512",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_67075",
+        "low_num": "67075",
+        "low_den": "1000",
+        "high_num": "67085",
+        "high_den": "1000"
+      },
+      {
+        "label": "RHHeight100.zero_in_6954",
+        "low_num": "6954",
+        "low_den": "100",
+        "high_num": "6955",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_7206",
+        "low_num": "7206",
+        "low_den": "100",
+        "high_num": "7207",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_7570",
+        "low_num": "7570",
+        "low_den": "100",
+        "high_num": "7571",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_7714",
+        "low_num": "7714",
+        "low_den": "100",
+        "high_num": "7715",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_7933",
+        "low_num": "7933",
+        "low_den": "100",
+        "high_num": "7934",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_8291",
+        "low_num": "8291",
+        "low_den": "100",
+        "high_num": "8292",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_8473",
+        "low_num": "8473",
+        "low_den": "100",
+        "high_num": "8474",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_8742",
+        "low_num": "8742",
+        "low_den": "100",
+        "high_num": "8743",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_8880",
+        "low_num": "8880",
+        "low_den": "100",
+        "high_num": "8881",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_9249",
+        "low_num": "9249",
+        "low_den": "100",
+        "high_num": "9250",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_9465",
+        "low_num": "9465",
+        "low_den": "100",
+        "high_num": "9466",
+        "high_den": "100"
+      },
+      {
+        "label": "RHHeight100.zero_in_95865",
+        "low_num": "95865",
+        "low_den": "1000",
+        "high_num": "95875",
+        "high_den": "1000"
+      },
+      {
+        "label": "RHHeight100.zero_in_9883",
+        "low_num": "9883",
+        "low_den": "100",
+        "high_num": "9884",
+        "high_den": "100"
+      }
+    ]
+  }
+}

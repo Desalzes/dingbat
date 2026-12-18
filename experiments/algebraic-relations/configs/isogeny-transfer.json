@@ -1,0 +1,31 @@
+{
+  "seed": 20261117,
+  "targets_per_curve": 10,
+  "pollard_branches": 16,
+  "j1728_fixtures": [
+    {"p": 229, "a": 2, "b": 0, "cofactor": 2, "order": 113, "generator": [210, 120], "base_size": 4},
+    {"p": 1109, "a": 2, "b": 0, "cofactor": 2, "order": 577, "generator": [883, 946], "base_size": 6},
+    {"p": 4073, "a": 3, "b": 0, "cofactor": 2, "order": 2089, "generator": [3055, 3563], "base_size": 9},
+    {"p": 8161, "a": 3, "b": 0, "cofactor": 4, "order": 2081, "generator": [6821, 2296], "base_size": 9},
+    {"p": 16061, "a": 3, "b": 0, "cofactor": 2, "order": 7937, "generator": [12046, 6022], "base_size": 13},
+    {"p": 50033, "a": 3, "b": 0, "cofactor": 2, "order": 25189, "generator": [37525, 43778], "base_size": 19}
+  ],
+  "general_controls": [
+    {"p": 8017, "a": 3, "b": 5, "cofactor": 1, "order": 7901, "generator": [2634, 3871]}
+  ],
+  "isogeny_tiny_fixtures": [
+    {"p": 13, "a": 4, "b": 1, "order": 19, "generator": [2, 2], "kernel_x": 11, "max_base_size": 4},
+    {"p": 19, "a": 2, "b": 18, "order": 13, "generator": [2, 7], "kernel_x": 11, "max_base_size": 3}
+  ],
+  "isogeny_scaling_fixtures": [
+    {"p": 109, "a": 2, "b": 4, "order": 127, "generator": [1, 15], "kernel_x": 47, "base_size": 5},
+    {"p": 271, "a": 5, "b": 8, "order": 277, "generator": [1, 37], "kernel_x": 35, "base_size": 7},
+    {"p": 541, "a": 1, "b": 7, "order": 577, "generator": [1, 3], "kernel_x": 308, "base_size": 9},
+    {"p": 2029, "a": 1, "b": 1, "order": 2083, "generator": [702, 883], "kernel_x": 1478, "base_size": 13},
+    {"p": 8017, "a": 2, "b": 15, "order": 8089, "generator": [1, 3349], "kernel_x": 2412, "base_size": 21}
+  ],
+  "isogeny_to_j0_fixtures": [
+    {"p": 541, "a": 209, "b": 506, "order": 571, "generator": [1, 165], "kernel_x": 302},
+    {"p": 8089, "a": 919, "b": 4807, "order": 8233, "generator": [1, 3201], "kernel_x": 1084}
+  ]
+}

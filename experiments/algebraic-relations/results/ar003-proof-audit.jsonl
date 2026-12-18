@@ -1,0 +1,4 @@
+{"p": 5, "curves": 20, "two_torsion_counts": {"1": 8, "2": 10, "4": 2}, "zeros": 496, "flexes": 16, "nonflex_tangents": 204, "shared_2torsion": 12}
+{"p": 7, "curves": 42, "two_torsion_counts": {"1": 16, "2": 21, "4": 5}, "zeros": 2052, "flexes": 36, "nonflex_tangents": 666, "shared_2torsion": 30}
+{"p": 11, "curves": 110, "two_torsion_counts": {"1": 40, "2": 55, "4": 15}, "zeros": 13300, "flexes": 100, "nonflex_tangents": 3030, "shared_2torsion": 90}
+{"p": 13, "curves": 156, "two_torsion_counts": {"1": 56, "2": 78, "4": 22}, "zeros": 26352, "flexes": 144, "nonflex_tangents": 5220, "shared_2torsion": 132}

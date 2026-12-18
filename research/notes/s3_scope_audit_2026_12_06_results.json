@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "experiment": "S3 statement-scope audit",
+  "primes": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19
+  ],
+  "rows": [
+    {
+      "p": 3,
+      "curves": 6,
+      "triples_checked": 162,
+      "zero_triples": 54,
+      "curve_lift_zeros": 30,
+      "twist_only_zeros": 24,
+      "shared_zeros": 6,
+      "first_two_lift_cases": 90,
+      "first_two_lift_zeros": 30,
+      "curves_with_twist_only": 4,
+      "union_mismatches": 0,
+      "scope_mismatches": 0,
+      "count_mismatches": 0
+    },
+    {
+      "p": 5,
+      "curves": 20,
+      "triples_checked": 2500,
+      "zero_triples": 496,
+      "curve_lift_zeros": 254,
+      "twist_only_zeros": 242,
+      "shared_zeros": 12,
+      "first_two_lift_cases": 980,
+      "first_two_lift_zeros": 254,
+      "curves_with_twist_only": 18,
+      "union_mismatches": 0,
+      "scope_mismatches": 0,
+      "count_mismatches": 0
+    },
+    {
+      "p": 7,
+      "curves": 42,
+      "triples_checked": 14406,
+      "zero_triples": 2052,
+      "curve_lift_zeros": 1041,
+      "twist_only_zeros": 1011,
+      "shared_zeros": 30,
+      "first_two_lift_cases": 5103,
+      "first_two_lift_zeros": 1041,
+      "curves_with_twist_only": 41,
+      "union_mismatches": 0,
+      "scope_mismatches": 0,
+      "count_mismatches": 0
+    },
+    {
+      "p": 11,
+      "curves": 110,
+      "triples_checked": 146410,
+      "zero_triples": 13300,
+      "curve_lift_zeros": 6695,
+      "twist_only_zeros": 6605,
+      "shared_zeros": 90,
+      "first_two_lift_cases": 46475,
+      "first_two_lift_zeros": 6695,
+      "curves_with_twist_only": 110,
+      "union_mismatches": 0,
+      "scope_mismatches": 0,
+      "count_mismatches": 0
+    },
+    {
+      "p": 13,
+      "curves": 156,
+      "triples_checked": 342732,
+      "zero_triples": 26352,
+      "curve_lift_zeros": 13242,
+      "twist_only_zeros": 13110,
+      "shared_zeros": 132,
+      "first_two_lift_cases": 105300,
+      "first_two_lift_zeros": 13242,
+      "curves_with_twist_only": 156,
+      "union_mismatches": 0,
+      "scope_mismatches": 0,
+      "count_mismatches": 0
+    },
+    {
+      "p": 17,
+      "curves": 272,
+      "triples_checked": 1336336,
+      "zero_triples": 78592,
+      "curve_lift_zeros": 39416,
+      "twist_only_zeros": 39176,
+      "shared_zeros": 240,
+      "first_two_lift_cases": 392768,
+      "first_two_lift_zeros": 39416,
+      "curves_with_twist_only": 272,
+      "union_mismatches": 0,
+      "scope_mismatches": 0,
+      "count_mismatches": 0
+    },
+    {
+      "p": 19,
+      "curves": 342,
+      "triples_checked": 2345778,
+      "zero_triples": 123444,
+      "curve_lift_zeros": 61875,
+      "twist_only_zeros": 61569,
+      "shared_zeros": 306,
+      "first_two_lift_cases": 678699,
+      "first_two_lift_zeros": 61875,
+      "curves_with_twist_only": 342,
+      "union_mismatches": 0,
+      "scope_mismatches": 0,
+      "count_mismatches": 0
+    }
+  ],
+  "totals": {
+    "curves": 948,
+    "triples_checked": 4188324,
+    "zero_triples": 244290,
+    "curve_lift_zeros": 122553,
+    "twist_only_zeros": 121737,
+    "shared_zeros": 816,
+    "first_two_lift_cases": 1229415,
+    "first_two_lift_zeros": 122553,
+    "curves_with_twist_only": 943,
+    "union_mismatches": 0,
+    "scope_mismatches": 0,
+    "count_mismatches": 0
+  },
+  "example": {
+    "p": 3,
+    "a": 1,
+    "b": 0,
+    "x": [
+      0,
+      1,
+      1
+    ],
+    "curve_rhs": [
+      0,
+      2,
+      2
+    ],
+    "nonsquare": 2
+  },
+  "mismatches": []
+}

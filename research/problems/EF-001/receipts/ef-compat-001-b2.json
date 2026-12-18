@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "cert_id": "EF-COMPAT-001-B2",
+  "problem_id": "EF-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "8efed8fca4e6255f4da85963e6b23ed6bae71b99",
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "recorded_at": "2026-12-14T05:35:04Z",
+    "source_pins": [
+      {
+        "name": "leancert",
+        "url": "https://github.com/alerad/leancert",
+        "commit": "fe6aa4903b16e9b27209deac8a64302abd62e030",
+        "toolchain": "leanprover/lean4:v4.36.0"
+      },
+      {
+        "name": "mathlib",
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "toolchain": "leanprover/lean4:v4.36.0"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "b2_poly_kernel_integral",
+    "module": "B2_LeanCertTrigIntegralKernel",
+    "statement_summary": "LeanCert kernel-mode trig and integral fixture on v4.36.0: b2_cos_point (Real.cos 1 < 55/100), b2_sin_point (84/100 < Real.sin 1), b2_cos_interval (forall x in Set.Icc 0 (1/2), 87/100 <= Real.cos x), b2_poly_kernel_integral (integral over 0..1 of (1 - u^2)^3 = 16/35), b2_transcendental_integral_upper and _lower (3/2 <= integral over 0..1 of Real.exp x <= 2), b2_sin_integral_upper (integral over 0..1 of Real.sin x <= 1), each with #assert_trust kernel.",
+    "statement_sha256": "8e4c86d944c1ce51896e36840e7d800cf756c2eb9b1bbcd5853bccf90fa8443f"
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "cd <engine-checkout>/sources/leancert && nice -n 10 lake env lean <engine-checkout>/experiments/EF-COMPAT-001/fixtures/B2_LeanCertTrigIntegralKernel.lean",
+    "replay_exit_code": 0,
+    "log_path": "experiments/EF-COMPAT-001/logs/replay/b2.log",
+    "log_sha256": "b815aae151aa00e5f0e07a049e8ca447b20df9adb11ec0dac8df5b9200874518"
+  },
+  "witness": {
+    "witness_type": "interval_enclosure",
+    "summary": "Independent management-session replay (exit 0, peak RSS 3.62 GB). The 7 theorems b2_cos_point, b2_sin_point, b2_cos_interval, b2_poly_kernel_integral, b2_transcendental_integral_upper, b2_transcendental_integral_lower, b2_sin_integral_upper all depend exclusively on [propext, Classical.choice, Quot.sound] under trust := kernel; zero sorryAx, zero errors. Diagnostic history preserved by the implementation session in experiments/EF-COMPAT-001/logs/b2.log: three earlier attempts of this fixture failed (exit 1) because the leancert partition search on an integral cos bound exhausted its partitions and a tight 17/10 <= integral exp lower bound hit the 200000 heartbeat whnf limit in kernel mode; the committed fixture proves exactly the 7 statements listed above and nothing stronger. No statement of any admitted Calc Theory theorem was weakened; this fixture is a capability probe only.",
+    "intervals": [
+      {
+        "label": "integral_0^1 (1 - u^2)^3 du (b2_poly_kernel_integral)",
+        "low_num": "16",
+        "low_den": "35",
+        "high_num": "16",
+        "high_den": "35"
+      },
+      {
+        "label": "integral_0^1 Real.exp x dx (b2_transcendental_integral_lower, _upper)",
+        "low_num": "3",
+        "low_den": "2",
+        "high_num": "2",
+        "high_den": "1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+=== replay g2_1 start 2026-12-14T10:14:40-05:00 (management-session independent replay)
+cmd: bash experiments/EF-COMPAT-001/scripts/replay-unified.sh experiments/EF-COMPAT-001/fixtures/G2_1_ACJoint.lean
+Zeta23.WeilEF.EF_lit_zetaZeroConfig : Zeta23.EF.EF_lit Zeta23.zetaZeroConfig
+Zeta23.zetaEF : Zeta23.EF.EF_lit Zeta23.zetaZeroConfig
+Zeta23.paperInputs_zeta : Zeta23.PaperInputs Zeta23.zetaZeroConfig
+Zeta23.EF.EF_lit : Zeta23.ZeroConfig → Prop
+Zeta23.zetaZeroConfig : Zeta23.ZeroConfig
+RHHeight100.rh_height_hundred : RHHeight.RHHeight100
+RHHeight100.zero_count_hundred : RHHeight.ZeroCountUpTo 100 29
+RHHeight100.ncount_three_hundred : Zeta23.Ncount 3 100 = 29
+RHHeight.low_height : RHHeight.LowHeight
+RHHeight100.twenty_nine_zeros_on_line_below_hundred : ∃ ts,
+  StrictMono ts ∧ ∀ (k : Fin 29), 0 < ts k ∧ ts k < 100 ∧ riemannZeta (1 / 2 + ↑(ts k) * I) = 0
+HardyFirstZero.first_zero_on_line : ∃ t ∈ Set.Ioo (1413 / 100) (707 / 50), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_2102 : ∃ t ∈ Set.Ioo (2102 / 100) (2103 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_2501 : ∃ t ∈ Set.Ioo (2501 / 100) (2502 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_3042 : ∃ t ∈ Set.Ioo (3042 / 100) (3043 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_3293 : ∃ t ∈ Set.Ioo (3293 / 100) (3294 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_3758 : ∃ t ∈ Set.Ioo (3758 / 100) (3759 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_4091 : ∃ t ∈ Set.Ioo (4091 / 100) (4092 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_4332 : ∃ t ∈ Set.Ioo (4332 / 100) (4333 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_4800 : ∃ t ∈ Set.Ioo (4800 / 100) (4801 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+HardyTenZeros.zero_in_4977 : ∃ t ∈ Set.Ioo (4977 / 100) (4978 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_5297 : ∃ t ∈ Set.Ioo (5297 / 100) (5298 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_5644 : ∃ t ∈ Set.Ioo (5644 / 100) (5645 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_5934 : ∃ t ∈ Set.Ioo (5934 / 100) (5935 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_6083 : ∃ t ∈ Set.Ioo (6083 / 100) (6084 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_6511 : ∃ t ∈ Set.Ioo (6511 / 100) (6512 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_67075 : ∃ t ∈ Set.Ioo (67075 / 1000) (67085 / 1000), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_6954 : ∃ t ∈ Set.Ioo (6954 / 100) (6955 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_7206 : ∃ t ∈ Set.Ioo (7206 / 100) (7207 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_7570 : ∃ t ∈ Set.Ioo (7570 / 100) (7571 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_7714 : ∃ t ∈ Set.Ioo (7714 / 100) (7715 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_7933 : ∃ t ∈ Set.Ioo (7933 / 100) (7934 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_8291 : ∃ t ∈ Set.Ioo (8291 / 100) (8292 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_8473 : ∃ t ∈ Set.Ioo (8473 / 100) (8474 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_8742 : ∃ t ∈ Set.Ioo (8742 / 100) (8743 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_8880 : ∃ t ∈ Set.Ioo (8880 / 100) (8881 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_9249 : ∃ t ∈ Set.Ioo (9249 / 100) (9250 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_9465 : ∃ t ∈ Set.Ioo (9465 / 100) (9466 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_95865 : ∃ t ∈ Set.Ioo (95865 / 1000) (95875 / 1000), riemannZeta (1 / 2 + ↑t * I) = 0
+RHHeight100.zero_in_9883 : ∃ t ∈ Set.Ioo (9883 / 100) (9884 / 100), riemannZeta (1 / 2 + ↑t * I) = 0
+'Zeta23.WeilEF.EF_lit_zetaZeroConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zeta23.zetaEF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zeta23.paperInputs_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.rh_height_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_count_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.ncount_three_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight.low_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.twenty_nine_zeros_on_line_below_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyFirstZero.first_zero_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_2102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_2501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_3042' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_3293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_3758' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_4091' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_4332' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_4800' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyTenZeros.zero_in_4977' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_5297' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_5644' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_5934' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_6083' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_6511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_67075' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_6954' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7206' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7570' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_7933' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8291' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8742' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_8880' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_9249' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_9465' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_95865' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHHeight100.zero_in_9883' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_1_carrier_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_1_mult_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_1_ncount_eq_zeroConfig_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_1_zero_count_via_zeroConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_1_rh100_via_zeroConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'g2_1_first_bracket_in_zeroConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.19
+	Maximum resident set size (kbytes): 3322552
+=== replay g2_1 exit=0 end 2026-12-14T10:14:57-05:00

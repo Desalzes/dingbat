@@ -1,0 +1,13 @@
+# Algebraic relations research
+
+**Question.** Can nongeneric classical methods improve the scaling of full-group ECDLP on a stated family of prime-field curves? Record which family, subgroup, and complexity model each claim covers.
+
+| Track | Starting evidence or question |
+| --- | --- |
+| Summation polynomials | AR-001/AR-003 establish `S_3` predicates, Frobenius purity, and exact fiber counts; AR-007/AR-012/AR-020 validate `S_4` against $E(\mathbb{F}_{p^2})$, document `y_T != 0` mixed-twist failures, and refute Buchberger, Macaulay/XL, and F4 solving on `<S_4_sym, Vieta_B>` at the tested sizes (`m <= 13`). |
+| Number-field / Xedni LLL lifts | AR-013 verifies `10/10` planted low-height recoveries (`p = 2011, n = 2003`) and measures discriminant/height blowup (`0/600` unplanted $\mathbb{Q}$-dependences on `n = 103..7,901`, `31.2x` Pollard rho wall time per failed probe at `n = 7,901`). |
+| Zero-minor Las Vegas linear algebra | AR-016 tests the Mahalanobis and Abdullah formulation (`3d` points sum to `O` iff their Riemann-Roch evaluation matrix is singular) with an exhaustive equivalence audit and three zero-minor searches (`zm_random`, `zm_completion`, `zm_ratio`) paired against Pollard rho and BSGS on `n = 103..24,979`. |
+| Positive controls | AR-021 runs Smart's p-adic attack on anomalous `j = 0` curves (`#E = p`, `n = 1,657..2^40`) through the same `InstrumentedCurve` accounting, setup/query split, slope rule and `scalar_mul` verification as AR-016 and AR-019, to show whether the harness can report Supported for a method known to beat Pollard rho. AR-025 runs the MOV small-embedding-degree reduction (reduced Tate pairing with sextic distortion to `F_{p^2}^*`) on supersingular `j = 0` curves (`p == 11 (mod 12)`, `p = 1,163..1,049,051`), solved by a Gaussian-integer index calculus `L_{p^2}[1/2]` (pairing slope `0.088 < 0.1`, field DLP subexponential, rho crossover asymptotic). |
+| Tensor ANF / `Aut6` contraction | AR-008 and AR-019 audit unfolded $\mathbb{F}_2$ rank and Boolean ANF degree of `S_3` across Weierstrass, 2-isogeny, Montgomery, Edwards (`n = 541..7,873`), and `j = 0` `Aut6`-closed bases (`n = 571..8,191`), and benchmark `tensor_3pt` / `tensor_3pt_aut6` against Pollard rho and `dp_aut6` (`n = 103..24,979`). |
+
+Use fixed synthetic known answers. Every future log-recovery run must verify the subgroup order and check the recovered scalar by multiplication. Compare full-group solvers on identical prime-order instances to Pollard rho, with setup, retries, field and group operations, wall time and peak memory included. Separate single-target cost from amortized precomputation. Record seeds, raw rows, failures and uncertainty. Scaling claims need independent replication across sizes and curve families.

@@ -1,0 +1,10 @@
+# Round 20, 18 Dec 2026: Theorem D.1 activation audit (operator go-ahead "run d1")
+
+What: a fixed-seed audit (seed 20261218, one core, 0.28 s) of when the saving promised by OpenAI's Boolean tensor contraction Theorem D.1 can switch on, run by a subagent and checked by Claude against the release text. Files: `experiments/d1-activation-audit/` (SPEC.md, audit.py, run.log, RESULTS.md).
+
+Findings (`SOURCE_CHECKED` by Claude reading `openai-math/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-contraction.tex` lines 76 to 108 and the theorem statement in `build/quantitative-reduction.tex` lines 26 to 45):
+- The theorem states no numeric size threshold; the text says the estimates hold "for sufficiently large s" and that "a fixed finite range of smaller sizes is handled by direct summation". Parameters: epsilon = 1/(128*1024) = 2^-17, lambda = ceil(log2 s), u_d = floor(epsilon * lambda / 2^d).
+- So the recursion is nontrivial only when u_0 >= 1, that is lambda >= 2^17, that is s > 2^131071 edges (matches the hub's earlier 2^131072 figure within one). Reading the asymptotic bound lambda^(4/5) <= u_0 literally pushes it far higher (log2 log2 s about 85, agent's computation, `REPLICATED` by Claude's re-run of audit.py).
+- At every testable size (6 to 2^64 edges) u_0 = 0, so the release prescribes direct summation; exhaustive contraction costs exactly 2^E * |V| * 2 operations (41.9M at E = 20), fast and slow implementations agree up to 12 edges (`REPLICATED`, Claude re-ran audit.py caged: same numbers).
+- Limits: the agent did NOT implement D.1's recursion (hidden O-constants, unstated threshold); the audit cannot prove or disprove D.1, only shows the saving is vacuous at buildable sizes, supporting the finite-size vacuity finding already recorded for ePrint 2026/3187, 3020 and 3303 and for arXiv 2612.17764 (a D.1 dependent). Unchecked: whether 2^17 is the authors' intended activation point; PDF page numbers; the assumption C = 1.
+Evidence label for the method: the audit is `REPLICATED`; any statement about D.1's truth stays `UNVERIFIED`.

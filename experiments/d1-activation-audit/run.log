@@ -1,0 +1,45 @@
+seed=20261218
+
+== Activation predicate at the root (C=1), first lam=ceil(log2 s) where each condition holds ==
+  u0>=1 (nontrivial: a>=1)                           lam >= 131072  (= 2^17.000)
+  M>H (call is active; H=ceil(s/floor(sqrt lam)), exact) lam >= 4  (= 2^2.000)
+  M>=2*Darr^2*Delta                                  lam >= 10  (= 2^3.322)
+  M>=L*Darr                                          lam >= 2  (= 2^1.000)
+  2L<=Delta                                          lam >= 2  (= 2^1.000)
+  L,Darr<=s^(1/1000)                                 lam >= 2  (= 2^1.000)
+  a<=4*eps*lam                                       lam >= 2  (= 2^1.000)
+  lam^(4/5)<=u0 (literal eq. parameter-bounds)       lam >= 38685626227668133590597632  (= 2^85.000)
+
+ACTIVATION (all packing/active/size conditions): first lam = 131072 = 2^17 exactly: True
+  => needs ceil(log2 s) >= 2^17, i.e. s > 2^131071 (s itself has about 39456 decimal digits)
+LITERAL reading incl. lam^(4/5) <= u0: first lam = 38685626227668133590597632 = 2^85.000; log2(log2 s) ~ 85.00
+
+== Predicate at testable sizes: s = E edges (C=1), lam = ceil(log2 E) ==
+  s=                     6: lam=  3, u0=0, recursion active = False -> direct summation
+  s=                     8: lam=  3, u0=0, recursion active = False -> direct summation
+  s=                    12: lam=  4, u0=0, recursion active = False -> direct summation
+  s=                    16: lam=  4, u0=0, recursion active = False -> direct summation
+  s=                    20: lam=  5, u0=0, recursion active = False -> direct summation
+  s=                    64: lam=  6, u0=0, recursion active = False -> direct summation
+  s=                  1024: lam= 10, u0=0, recursion active = False -> direct summation
+  s=               1000000: lam= 20, u0=0, recursion active = False -> direct summation
+  s=            1000000000: lam= 30, u0=0, recursion active = False -> direct summation
+  s=  18446744073709551616: lam= 64, u0=0, recursion active = False -> direct summation
+  s = 2^131071 + 1  : lam=131072, u0=1, recursion active = True (first activating size)
+
+== Exhaustive contraction at testable sizes (the fallback the release prescribes below threshold) ==
+  E  |V|  Z(fast)  Z(slow,E<=12)  ops(lookups+mults)  2^E*|V|*2   sec
+   6   6  730518      730518           768          768    0.00
+   8   8   62427       62427          4096         4096    0.00
+  10  10   20155       20155         20480        20480    0.00
+  12  12  432053      432053         98304        98304    0.00
+  14  14  826170        None        458752       458752    0.00
+  16  16  907751        None       2097152      2097152    0.01
+  18  18   86948        None       9437184      9437184    0.02
+  20  20  701863        None      41943040     41943040    0.12
+
+total wall 0.2s
+
+real	0m0.277s
+user	0m0.172s
+sys	0m0.061s

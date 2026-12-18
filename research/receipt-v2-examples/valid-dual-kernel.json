@@ -1,0 +1,140 @@
+{
+  "schema_version": 2,
+  "cert_id": "EXAMPLE-V2-GOOD",
+  "problem_id": "EX-001",
+  "verification_level": "DUAL_KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "1111111111111111111111111111111111111111",
+    "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "recorded_at": "2026-12-18T00:00:00Z"
+  },
+  "target": {
+    "theorem_name": "Example.main",
+    "module": "Example",
+    "statement_summary": "Illustrative placeholder theorem.",
+    "readable_statement": "For every natural number n, the example quantity f n is nonnegative.\nHypotheses: none beyond the definitions listed.",
+    "statement_binding": {
+      "challenge_statement_sha256": "56571d356c4d2d7664092fb9c7e8487281d18e05b45e8c256f58bac6f1499bda",
+      "solution_statement_sha256": "56571d356c4d2d7664092fb9c7e8487281d18e05b45e8c256f58bac6f1499bda",
+      "comparison": "SAME_EXPORT"
+    },
+    "definitions": {
+      "version": "defs-1",
+      "sha256": "6b09533abbf091a431dbdd426429c3ab2ceb0ba0e46c2433d6f87398e1625e0e",
+      "manifest": [
+        {
+          "name": "Example.paperFT",
+          "sha256": "e43cb383620e44ab298caa70200a1396a482cb17b007ba0ad8afeb718c6e0143"
+        },
+        {
+          "name": "Example.gammaOf",
+          "sha256": "d863c9acb6c56aac51766f2ed347a244fb7e91a82551d05dfbfb1f8ce7cdf23d"
+        }
+      ]
+    },
+    "nonvacuity": {
+      "witness_theorem": "Example.main_nonvacuous",
+      "witness_sha256": "4df0d748b2963bd296e81ab8c157bd62e2f22089cb4e99368cd0b8e55bfccd82"
+    }
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "checker_runs": [
+      {
+        "id": "run-1",
+        "checker": "lean4",
+        "binary_sha256": "6f3891976ca5855baa241e283e66f0ba5178e636eecaf8aa8e0089323d0bf67c",
+        "flags": [
+          "--paranoid"
+        ],
+        "inputs": [
+          {
+            "path": "artifacts/Example.olean",
+            "sha256": "c126fc19fad4dce242e2d4e9bfc51a49cb93d9d2a028ad19ad3f154723502aaf"
+          }
+        ],
+        "status": "PASS",
+        "log_sha256": "266167fcb288b8e13a1f4311d1c79c0fd29385876da3b0dbe0360ec24e135ea6",
+        "command": "lean4 Example",
+        "exit_code": 0,
+        "runner_attestation": {
+          "runner_id": "example-runner-1",
+          "attested_binary_sha256": "6f3891976ca5855baa241e283e66f0ba5178e636eecaf8aa8e0089323d0bf67c",
+          "attested_log_sha256": "266167fcb288b8e13a1f4311d1c79c0fd29385876da3b0dbe0360ec24e135ea6"
+        }
+      },
+      {
+        "id": "run-2",
+        "checker": "leanchecker",
+        "binary_sha256": "cf0c25ee43f89f96ee8cb83a1e130cf6eee9cb99060951a14e73fab9ef4e13dc",
+        "flags": [
+          "--paranoid"
+        ],
+        "inputs": [
+          {
+            "path": "artifacts/Example.olean",
+            "sha256": "c126fc19fad4dce242e2d4e9bfc51a49cb93d9d2a028ad19ad3f154723502aaf"
+          }
+        ],
+        "status": "PASS",
+        "log_sha256": "47427bb7c416e57d836194f786af5f6a34afb81b310307f2c306cea7ea4a1e50",
+        "command": "leanchecker Example",
+        "exit_code": 0,
+        "runner_attestation": {
+          "runner_id": "example-runner-1",
+          "attested_binary_sha256": "cf0c25ee43f89f96ee8cb83a1e130cf6eee9cb99060951a14e73fab9ef4e13dc",
+          "attested_log_sha256": "47427bb7c416e57d836194f786af5f6a34afb81b310307f2c306cea7ea4a1e50"
+        }
+      }
+    ],
+    "execution_trust": {
+      "scan_complete": true,
+      "entries": []
+    },
+    "protected_outputs": [
+      {
+        "path": "challenge/Example.lean",
+        "before_sha256": "67eb0085577fb8d4150bd37e82e2f522d44c8d31c4a4155cf35af6d3f6e5a40b",
+        "after_sha256": "67eb0085577fb8d4150bd37e82e2f522d44c8d31c4a4155cf35af6d3f6e5a40b"
+      }
+    ]
+  },
+  "review": {
+    "author_id": "author-1",
+    "reviewer_id": "reviewer-1",
+    "shared_author_reasoning": false,
+    "decision": "ACCEPT",
+    "evidence_manifest_sha256": "ac082399b0faa257d3f337a6436e293da427eda140b309cac1cf4abb7e4a8d98",
+    "fidelity": {
+      "reviewer_id": "reviewer-2",
+      "evidence_sha256": "7aa6b791862cab1c58405e78d00e609683dc8f7440cba547893b5b8901e0c776",
+      "independent": true,
+      "verdict": "FAITHFUL"
+    }
+  },
+  "evidence_manifest": {
+    "sha256": "ac082399b0faa257d3f337a6436e293da427eda140b309cac1cf4abb7e4a8d98",
+    "entries": [
+      {
+        "path": "artifacts/Example.olean",
+        "sha256": "c126fc19fad4dce242e2d4e9bfc51a49cb93d9d2a028ad19ad3f154723502aaf"
+      },
+      {
+        "path": "logs/lean4.log",
+        "sha256": "266167fcb288b8e13a1f4311d1c79c0fd29385876da3b0dbe0360ec24e135ea6"
+      },
+      {
+        "path": "logs/leanchecker.log",
+        "sha256": "47427bb7c416e57d836194f786af5f6a34afb81b310307f2c306cea7ea4a1e50"
+      }
+    ]
+  }
+}

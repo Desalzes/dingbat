@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Calc MW problem capsule v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "title",
+    "route",
+    "status",
+    "novelty",
+    "scope",
+    "statement",
+    "evidence",
+    "graph",
+    "next"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[0-9]+[A-Z]?$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "route": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "novelty": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "CONJECTURED",
+        "EMPIRICAL",
+        "PROOF_CANDIDATE",
+        "REFEREED",
+        "FORMAL_VERIFIED",
+        "REFUTED",
+        "UNRESOLVED"
+      ]
+    },
+    "statement": {
+      "type": "object",
+      "required": [
+        "status",
+        "text",
+        "source",
+        "source_commit"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "FROZEN_PENDING_ALIGNMENT",
+            "ALIGNED"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?!.*[\\\\:\\u0000-\\u001f\\u007f])(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*//)(?!.*\\/$).+$"
+        },
+        "source_commit": {
+          "$ref": "#/$defs/sha"
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "path",
+          "commit",
+          "blob_sha",
+          "replayed"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?!/)(?!.*[\\\\:\\u0000-\\u001f\\u007f])(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*//)(?!.*\\/$).+$"
+          },
+          "commit": {
+            "$ref": "#/$defs/sha"
+          },
+          "blob_sha": {
+            "$ref": "#/$defs/sha"
+          },
+          "replayed": {
+            "type": "boolean"
+          },
+          "role": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "graph": {
+      "type": "object",
+      "required": [
+        "root",
+        "nodes"
+      ],
+      "properties": {
+        "root": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nodes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "kind",
+              "status",
+              "children"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "enum": [
+                  "AND",
+                  "OR"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "OPEN",
+                  "FAILED",
+                  "VERIFIED"
+                ]
+              },
+              "children": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "note": {
+                "type": "string"
+              },
+              "composition_evidence": {
+                "type": "string",
+                "minLength": 1
+              },
+              "verification_evidence": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "next": {
+      "type": "string",
+      "minLength": 1
+    },
+    "formal_audit": {
+      "type": "object",
+      "required": [
+        "kernel_replayed",
+        "axioms_reviewed",
+        "independent_review"
+      ],
+      "properties": {
+        "kernel_replayed": {
+          "type": "boolean"
+        },
+        "axioms_reviewed": {
+          "type": "boolean"
+        },
+        "independent_review": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    }
+  }
+}

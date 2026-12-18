@@ -1,0 +1,24 @@
+{
+  "seed": 20261117,
+  "targets_per_curve": 10,
+  "pollard_branches": 16,
+  "matrix_curve": {
+    "p": 100003,
+    "a": 1,
+    "b": 5,
+    "order": 99707,
+    "generator": [2, 13675]
+  },
+  "three_point_base_sizes": [20, 40, 80, 160, 320, 640],
+  "pure_wiedemann_max_m": 160,
+  "two_point_base_sizes": [20, 40, 80, 160],
+  "ecdlp_fixtures": [
+    {"p": 107, "a": 5, "b": 2, "order": 103, "generator": [32, 9], "base_size": 5},
+    {"p": 251, "a": 1, "b": 4, "order": 271, "generator": [85, 45], "base_size": 7},
+    {"p": 541, "a": 0, "b": 2, "order": 571, "generator": [180, 217], "base_size": 9},
+    {"p": 2029, "a": 1, "b": 1, "order": 2083, "generator": [702, 883], "base_size": 13},
+    {"p": 8017, "a": 3, "b": 5, "order": 7901, "generator": [2634, 3871], "base_size": 20},
+    {"p": 25057, "a": 0, "b": 5, "order": 24979, "generator": [8305, 6235], "base_size": 30},
+    {"p": 100003, "a": 1, "b": 5, "order": 99707, "generator": [2, 13675], "base_size": 47}
+  ]
+}

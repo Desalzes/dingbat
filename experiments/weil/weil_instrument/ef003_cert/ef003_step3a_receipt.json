@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "cert_id": "EF-003-STEP3A-LEMMA32",
+  "problem_id": "EF-003",
+  "verification_level": "EMPIRICAL_NUMERIC",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "c1a00d7a061f936f2b08c09496a1cc097e1995b5",
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "recorded_at": "2026-12-14T00:24:00Z",
+    "source_pins": [
+      {
+        "name": "calc-theory",
+        "url": "the private engine repository",
+        "commit": "c1a00d7a061f936f2b08c09496a1cc097e1995b5",
+        "toolchain": "leanprover/lean4:v4.36.0"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "EF003.Lemma32.ExactRationalWeilCertificate",
+    "module": "riemann-study/checks/weil_instrument/ef003_cert/verify_lemma32.py",
+    "statement_summary": "Exact rational Bunch-Kaufman LDL^T Sylvester inertia verification of Lemma 3.2 (rank(P) >= 2*tr(P) + 4*tr(Q) - 4*b - ||P+Q||_F^2) and Weil-matrix certificate inequalities (NEW, NEW1, simple_cert, distinct_cert, OLD) with zero-error residual checks and 5 adversarial negative controls.",
+    "statement_sha256": "a641897c8cdd17fbb4d7cf9d7e9d4df030dd656ff363b2860cd98ecff2550905"
+  },
+  "verification": {
+    "trust_mode": "empirical_only",
+    "kernels": [],
+    "axioms": [],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "python3 -m unittest discover -s riemann-study/checks/weil_instrument/ef003_cert -v",
+    "replay_exit_code": 0
+  },
+  "witness": {
+    "witness_type": "psd_weil_matrix",
+    "summary": "Verified exact rational 7x7 non-diagonal Weil-type matrix (s1=4, s2=1, p=1, N'=8, rank(P)=5, n_pos(Q)=1, NEW=255/64, simple_cert=255/64, distinct_cert=767/128, OLD=2042/737) with zero LDL^T reconstruction residual and 5/5 negative controls rejected.",
+    "intervals": [
+      {
+        "label": "lemma32_rhs_le_rank_P",
+        "low_num": "255",
+        "low_den": "64",
+        "high_num": "5",
+        "high_den": "1"
+      },
+      {
+        "label": "NEW_le_n_on_dist",
+        "low_num": "255",
+        "low_den": "64",
+        "high_num": "5",
+        "high_den": "1"
+      },
+      {
+        "label": "NEW1_le_s1",
+        "low_num": "255",
+        "low_den": "64",
+        "high_num": "4",
+        "high_den": "1"
+      },
+      {
+        "label": "simple_cert_le_s1",
+        "low_num": "255",
+        "low_den": "64",
+        "high_num": "4",
+        "high_den": "1"
+      },
+      {
+        "label": "distinct_cert_le_distinct",
+        "low_num": "767",
+        "low_den": "128",
+        "high_num": "6",
+        "high_den": "1"
+      },
+      {
+        "label": "OLD_le_n_on_dist",
+        "low_num": "2042",
+        "low_den": "737",
+        "high_num": "5",
+        "high_den": "1"
+      }
+    ],
+    "negative_controls": [
+      {
+        "name": "nc1_non_psd_P_tiny_negative_eig",
+        "expected_rejected": true,
+        "observed_rejected": true
+      },
+      {
+        "name": "nc2_Q_positive_index_exceeds_b",
+        "expected_rejected": true,
+        "observed_rejected": true
+      },
+      {
+        "name": "nc3_inflated_lower_bound_claim",
+        "expected_rejected": true,
+        "observed_rejected": true
+      },
+      {
+        "name": "nc4_asymmetric_input_matrix",
+        "expected_rejected": true,
+        "observed_rejected": true
+      },
+      {
+        "name": "nc5_all_doubled_violates_simple_cert_claim",
+        "expected_rejected": true,
+        "observed_rejected": true
+      }
+    ]
+  }
+}

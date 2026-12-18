@@ -1,0 +1,93 @@
+{
+  "seed": 20261117,
+  "targets_per_curve": 20,
+  "pollard_branches": 16,
+  "herd_size": 8,
+  "bootstrap_resamples": 2000,
+  "slope_min_order": 571,
+  "min_modest_win_order": 65677,
+  "min_n14_order": 8191,
+  "controls": [
+    {
+      "p": 8017,
+      "a": 3,
+      "b": 5,
+      "order": 7901,
+      "generator": [2634, 3871],
+      "note": "AR-016 general curve (a != 0)"
+    },
+    {
+      "p": 8269,
+      "a": 0,
+      "b": 1,
+      "order": 8269,
+      "generator": [2, 3],
+      "note": "non-anomalous j=0 twist with false order claim"
+    }
+  ],
+  "fixtures": [
+    {
+      "p": 541,
+      "a": 0,
+      "b": 2,
+      "order": 571,
+      "generator": [180, 217]
+    },
+    {
+      "p": 2029,
+      "a": 0,
+      "b": 10,
+      "order": 1951,
+      "generator": [686, 694]
+    },
+    {
+      "p": 8011,
+      "a": 0,
+      "b": 14,
+      "order": 8191,
+      "generator": [2652, 2483]
+    },
+    {
+      "p": 25057,
+      "a": 0,
+      "b": 5,
+      "order": 24979,
+      "generator": [8305, 6235]
+    },
+    {
+      "p": 65899,
+      "a": 0,
+      "b": 2,
+      "order": 65677,
+      "generator": [7, 1027]
+    },
+    {
+      "p": 262147,
+      "a": 0,
+      "b": 2,
+      "order": 262657,
+      "generator": [2, 103214]
+    },
+    {
+      "p": 1050817,
+      "a": 0,
+      "b": 5,
+      "order": 1051819,
+      "generator": [1, 202528]
+    },
+    {
+      "p": 4196389,
+      "a": 0,
+      "b": 13,
+      "order": 4200487,
+      "generator": [2, 718545]
+    },
+    {
+      "p": 16785709,
+      "a": 0,
+      "b": 18,
+      "order": 16789837,
+      "generator": [1, 1288829]
+    }
+  ]
+}

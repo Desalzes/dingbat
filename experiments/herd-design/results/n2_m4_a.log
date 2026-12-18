@@ -1,0 +1,5 @@
+4;0:0;1:0;2:2 restart 0 hill 1.12403 (21s)
+4;0:0;1:0;2:2 restart 1 hill 1.12484 (41s)
+4;0:0;1:0;2:2 restart 2 hill 1.12507 (60s)
+4;0:0;1:0;2:2 restart 3 hill 1.12431 (80s)
+4;0:0;1:0;2:2 polished 1.12403 fine 1.12405 (step/2 1.12406) floor@w 1.0596 jensen 1.1094 weights [0.293, 0.234, 0.473] (88s)

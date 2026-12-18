@@ -1,0 +1,406 @@
+=== b1 start 2026-12-13T15:31:42-05:00 dir=./sources/leancert
+experiments/EF-COMPAT-001/scripts/phase1-builds.sh: line 16: cd: ./sources/leancert: No such file or directory
+cache get failed (building from source)
+experiments/EF-COMPAT-001/scripts/phase1-builds.sh: line 17: cd: ./sources/leancert: No such file or directory
+=== b1 exit=1 end 2026-12-13T15:31:42-05:00
+=== b1 start 2026-12-13T19:51:50-05:00 dir=<engine-checkout>/sources/leancert target=LeanCert
+info: mathlib: materializing new dependency
+info: mathlib: fetching revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842' from https://github.com/leanprover-community/mathlib4.git
+info: mathlib: checking out revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842'
+info: plausible: materializing new dependency
+info: plausible: fetching revision '054b228ce0ac61d767c6e71ba73a24728f191b72' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '054b228ce0ac61d767c6e71ba73a24728f191b72'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9'
+info: importGraph: materializing new dependency
+info: importGraph: fetching revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0' from https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0'
+info: proofwidgets: materializing new dependency
+info: proofwidgets: fetching revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203' from https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203'
+info: aesop: materializing new dependency
+info: aesop: fetching revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a' from https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a'
+info: Qq: materializing new dependency
+info: Qq: fetching revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b' from https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b'
+info: batteries: materializing new dependency
+info: batteries: fetching revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458' from https://github.com/leanprover-community/batteries
+info: batteries: checking out revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458'
+info: Cli: materializing new dependency
+info: Cli: fetching revision '50810f72af7618bee62fe9800dc26e806c188703' from https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '50810f72af7618bee62fe9800dc26e806c188703'
+✔ [2/61] Built Cache.Cli (235ms)
+✔ [4/61] Built Cache.Lean (257ms)
+✔ [8/61] Built Cache.Env (289ms)
+✔ [10/61] Built Cache.Cli:c.o (456ms)
+✔ [11/61] Built Cache.Lean:c.o (458ms)
+✔ [12/61] Built Cache.Env:c.o (181ms)
+✔ [13/61] Built Cache.Infra (310ms)
+✔ [15/61] Built Batteries.Tactic.OpenPrivate (677ms)
+✔ [17/61] Built Cache.Infra:c.o (108ms)
+✔ [18/61] Built Cache.Location (294ms)
+✔ [20/61] Built Cache.Location:c.o (151ms)
+✔ [21/61] Built Batteries.Tactic.OpenPrivate:c.o (648ms)
+✔ [22/61] Built Cache.IO (868ms)
+✔ [24/61] Built Cache.Hashing (393ms)
+✔ [26/61] Built Cache.Hashing:c.o (354ms)
+✔ [27/61] Built Cache.IO:c.o (980ms)
+✔ [28/61] Built Cache.Requests (1.1s)
+✔ [30/61] Built Cache.Marker (335ms)
+✔ [32/61] Built Cache.Marker:c.o (120ms)
+✔ [33/61] Built Cache.Upload.Curl (367ms)
+✔ [35/61] Built Cache.Upload.Rclone (391ms)
+✔ [37/61] Built Cache.Query (459ms)
+✔ [39/61] Built Cache.Upload.Curl:c.o (153ms)
+✔ [40/61] Built Cache.Upload.Rclone:c.o (177ms)
+✔ [41/61] Built Cache.Query:c.o (192ms)
+✔ [42/61] Built Cache.Upload.Azure (399ms)
+✔ [44/61] Built Cache.Upload.S3 (461ms)
+✔ [46/61] Built Cache.Upload.Azure:c.o (112ms)
+✔ [47/61] Built Cache.Warning (496ms)
+✔ [49/61] Built Cache.Upload.S3:c.o (232ms)
+✔ [50/61] Built Cache.Upload.Defs (355ms)
+✔ [52/61] Built Cache.Warning:c.o (235ms)
+✔ [53/61] Built Cache.Upload.Defs:c.o (100ms)
+✔ [54/61] Built Cache.Upload (237ms)
+✔ [56/61] Built Cache.Upload:c.o (80ms)
+✔ [57/61] Built Cache.Requests:c.o (1.0s)
+✔ [58/61] Built Cache.Main (539ms)
+✔ [60/61] Built Cache.Main:c.o (519ms)
+✔ [61/61] Built cache:exe (1.7s)
+Note: curl 8.18 runs parallel downloads without retries.
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 9117 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/9117 = 0%, 84 KB/s]Downloaded: 51 file(s) [attempted 51/9117 = 0%, 104 KB/s]Downloaded: 74 file(s) [attempted 74/9117 = 0%, 87 KB/s]Downloaded: 107 file(s) [attempted 107/9117 = 1%, 468 KB/s]Downloaded: 123 file(s) [attempted 123/9117 = 1%, 498 KB/s]Downloaded: 172 file(s) [attempted 172/9117 = 1%, 237 KB/s]Downloaded: 207 file(s) [attempted 207/9117 = 2%, 10 KB/s]Downloaded: 229 file(s) [attempted 229/9117 = 2%, 361 KB/s]Downloaded: 238 file(s) [attempted 238/9117 = 2%, 553 KB/s]Downloaded: 284 file(s) [attempted 284/9117 = 3%, 340 KB/s]Downloaded: 305 file(s) [attempted 305/9117 = 3%, 493 KB/s]Downloaded: 327 file(s) [attempted 327/9117 = 3%, 182 KB/s]Downloaded: 376 file(s) [attempted 376/9117 = 4%, 84 KB/s]Downloaded: 428 file(s) [attempted 428/9117 = 4%, 1061 KB/s]Downloaded: 432 file(s) [attempted 432/9117 = 4%, 384 KB/s]Downloaded: 488 file(s) [attempted 488/9117 = 5%, 113 KB/s]Downloaded: 490 file(s) [attempted 490/9117 = 5%, 107 KB/s]Downloaded: 534 file(s) [attempted 534/9117 = 5%, 463 KB/s]Downloaded: 545 file(s) [attempted 545/9117 = 5%, 2332 KB/s]Downloaded: 554 file(s) [attempted 554/9117 = 6%, 251 KB/s]Downloaded: 601 file(s) [attempted 601/9117 = 6%, 551 KB/s]Downloaded: 612 file(s) [attempted 612/9117 = 6%, 361 KB/s]Downloaded: 666 file(s) [attempted 666/9117 = 7%, 1917 KB/s]Downloaded: 719 file(s) [attempted 719/9117 = 7%, 387 KB/s]Downloaded: 775 file(s) [attempted 775/9117 = 8%, 103 KB/s]Downloaded: 830 file(s) [attempted 830/9117 = 9%, 628 KB/s]Downloaded: 884 file(s) [attempted 884/9117 = 9%, 3615 KB/s]Downloaded: 937 file(s) [attempted 937/9117 = 10%, 1087 KB/s]Downloaded: 942 file(s) [attempted 942/9117 = 10%, 208 KB/s]Downloaded: 993 file(s) [attempted 993/9117 = 10%, 1669 KB/s]Downloaded: 1013 file(s) [attempted 1013/9117 = 11%, 14 KB/s]Downloaded: 1046 file(s) [attempted 1046/9117 = 11%, 1429 KB/s]Downloaded: 1062 file(s) [attempted 1062/9117 = 11%, 73 KB/s]Downloaded: 1102 file(s) [attempted 1102/9117 = 12%, 403 KB/s]Downloaded: 1155 file(s) [attempted 1155/9117 = 12%, 294 KB/s]Downloaded: 1159 file(s) [attempted 1159/9117 = 12%, 106 KB/s]Downloaded: 1211 file(s) [attempted 1211/9117 = 13%, 169 KB/s]Downloaded: 1213 file(s) [attempted 1213/9117 = 13%, 149 KB/s]Downloaded: 1260 file(s) [attempted 1260/9117 = 13%, 151 KB/s]Downloaded: 1275 file(s) [attempted 1275/9117 = 13%, 304 KB/s]Downloaded: 1320 file(s) [attempted 1320/9117 = 14%, 817 KB/s]Downloaded: 1328 file(s) [attempted 1328/9117 = 14%, 175 KB/s]Downloaded: 1377 file(s) [attempted 1377/9117 = 15%, 581 KB/s]Downloaded: 1431 file(s) [attempted 1431/9117 = 15%, 1512 KB/s]Downloaded: 1435 file(s) [attempted 1435/9117 = 15%, 81 KB/s]Downloaded: 1497 file(s) [attempted 1497/9117 = 16%, 851 KB/s]Downloaded: 1511 file(s) [attempted 1511/9117 = 16%, 10 KB/s]Downloaded: 1533 file(s) [attempted 1533/9117 = 16%, 145 KB/s]Downloaded: 1546 file(s) [attempted 1546/9117 = 16%, 106 KB/s]Downloaded: 1562 file(s) [attempted 1562/9117 = 17%, 116 KB/s]Downloaded: 1586 file(s) [attempted 1586/9117 = 17%, 38 KB/s]Downloaded: 1597 file(s) [attempted 1597/9117 = 17%, 17 KB/s]Downloaded: 1609 file(s) [attempted 1609/9117 = 17%, 49 KB/s]Downloaded: 1617 file(s) [attempted 1617/9117 = 17%, 46 KB/s]Downloaded: 1644 file(s) [attempted 1644/9117 = 18%, 62 KB/s]Downloaded: 1646 file(s) [attempted 1646/9117 = 18%, 347 KB/s]Downloaded: 1700 file(s) [attempted 1700/9117 = 18%, 797 KB/s]Downloaded: 1706 file(s) [attempted 1706/9117 = 18%, 96 KB/s]Downloaded: 1749 file(s) [attempted 1749/9117 = 19%, 264 KB/s]Downloaded: 1757 file(s) [attempted 1757/9117 = 19%, 128 KB/s]Downloaded: 1806 file(s) [attempted 1806/9117 = 19%, 62 KB/s]Downloaded: 1813 file(s) [attempted 1813/9117 = 19%, 440 KB/s]Downloaded: 1858 file(s) [attempted 1858/9117 = 20%, 153 KB/s]Downloaded: 1875 file(s) [attempted 1875/9117 = 20%, 44 KB/s]Downloaded: 1893 file(s) [attempted 1893/9117 = 20%, 120 KB/s]Downloaded: 1946 file(s) [attempted 1946/9117 = 21%, 829 KB/s]Downloaded: 2002 file(s) [attempted 2002/9117 = 21%, 831 KB/s]Downloaded: 2020 file(s) [attempted 2020/9117 = 22%, 87 KB/s]Downloaded: 2049 file(s) [attempted 2049/9117 = 22%, 407 KB/s]Downloaded: 2066 file(s) [attempted 2066/9117 = 22%, 130 KB/s]Downloaded: 2102 file(s) [attempted 2102/9117 = 23%, 845 KB/s]Downloaded: 2133 file(s) [attempted 2133/9117 = 23%, 20 KB/s]Downloaded: 2151 file(s) [attempted 2151/9117 = 23%, 349 KB/s]Downloaded: 2171 file(s) [attempted 2171/9117 = 23%, 66 KB/s]Downloaded: 2191 file(s) [attempted 2191/9117 = 24%, 126 KB/s]Downloaded: 2244 file(s) [attempted 2244/9117 = 24%, 149 KB/s]Downloaded: 2247 file(s) [attempted 2247/9117 = 24%, 27 KB/s]Downloaded: 2298 file(s) [attempted 2298/9117 = 25%, 56 KB/s]Downloaded: 2353 file(s) [attempted 2353/9117 = 25%, 1542 KB/s]Downloaded: 2360 file(s) [attempted 2360/9117 = 25%, 91 KB/s]Downloaded: 2411 file(s) [attempted 2411/9117 = 26%, 101 KB/s]Downloaded: 2462 file(s) [attempted 2462/9117 = 27%, 394 KB/s]Downloaded: 2464 file(s) [attempted 2464/9117 = 27%, 222 KB/s]Downloaded: 2518 file(s) [attempted 2518/9117 = 27%, 509 KB/s]Downloaded: 2524 file(s) [attempted 2524/9117 = 27%, 58 KB/s]Downloaded: 2578 file(s) [attempted 2578/9117 = 28%, 1101 KB/s]Downloaded: 2587 file(s) [attempted 2587/9117 = 28%, 6124 KB/s]Downloaded: 2638 file(s) [attempted 2638/9117 = 28%, 414 KB/s]Downloaded: 2642 file(s) [attempted 2642/9117 = 28%, 74 KB/s]Downloaded: 2702 file(s) [attempted 2702/9117 = 29%, 211 KB/s]Downloaded: 2720 file(s) [attempted 2720/9117 = 29%, 384 KB/s]Downloaded: 2758 file(s) [attempted 2758/9117 = 30%, 159 KB/s]Downloaded: 2773 file(s) [attempted 2773/9117 = 30%, 200 KB/s]Downloaded: 2778 file(s) [attempted 2778/9117 = 30%, 130 KB/s]Downloaded: 2780 file(s) [attempted 2780/9117 = 30%, 28 KB/s]Downloaded: 2785 file(s) [attempted 2785/9117 = 30%, 32 KB/s]Downloaded: 2800 file(s) [attempted 2800/9117 = 30%, 26 KB/s]Downloaded: 2802 file(s) [attempted 2802/9117 = 30%, 46 KB/s]Downloaded: 2818 file(s) [attempted 2818/9117 = 30%, 19 KB/s]Downloaded: 2836 file(s) [attempted 2836/9117 = 31%, 179 KB/s]Downloaded: 2853 file(s) [attempted 2853/9117 = 31%, 51 KB/s]Downloaded: 2873 file(s) [attempted 2873/9117 = 31%, 78 KB/s]Downloaded: 2898 file(s) [attempted 2898/9117 = 31%, 167 KB/s]Downloaded: 2918 file(s) [attempted 2918/9117 = 32%, 96 KB/s]Downloaded: 2960 file(s) [attempted 2960/9117 = 32%, 184 KB/s]Downloaded: 2967 file(s) [attempted 2967/9117 = 32%, 147 KB/s]Downloaded: 2974 file(s) [attempted 2974/9117 = 32%, 185 KB/s]Downloaded: 3009 file(s) [attempted 3009/9117 = 33%, 31 KB/s]Downloaded: 3029 file(s) [attempted 3029/9117 = 33%, 91 KB/s]Downloaded: 3040 file(s) [attempted 3040/9117 = 33%, 3 KB/s]Downloaded: 3056 file(s) [attempted 3056/9117 = 33%, 36 KB/s]Downloaded: 3076 file(s) [attempted 3076/9117 = 33%, 94 KB/s]Downloaded: 3091 file(s) [attempted 3091/9117 = 33%, 25 KB/s]Downloaded: 3111 file(s) [attempted 3111/9117 = 34%, 381 KB/s]Downloaded: 3138 file(s) [attempted 3138/9117 = 34%, 242 KB/s]Downloaded: 3156 file(s) [attempted 3156/9117 = 34%, 447 KB/s]Downloaded: 3167 file(s) [attempted 3167/9117 = 34%, 22 KB/s]Downloaded: 3218 file(s) [attempted 3218/9117 = 35%, 292 KB/s]Downloaded: 3223 file(s) [attempted 3223/9117 = 35%, 228 KB/s]Downloaded: 3274 file(s) [attempted 3274/9117 = 35%, 378 KB/s]Downloaded: 3276 file(s) [attempted 3276/9117 = 35%, 796 KB/s]Downloaded: 3329 file(s) [attempted 3329/9117 = 36%, 253 KB/s]Downloaded: 3355 file(s) [attempted 3355/9117 = 36%, 470 KB/s]Downloaded: 3389 file(s) [attempted 3389/9117 = 37%, 173 KB/s]Downloaded: 3438 file(s) [attempted 3438/9117 = 37%, 175 KB/s]Downloaded: 3491 file(s) [attempted 3491/9117 = 38%, 654 KB/s]Downloaded: 3543 file(s) [attempted 3543/9117 = 38%, 995 KB/s]Downloaded: 3596 file(s) [attempted 3596/9117 = 39%, 716 KB/s]Downloaded: 3649 file(s) [attempted 3649/9117 = 40%, 1085 KB/s]Downloaded: 3652 file(s) [attempted 3652/9117 = 40%, 106 KB/s]Downloaded: 3703 file(s) [attempted 3703/9117 = 40%, 176 KB/s]Downloaded: 3758 file(s) [attempted 3758/9117 = 41%, 410 KB/s]Downloaded: 3789 file(s) [attempted 3789/9117 = 41%, 44 KB/s]Downloaded: 3809 file(s) [attempted 3809/9117 = 41%, 1346 KB/s]Downloaded: 3863 file(s) [attempted 3863/9117 = 42%, 525 KB/s]Downloaded: 3872 file(s) [attempted 3872/9117 = 42%, 208 KB/s]Downloaded: 3925 file(s) [attempted 3925/9117 = 43%, 724 KB/s]Downloaded: 3978 file(s) [attempted 3978/9117 = 43%, 337 KB/s]Downloaded: 4032 file(s) [attempted 4032/9117 = 44%, 1951 KB/s]Downloaded: 4083 file(s) [attempted 4083/9117 = 44%, 822 KB/s]Downloaded: 4136 file(s) [attempted 4136/9117 = 45%, 569 KB/s]Downloaded: 4138 file(s) [attempted 4138/9117 = 45%, 546 KB/s]Downloaded: 4196 file(s) [attempted 4196/9117 = 46%, 214 KB/s]Downloaded: 4216 file(s) [attempted 4216/9117 = 46%, 38 KB/s]Downloaded: 4256 file(s) [attempted 4256/9117 = 46%, 379 KB/s]Downloaded: 4290 file(s) [attempted 4290/9117 = 47%, 417 KB/s]Downloaded: 4312 file(s) [attempted 4312/9117 = 47%, 466 KB/s]Downloaded: 4334 file(s) [attempted 4334/9117 = 47%, 33 KB/s]Downloaded: 4361 file(s) [attempted 4361/9117 = 47%, 48 KB/s]Downloaded: 4385 file(s) [attempted 4385/9117 = 48%, 759 KB/s]Downloaded: 4408 file(s) [attempted 4408/9117 = 48%, 95 KB/s]Downloaded: 4436 file(s) [attempted 4436/9117 = 48%, 854 KB/s]Downloaded: 4490 file(s) [attempted 4490/9117 = 49%, 1712 KB/s]Downloaded: 4494 file(s) [attempted 4494/9117 = 49%, 10 KB/s]Downloaded: 4505 file(s) [attempted 4505/9117 = 49%, 27 KB/s]Downloaded: 4523 file(s) [attempted 4523/9117 = 49%, 34 KB/s]Downloaded: 4536 file(s) [attempted 4536/9117 = 49%, 7 KB/s]Downloaded: 4539 file(s) [attempted 4539/9117 = 49%, 6 KB/s]Downloaded: 4545 file(s) [attempted 4545/9117 = 49%, 75 KB/s]Downloaded: 4576 file(s) [attempted 4576/9117 = 50%, 19 KB/s]Downloaded: 4590 file(s) [attempted 4590/9117 = 50%, 176 KB/s]Downloaded: 4599 file(s) [attempted 4599/9117 = 50%, 258 KB/s]Downloaded: 4645 file(s) [attempted 4645/9117 = 50%, 674 KB/s]Downloaded: 4656 file(s) [attempted 4656/9117 = 51%, 157 KB/s]Downloaded: 4696 file(s) [attempted 4696/9117 = 51%, 429 KB/s]Downloaded: 4716 file(s) [attempted 4716/9117 = 51%, 13 KB/s]Downloaded: 4756 file(s) [attempted 4756/9117 = 52%, 229 KB/s]Downloaded: 4794 file(s) [attempted 4794/9117 = 52%, 45 KB/s]Downloaded: 4816 file(s) [attempted 4816/9117 = 52%, 379 KB/s]Downloaded: 4845 file(s) [attempted 4845/9117 = 53%, 104 KB/s]Downloaded: 4874 file(s) [attempted 4874/9117 = 53%, 371 KB/s]Downloaded: 4894 file(s) [attempted 4894/9117 = 53%, 49 KB/s]Downloaded: 4923 file(s) [attempted 4923/9117 = 53%, 48 KB/s]Downloaded: 4954 file(s) [attempted 4954/9117 = 54%, 1363 KB/s]Downloaded: 4968 file(s) [attempted 4968/9117 = 54%, 53 KB/s]Downloaded: 5032 file(s) [attempted 5032/9117 = 55%, 1629 KB/s]Downloaded: 5085 file(s) [attempted 5085/9117 = 55%, 328 KB/s]Downloaded: 5134 file(s) [attempted 5134/9117 = 56%, 133 KB/s]Downloaded: 5185 file(s) [attempted 5185/9117 = 56%, 394 KB/s]Downloaded: 5203 file(s) [attempted 5203/9117 = 57%, 573 KB/s]Downloaded: 5241 file(s) [attempted 5241/9117 = 57%, 706 KB/s]Downloaded: 5272 file(s) [attempted 5272/9117 = 57%, 295 KB/s]Downloaded: 5294 file(s) [attempted 5294/9117 = 58%, 126 KB/s]Downloaded: 5341 file(s) [attempted 5341/9117 = 58%, 177 KB/s]Downloaded: 5343 file(s) [attempted 5343/9117 = 58%, 49 KB/s]Downloaded: 5394 file(s) [attempted 5394/9117 = 59%, 18 KB/s]Downloaded: 5454 file(s) [attempted 5454/9117 = 59%, 508 KB/s]Downloaded: 5503 file(s) [attempted 5503/9117 = 60%, 533 KB/s]Downloaded: 5514 file(s) [attempted 5514/9117 = 60%, 334 KB/s]Downloaded: 5551 file(s) [attempted 5551/9117 = 60%, 989 KB/s]Downloaded: 5583 file(s) [attempted 5583/9117 = 61%, 611 KB/s]Downloaded: 5639 file(s) [attempted 5639/9117 = 61%, 328 KB/s]Downloaded: 5688 file(s) [attempted 5688/9117 = 62%, 66 KB/s]Downloaded: 5690 file(s) [attempted 5690/9117 = 62%, 100 KB/s]Downloaded: 5743 file(s) [attempted 5743/9117 = 62%, 247 KB/s]Downloaded: 5786 file(s) [attempted 5786/9117 = 63%, 72 KB/s]Downloaded: 5799 file(s) [attempted 5799/9117 = 63%, 2187 KB/s]Downloaded: 5821 file(s) [attempted 5821/9117 = 63%, 317 KB/s]Downloaded: 5855 file(s) [attempted 5855/9117 = 64%, 761 KB/s]Downloaded: 5866 file(s) [attempted 5866/9117 = 64%, 78 KB/s]Downloaded: 5912 file(s) [attempted 5912/9117 = 64%, 206 KB/s]Downloaded: 5917 file(s) [attempted 5917/9117 = 64%, 493 KB/s]Downloaded: 5966 file(s) [attempted 5966/9117 = 65%, 372 KB/s]Downloaded: 5968 file(s) [attempted 5968/9117 = 65%, 262 KB/s]Downloaded: 5977 file(s) [attempted 5977/9117 = 65%, 188 KB/s]Downloaded: 5981 file(s) [attempted 5981/9117 = 65%, 17 KB/s]Downloaded: 6035 file(s) [attempted 6035/9117 = 66%, 341 KB/s]Downloaded: 6090 file(s) [attempted 6090/9117 = 66%, 131 KB/s]Downloaded: 6132 file(s) [attempted 6132/9117 = 67%, 87 KB/s]Downloaded: 6137 file(s) [attempted 6137/9117 = 67%, 369 KB/s]Downloaded: 6179 file(s) [attempted 6179/9117 = 67%, 367 KB/s]Downloaded: 6201 file(s) [attempted 6201/9117 = 68%, 147 KB/s]Downloaded: 6255 file(s) [attempted 6255/9117 = 68%, 77 KB/s]Downloaded: 6310 file(s) [attempted 6310/9117 = 69%, 492 KB/s]Downloaded: 6359 file(s) [attempted 6359/9117 = 69%, 399 KB/s]Downloaded: 6370 file(s) [attempted 6370/9117 = 69%, 104 KB/s]Downloaded: 6415 file(s) [attempted 6415/9117 = 70%, 21 KB/s]Downloaded: 6435 file(s) [attempted 6435/9117 = 70%, 94 KB/s]Downloaded: 6444 file(s) [attempted 6444/9117 = 70%, 155 KB/s]Downloaded: 6497 file(s) [attempted 6497/9117 = 71%, 829 KB/s]Downloaded: 6522 file(s) [attempted 6522/9117 = 71%, 268 KB/s]Downloaded: 6553 file(s) [attempted 6553/9117 = 71%, 128 KB/s]Downloaded: 6585 file(s) [attempted 6585/9117 = 72%, 441 KB/s]Downloaded: 6602 file(s) [attempted 6602/9117 = 72%, 340 KB/s]Downloaded: 6655 file(s) [attempted 6655/9117 = 72%, 148 KB/s]Downloaded: 6659 file(s) [attempted 6659/9117 = 73%, 948 KB/s]Downloaded: 6708 file(s) [attempted 6708/9117 = 73%, 775 KB/s]Downloaded: 6726 file(s) [attempted 6726/9117 = 73%, 81 KB/s]Downloaded: 6759 file(s) [attempted 6759/9117 = 74%, 1977 KB/s]Downloaded: 6806 file(s) [attempted 6806/9117 = 74%, 444 KB/s]Downloaded: 6813 file(s) [attempted 6813/9117 = 74%, 2640 KB/s]Downloaded: 6865 file(s) [attempted 6865/9117 = 75%, 424 KB/s]Downloaded: 6868 file(s) [attempted 6868/9117 = 75%, 714 KB/s]Downloaded: 6877 file(s) [attempted 6877/9117 = 75%, 18 KB/s]Downloaded: 6924 file(s) [attempted 6924/9117 = 75%, 1551 KB/s]Downloaded: 6973 file(s) [attempted 6973/9117 = 76%, 102 KB/s]Downloaded: 6977 file(s) [attempted 6977/9117 = 76%, 1118 KB/s]Downloaded: 7031 file(s) [attempted 7031/9117 = 77%, 236 KB/s]Downloaded: 7084 file(s) [attempted 7084/9117 = 77%, 451 KB/s]Downloaded: 7139 file(s) [attempted 7139/9117 = 78%, 601 KB/s]Downloaded: 7195 file(s) [attempted 7195/9117 = 78%, 163 KB/s]Downloaded: 7246 file(s) [attempted 7246/9117 = 79%, 604 KB/s]Downloaded: 7306 file(s) [attempted 7306/9117 = 80%, 209 KB/s]Downloaded: 7316 file(s) [attempted 7316/9117 = 80%, 46 KB/s]Downloaded: 7357 file(s) [attempted 7357/9117 = 80%, 194 KB/s]Downloaded: 7411 file(s) [attempted 7411/9117 = 81%, 316 KB/s]Downloaded: 7466 file(s) [attempted 7466/9117 = 81%, 451 KB/s]Downloaded: 7477 file(s) [attempted 7477/9117 = 82%, 285 KB/s]Downloaded: 7531 file(s) [attempted 7531/9117 = 82%, 1008 KB/s]Downloaded: 7582 file(s) [attempted 7582/9117 = 83%, 452 KB/s]Downloaded: 7589 file(s) [attempted 7589/9117 = 83%, 890 KB/s]Downloaded: 7597 file(s) [attempted 7597/9117 = 83%, 43 KB/s]Downloaded: 7646 file(s) [attempted 7646/9117 = 83%, 30 KB/s]Downloaded: 7671 file(s) [attempted 7671/9117 = 84%, 57 KB/s]Downloaded: 7700 file(s) [attempted 7700/9117 = 84%, 342 KB/s]Downloaded: 7735 file(s) [attempted 7735/9117 = 84%, 100 KB/s]Downloaded: 7775 file(s) [attempted 7775/9117 = 85%, 17 KB/s]Downloaded: 7777 file(s) [attempted 7777/9117 = 85%, 535 KB/s]Downloaded: 7829 file(s) [attempted 7829/9117 = 85%, 1183 KB/s]Downloaded: 7840 file(s) [attempted 7840/9117 = 85%, 71 KB/s]Downloaded: 7886 file(s) [attempted 7886/9117 = 86%, 57 KB/s]Downloaded: 7940 file(s) [attempted 7940/9117 = 87%, 378 KB/s]Downloaded: 7986 file(s) [attempted 7986/9117 = 87%, 108 KB/s]Downloaded: 7989 file(s) [attempted 7989/9117 = 87%, 712 KB/s]Downloaded: 8006 file(s) [attempted 8006/9117 = 87%, 119 KB/s]Downloaded: 8033 file(s) [attempted 8033/9117 = 88%, 29 KB/s]Downloaded: 8049 file(s) [attempted 8049/9117 = 88%, 411 KB/s]Downloaded: 8078 file(s) [attempted 8078/9117 = 88%, 56 KB/s]Downloaded: 8104 file(s) [attempted 8104/9117 = 88%, 138 KB/s]Downloaded: 8133 file(s) [attempted 8133/9117 = 89%, 113 KB/s]Downloaded: 8164 file(s) [attempted 8164/9117 = 89%, 288 KB/s]Downloaded: 8200 file(s) [attempted 8200/9117 = 89%, 140 KB/s]Downloaded: 8224 file(s) [attempted 8224/9117 = 90%, 170 KB/s]Downloaded: 8255 file(s) [attempted 8255/9117 = 90%, 33 KB/s]Downloaded: 8302 file(s) [attempted 8302/9117 = 91%, 299 KB/s]Downloaded: 8315 file(s) [attempted 8315/9117 = 91%, 191 KB/s]Downloaded: 8364 file(s) [attempted 8364/9117 = 91%, 201 KB/s]Downloaded: 8415 file(s) [attempted 8415/9117 = 92%, 39 KB/s]Downloaded: 8418 file(s) [attempted 8418/9117 = 92%, 1004 KB/s]Downloaded: 8471 file(s) [attempted 8471/9117 = 92%, 1318 KB/s]Downloaded: 8518 file(s) [attempted 8518/9117 = 93%, 473 KB/s]Downloaded: 8524 file(s) [attempted 8524/9117 = 93%, 969 KB/s]Downloaded: 8576 file(s) [attempted 8576/9117 = 94%, 1649 KB/s]Downloaded: 8622 file(s) [attempted 8622/9117 = 94%, 130 KB/s]Downloaded: 8644 file(s) [attempted 8644/9117 = 94%, 75 KB/s]Downloaded: 8698 file(s) [attempted 8698/9117 = 95%, 239 KB/s]Downloaded: 8704 file(s) [attempted 8704/9117 = 95%, 660 KB/s]Downloaded: 8756 file(s) [attempted 8756/9117 = 96%, 898 KB/s]Downloaded: 8813 file(s) [attempted 8813/9117 = 96%, 73 KB/s]Downloaded: 8867 file(s) [attempted 8867/9117 = 97%, 238 KB/s]Downloaded: 8918 file(s) [attempted 8918/9117 = 97%, 2833 KB/s]Downloaded: 8971 file(s) [attempted 8971/9117 = 98%, 709 KB/s]Downloaded: 8973 file(s) [attempted 8973/9117 = 98%, 975 KB/s]Downloaded: 9026 file(s) [attempted 9026/9117 = 99%, 200 KB/s]Downloaded: 9033 file(s) [attempted 9033/9117 = 99%, 78 KB/s]Downloaded: 9085 file(s) [attempted 9085/9117 = 99%, 673 KB/s]Downloaded: 9117 file(s) [attempted 9117/9117 = 100%, 673 KB/s]
+Still decompressing downloaded files...
+Decompressed 9117 file(s)
+Decompressing 9117 file(s)
+Decompressed in 12583 ms
+Completed successfully!
+✔ [7787/7881] Built LeanCert.Cert.Interval (3.5s)
+✔ [7788/7885] Built LeanCert.Core.DerivativeIntervals (4.7s)
+✔ [7799/7895] Built LeanCert.Core.Interval (4.0s)
+✔ [7810/7899] Built LeanCert.Analysis.ContourShift (5.3s)
+✔ [7821/7901] Built LeanCert.Analysis.PolynomialDecay (4.9s)
+✔ [7829/7907] Built LeanCert.Analysis.SeriesTail (5.0s)
+✔ [7838/7935] Built LeanCert.Analysis.ComplexGrowth (5.2s)
+✔ [7840/7935] Built LeanCert.Analysis.HadamardSupport.Analysis.SpecialFunctions.Complex.LogBounds (4.5s)
+✔ [7846/7935] Built LeanCert.Analysis.WallQuotient (5.8s)
+✔ [7848/7949] Built LeanCert.Analysis.IntegralTail (5.5s)
+✔ [7860/7997] Built LeanCert.Analysis.ParametricIntegral (5.7s)
+✔ [7862/7997] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.Norm (2.8s)
+✔ [7920/8025] Built LeanCert.Core.Expr (7.4s)
+✔ [7921/8025] Built LeanCert.Analysis.HadamardSupport.Topology.MetricSpace.Annulus (3.5s)
+✔ [7923/8025] Built LeanCert.Analysis.HadamardSupport.Analysis.Meromorphic.DivisorSupport (3.3s)
+✔ [7927/8033] Built LeanCert.Analysis.GaussianMoments (3.9s)
+✔ [7945/8057] Built LeanCert.Analysis.HadamardSupport.Analysis.SpecialFunctions.Log.PosLog (3.5s)
+✔ [7952/8057] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.LocallyUniformLimit (4.5s)
+✔ [7956/8059] Built LeanCert.Analysis.GaussianTail (4.9s)
+✔ [7962/8121] Built LeanCert.Analysis.DBN.Xi (5.1s)
+✔ [7973/8163] Built LeanCert.Analysis.HadamardSupport.Analysis.SpecialFunctions.Exp (3.8s)
+✔ [7974/8261] Built LeanCert.Analysis.DBN.StripShift (6.9s)
+✔ [7981/8261] Built LeanCert.Core.Taylor (7.6s)
+✔ [7982/8261] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.WeierstrassFactor (6.2s)
+✔ [7983/8261] Built LeanCert.Analysis.HadamardSupport.Analysis.Meromorphic.DivisorHolomorphic (3.9s)
+✔ [7984/8261] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.CartanProductBound (3.2s)
+✔ [7985/8261] Built LeanCert.Core.IntervalRat.Basic (8.9s)
+✔ [7986/8261] Built LeanCert.Analysis.HadamardSupport.Analysis.SpecialFunctions.Log.Dyadic (4.8s)
+✔ [7987/8263] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.AbsMax (4.0s)
+✔ [7997/8263] Built LeanCert.Core.CertifiedCellDomain (2.1s)
+✔ [7998/8265] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.ValueDistribution.LogCounting.Basic (4.5s)
+✔ [8005/8265] Built LeanCert.Core.IntervalRat.LogReduction (7.5s)
+✔ [8006/8265] Built LeanCert.Analysis.ContourShift.Decay (4.0s)
+✔ [8007/8265] Built LeanCert.Core.Dyadic (5.2s)
+✔ [8008/8265] Built LeanCert.Analysis.DBN.HeatKernel (7.3s)
+✔ [8014/8271] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.CartanBound (8.6s)
+✔ [8020/8271] Built LeanCert.Analysis.HadamardSupport.Analysis.SpecialFunctions.Log.ExpGrowth (5.5s)
+✔ [8021/8271] Built LeanCert.Core.Support (6.7s)
+✔ [8022/8271] Built LeanCert.Contrib.Sinc (6.5s)
+✔ [8024/8271] Built LeanCert.Analysis.GammaRatio (8.6s)
+✔ [8028/8271] Built LeanCert.Core.TrigReduction (4.1s)
+✔ [8034/8349] Built LeanCert.Analysis.DBN.StripIteration (6.4s)
+✔ [8036/8349] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.CanonicalProduct (5.8s)
+✔ [8039/8349] Built LeanCert.Engine.Eval.Result (4.8s)
+✔ [8044/8349] Built LeanCert.Core.RationalCellDomain (3.9s)
+✔ [8070/8620] Built LeanCert.Meta.Numeral (7.0s)
+✔ [8071/8620] Built LeanCert.Core.IntervalRat.Transcendental (5.4s)
+✔ [8073/8620] Built LeanCert.Analysis.DBN.Theta (5.1s)
+✔ [8079/8620] Built LeanCert.Validity.DirectedLimit (3.6s)
+✔ [8080/8620] Built LeanCert.Analysis.DBN.KernelObstruction (5.8s)
+✔ [8081/8620] Built LeanCert.Engine.Table (898ms)
+✔ [8082/8620] Built LeanCert.Analysis.DBN.HeatFlow (5.5s)
+✔ [8083/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.DivisorIndex (4.5s)
+✔ [8084/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.CartanInverseFactorBound (5.2s)
+✔ [8085/8620] Built LeanCert.Validity.RelativeCompleteness (3.5s)
+✔ [8086/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.BorelCaratheodory (4.0s)
+✔ [8087/8620] Built LeanCert.Validity.Eventual (4.9s)
+✔ [8088/8620] Built LeanCert.Tactic.NumericalRefinement (777ms)
+✔ [8089/8620] Built LeanCert.Engine.Algebra.QPoly (5.9s)
+✔ [8090/8620] Built LeanCert.ANT.PrimePowerExt (2.5s)
+✔ [8093/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.ValueDistribution.LogCounting.Growth (7.1s)
+✔ [8107/8620] Built LeanCertMathlibPin (448ms)
+✔ [8108/8620] Built LeanCert.Engine.FloatEval (3.5s)
+✔ [8109/8620] Built LeanCert.Tactic.LeanCert.Semantic.Domain (1.8s)
+✔ [8112/8620] Built LeanCert.ANT.Step (3.6s)
+✔ [8116/8620] Built LeanCert.Tactic.VecUtil (3.3s)
+✔ [8117/8620] Built LeanCert.Tactic.LeanCert.Bridge.Environment (4.1s)
+✔ [8118/8620] Built LeanCert.Tactic.FinsetIntervalSimproc (3.7s)
+✔ [8119/8620] Built LeanCert.Tactic.IntervalAuto.Types (5.1s)
+✔ [8120/8620] Built LeanCert.Tactic.Verification (5.1s)
+✔ [8121/8620] Built LeanCert.Tactic.Extension.Protocol (3.8s)
+✔ [8122/8620] Built LeanCert.Tactic.IntervalAuto.Extract (3.3s)
+✔ [8123/8620] Built LeanCert.Core.IntervalRat.Taylor (12s)
+✔ [8132/8620] Built LeanCert.Tactic.FinsetParse (4.4s)
+✔ [8135/8620] Built LeanCert.Engine.Algebra.Discriminant (4.5s)
+✔ [8136/8620] Built LeanCert.Analysis.DBN.HeatSymmetry (4.3s)
+✔ [8138/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.DivisorUnits (3.7s)
+✔ [8139/8620] Built LeanCert.Meta.ToExpr (5.6s)
+✔ [8143/8620] Built LeanCert.Analysis.DBN.KernelRegularity (5.0s)
+✔ [8144/8620] Built LeanCert.Analysis.DBN.ThetaDerivatives (6.2s)
+✔ [8145/8620] Built LeanCert.Tactic.LeanCert.Semantic.Goal (2.5s)
+✔ [8146/8620] Built LeanCert.Analysis.DBN.HeatMoments (5.3s)
+✔ [8147/8620] Built LeanCert.Engine.Algebra.Bezout (4.2s)
+✔ [8148/8620] Built LeanCert.Engine.Algebra.QPolyIntegral (4.3s)
+✔ [8149/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.DivisorConvergence (5.4s)
+✔ [8151/8620] Built LeanCert.Tactic.VecSimp (1.0s)
+✔ [8158/8620] Built LeanCert.Tactic.BridgeNative (1.8s)
+✔ [8161/8620] Built LeanCert.Tactic.LeanCert.Config (1.0s)
+✔ [8162/8620] Built LeanCert.Tactic.FinSumExpand (2.6s)
+✔ [8163/8620] Built LeanCert.ANT.EulerProduct (4.1s)
+✔ [8164/8620] Built LeanCert.ANT.Abel (4.3s)
+✔ [8170/8620] Built LeanCert.Tactic.IntervalAuto.Norm (4.7s)
+✔ [8171/8620] Built LeanCert.Core.IntervalReal (3.1s)
+✔ [8172/8620] Built LeanCert.Core.IntervalRat.TrigReduced (3.2s)
+✔ [8173/8620] Built LeanCert.Tactic.Extension.Registry (4.3s)
+✔ [8176/8620] Built LeanCert.Engine.Chebyshev.Psi (4.4s)
+✔ [8179/8620] Built LeanCert.Tactic.LeanCert.Semantic.Parse.Comparison (1.2s)
+✔ [8182/8620] Built LeanCert.Analysis.DBN.HeatShift (4.3s)
+✔ [8184/8620] Built LeanCert.Tactic.LeanCert.Normalize (3.8s)
+✔ [8186/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.ExpPoly (10s)
+✔ [8187/8620] Built LeanCert.Tactic.EventualBound (7.0s)
+✔ [8188/8620] Built LeanCert.Tactic.IntervalAuto.Parse (5.0s)
+✔ [8190/8620] Built LeanCert.Analysis.DBN.BackwardGaussian (5.5s)
+✔ [8194/8620] Built LeanCert.Tactic.LeanCert.Diagnostic.Evidence (4.9s)
+✔ [8196/8620] Built LeanCert.Engine.Chebyshev.Theta (7.4s)
+✔ [8197/8620] Built LeanCert.Analysis.DBN.HeatRegularity (4.7s)
+✔ [8200/8620] Built LeanCert.ANT.PrimeEuler (4.2s)
+✔ [8202/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.DivisorFiber (4.9s)
+✔ [8203/8620] Built LeanCert.Analysis.DBN.ThetaIntegral (6.7s)
+✔ [8204/8620] Built LeanCert.Tactic.Extension.Command (3.6s)
+✔ [8205/8620] Built LeanCert.ANT.Asymp.Env (5.8s)
+✔ [8206/8620] Built LeanCert.Core.IntervalRealEndpoints (5.2s)
+✔ [8212/8620] Built LeanCert.Tactic.LeanCert.Semantic.Parse.Bound (4.3s)
+✔ [8213/8620] Built LeanCert.Tactic.IntervalAuto.Diagnostic (4.0s)
+✔ [8214/8620] Built LeanCert.Engine.Affine.Basic (7.2s)
+✔ [8215/8620] Built LeanCert.Validity.Chebyshev (4.3s)
+✔ [8216/8620] Built LeanCert.Core.IntervalDyadic (8.9s)
+✔ [8217/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.ExpPoly.Growth (6.7s)
+✔ [8222/8620] Built LeanCert.ANT.Mertens (5.5s)
+✔ [8226/8620] Built LeanCert.Analysis.DBN.HeatLimit (5.4s)
+✔ [8227/8620] Built LeanCert.Analysis.DirichletGaussian (7.4s)
+✔ [8228/8620] Built LeanCert.ANT.Dirichlet (5.1s)
+✔ [8229/8620] Built LeanCert.Tactic.Extension (3.8s)
+✔ [8230/8620] Built LeanCert.Analysis.DBN.HeatGrowth (6.0s)
+✔ [8231/8620] Built LeanCert.Analysis.DBN.XiIdentity (4.0s)
+✔ [8238/8620] Built LeanCert.ANT.Asymp.Hyperbola (4.9s)
+✔ [8239/8620] Built LeanCert.ANT.Asymp.Pointwise (4.0s)
+✔ [8241/8620] Built LeanCert.ANT.Asymp.Stieltjes (5.0s)
+✔ [8244/8620] Built LeanCert.ML.Optimized.IntervalArray (3.6s)
+✔ [8246/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.DivisorComplement (7.2s)
+✔ [8248/8620] Built LeanCert.ML.Symbolic.ReLU (3.9s)
+✔ [8250/8620] Built LeanCert.Core.DyadicCellDomain (3.7s)
+✔ [8252/8620] Built LeanCert.Engine.Affine.Nonlinear (5.4s)
+✔ [8254/8620] Built LeanCert.Engine.IntervalVector (4.6s)
+✔ [8256/8620] Built LeanCert.Core.DyadicCell (4.5s)
+✔ [8258/8620] Built LeanCert.Analysis.DBN.TimeHeatLimit (4.6s)
+✔ [8260/8620] Built LeanCert.Engine.DirichletGaussian (4.1s)
+✔ [8262/8620] Built LeanCert.Engine.Eval.Core (7.2s)
+✔ [8264/8620] Built LeanCert.ANT.PNTCompilers (4.0s)
+✔ [8266/8620] Built LeanCert.Analysis.DBN.DobnerGeometry (4.5s)
+✔ [8268/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.DivisorPartialProductFactor (3.5s)
+✔ [8270/8620] Built LeanCert.ML.IntervalVector (2.5s)
+✔ [8272/8620] Built LeanCert.ML.Symbolic.Sigmoid (3.8s)
+✔ [8274/8620] Built LeanCert.Core.DyadicFrontier (2.5s)
+✔ [8276/8620] Built LeanCert.Core.DyadicLimit (2.4s)
+✔ [8278/8620] Built LeanCert.Engine.Eval.Extended (2.7s)
+✔ [8280/8620] Built LeanCert.ML.Network (2.1s)
+✔ [8282/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.DivisorQuotientConvergence (3.2s)
+✔ [8284/8620] Built LeanCert.ML.ErfGELU (2.8s)
+✔ [8286/8620] Built LeanCert.Analysis.DBN.BackwardContour (3.4s)
+✔ [8288/8620] Built LeanCert.Engine.Bounds.Lemmas (1.8s)
+✔ [8290/8620] Built LeanCert.ML.Distillation (1.0s)
+✔ [8292/8620] Built LeanCert.ML.Optimized.QuantizedLayer (2.4s)
+✔ [8294/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.DivisorQuotientRemovable (2.1s)
+✔ [8296/8620] Built LeanCert.Engine.IntervalEval (1.6s)
+✔ [8298/8620] Built LeanCert.Tactic.Bound (1.5s)
+✔ [8300/8620] Built LeanCert.ML.Optimized (2.1s)
+✔ [8301/8620] Built LeanCert.ML.Optimized.Matrix (3.4s)
+✔ [8302/8620] Built LeanCert.Validity.Bounds.Checked (3.6s)
+✔ [8303/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.Divisor (4.3s)
+✔ [8305/8620] Built LeanCert.Validity.Bounds.Core (4.3s)
+✔ [8309/8620] Built LeanCert.Engine.IntervalEvalReal (4.6s)
+✔ [8310/8620] Built LeanCert.Engine.Affine.Transcendental (5.1s)
+✔ [8314/8620] Built LeanCert.Engine.AD.Basic (3.3s)
+✔ [8315/8620] Built LeanCert.Engine.RootFinding.Basic (6.0s)
+✔ [8316/8620] Built LeanCert.Engine.IntervalEvalDyadic (7.1s)
+✔ [8319/8620] Built LeanCert.Engine.Extended (7.0s)
+✔ [8322/8620] Built LeanCert.Engine.Optimization.Box (4.4s)
+✔ [8324/8620] Built LeanCert.ML.Optimized.MatrixNetwork (4.1s)
+✔ [8325/8620] Built LeanCert.Engine.Integrate (7.0s)
+✔ [8326/8620] Built LeanCert.ML.Transformer (9.1s)
+✔ [8327/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.HadamardFactorization (4.8s)
+✔ [8330/8620] Built LeanCert.Engine.TaylorModel.Core (9.7s)
+✔ [8334/8620] Built LeanCert.Tactic.Interval (5.1s)
+✔ [8335/8620] Built LeanCert.Engine.AD.Transcendental (4.5s)
+✔ [8336/8620] Built LeanCert.Engine.RootFinding.Bisection (4.7s)
+✔ [8337/8620] Built LeanCert.Validity.DyadicBounds (3.5s)
+✔ [8338/8620] Built LeanCert.Engine.Optimization.BoxAddress (3.4s)
+✔ [8339/8620] Built LeanCert.Engine.Affine.Vector (5.5s)
+✔ [8340/8620] Built LeanCert.Engine.Algebra.CubicCount (3.8s)
+✔ [8344/8620] Built LeanCert.Engine.FinSumDyadic (5.3s)
+✔ [8350/8620] Built LeanCert.Engine.Search.Heuristic (3.6s)
+✔ [8351/8620] Built LeanCert.Engine.IntervalEvalAffine (6.2s)
+✔ [8352/8620] Built LeanCert.Validity.IntegrationDyadic (4.9s)
+✔ [8353/8620] Built LeanCert.Engine.TaylorModel.Special (3.6s)
+✔ [8357/8620] Built LeanCert.Engine.TaylorModel.Integral (3.7s)
+✔ [8360/8620] Built LeanCert.Engine.AD.Eval (3.1s)
+✔ [8362/8620] Built LeanCert.Validity.Dyadic (2.7s)
+✔ [8364/8620] Built LeanCert.Engine.Algebra.QPolyBernstein (4.3s)
+✔ [8366/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.CartanMajorantBound (11s)
+✔ [8367/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.HadamardFactorization.Summability (7.1s)
+✔ [8370/8620] Built LeanCert.ANT.Asymp.Checkers (4.7s)
+✔ [8372/8620] Built LeanCert.ML.LayerNormAffine (3.6s)
+✔ [8374/8620] Built LeanCert.Engine.WitnessSum (3.0s)
+✔ [8376/8620] Built LeanCert.Engine.TaylorModel.ExpLog (7.2s)
+✔ [8378/8620] Built LeanCert.Engine.CompPoly (3.8s)
+✔ [8380/8620] Built LeanCert.Validity.Bernstein (4.1s)
+✔ [8382/8620] Built LeanCert.Engine.Affine.Environment (4.7s)
+✔ [8384/8620] Built LeanCert.Validity.AffineBounds (5.4s)
+✔ [8386/8620] Built LeanCert.Engine.TaylorModel.Trig (8.7s)
+✔ [8388/8620] Built LeanCert.Engine.AD.Correctness (5.4s)
+✔ [8390/8620] Built LeanCert.ANT.Asymp.Inequality (3.5s)
+✔ [8392/8620] Built LeanCert.Validity.FinSum (2.6s)
+✔ [8394/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.HadamardFactorization.Growth (5.4s)
+✔ [8396/8620] Built LeanCert.Engine.TaylorModel.Hyperbolic (10s)
+✔ [8398/8620] Built LeanCert.Validity.AffineCover (2.6s)
+✔ [8400/8620] Built LeanCert.Engine.Eval.Backend (3.2s)
+✔ [8402/8620] Built LeanCert.ANT.Asymp (2.8s)
+✔ [8404/8620] Built LeanCert.Engine.Algebra.QCubic (3.2s)
+✔ [8406/8620] Built LeanCert.Engine.AD.Computable (3.6s)
+✔ [8408/8620] Built LeanCert.Engine.ReflectiveSum (5.4s)
+✔ [8410/8620] Built LeanCert.Analysis.HadamardSupport.Analysis.Complex.HadamardFactorization.Order (2.9s)
+✔ [8412/8620] Built LeanCert.Engine.TaylorModel.Functions (2.9s)
+✔ [8414/8620] Built LeanCert.API.Eval (2.5s)
+✔ [8416/8620] Built LeanCert.Engine.AD.PartialCorrectness (4.9s)
+✔ [8418/8620] Built LeanCert.ANT (2.5s)
+✔ [8420/8620] Built LeanCert.Validity.Monotonicity (2.2s)
+✔ [8422/8620] Built LeanCert.Engine.AD.DomainChecked (2.9s)
+✔ [8424/8620] Built LeanCert.Analysis.DBN.Hadamard (2.7s)
+✔ [8426/8620] Built LeanCert.API.Backend (2.2s)
+✔ [8428/8620] Built LeanCert.API.Bounds (2.4s)
+✔ [8430/8620] Built LeanCert.API.Capabilities (2.5s)
+✔ [8432/8620] Built LeanCert.Engine.Algebra.CubicRadius (4.6s)
+✔ [8434/8620] Built LeanCert.Engine.TaylorModel.Expr (3.5s)
+✔ [8436/8620] Built LeanCert.Analysis.DBN.CanonicalProduct (2.4s)
+✔ [8438/8620] Built LeanCert.Analysis.DBN.ZeroLimit (2.5s)
+✔ [8440/8620] Built LeanCert.Engine.TaylorModel (1.7s)
+✔ [8442/8620] Built LeanCert.Engine.AD.Dyadic (3.3s)
+✔ [8444/8620] Built LeanCert.Engine.AD (1.8s)
+✔ [8446/8620] Built LeanCert.ML.Softmax (2.1s)
+✔ [8448/8620] Built LeanCert.Analysis.DBN.PolynomialApproximation (2.4s)
+✔ [8450/8620] Built LeanCert.Analysis.DBN.TimePolynomialApproximation (2.5s)
+✔ [8452/8620] Built LeanCert.Analysis.DBN.PolynomialHeatTransfer (2.6s)
+✔ [8454/8620] Built LeanCert.Analysis.DBN.ZeroTransfer (2.6s)
+✔ [8456/8620] Built LeanCert.Validity.Bounds.Smart (2.5s)
+✔ [8458/8620] Built LeanCert.ML.Attention (2.4s)
+✔ [8460/8620] Built LeanCert.Engine.IntervalEvalRefined (2.7s)
+✔ [8462/8620] Built LeanCert.Engine.Optimize (2.8s)
+✔ [8464/8620] Built LeanCert.Analysis.DBN.ShiftLimit (2.5s)
+✔ [8466/8620] Built LeanCert.Analysis.DirichletGaussian.Recurrence (2.5s)
+✔ [8468/8620] Built LeanCert.Meta.ProveSupported (3.3s)
+✔ [8470/8620] Built LeanCert.Validity.Bounds.Bridge (1.7s)
+✔ [8472/8620] Built LeanCert.Engine.RootFinding.Newton (2.7s)
+✔ [8474/8620] Built LeanCert.Analysis.DBN.RealZeros (2.4s)
+✔ [8476/8620] Built LeanCert.Engine.Optimization.Gradient (3.3s)
+✔ [8478/8620] Built LeanCert.Validity.Bounds.Basic (1.9s)
+✔ [8480/8620] Built LeanCert.Meta.ProveContinuous (2.0s)
+✔ [8482/8620] Built LeanCert.Tactic.IntervalAuto.ProveCommon (3.3s)
+✔ [8484/8620] Built LeanCert.Analysis.DBN.RealZeroTimes (2.8s)
+✔ [8486/8620] Built LeanCert.Tactic.LeanCert.Bridge.ReifiedFunction (3.0s)
+✔ [8488/8620] Built LeanCert.API.AD (3.8s)
+✔ [8490/8620] Built LeanCert.Engine.RootFinding.MVTBounds (4.5s)
+✔ [8492/8620] Built LeanCert.Tactic.IntervalAuto.Basic (4.3s)
+✔ [8494/8620] Built LeanCert.Engine.RootFinding.Krawczyk (4.0s)
+✔ [8496/8620] Built LeanCert.Validity.Integration (5.6s)
+✔ [8498/8620] Built LeanCert.Analysis.DBN.ForwardPreservation (4.7s)
+✔ [8500/8620] Built LeanCert.Analysis.DBN.FourPoint (4.8s)
+✔ [8502/8620] Built LeanCert.Tactic.LeanCert.Semantic.Prepare (4.5s)
+✔ [8504/8620] Built LeanCert.Validity.Krawczyk (2.9s)
+✔ [8506/8620] Built LeanCert.Engine.RootFinding.Contraction (4.5s)
+✔ [8508/8620] Built LeanCert.Engine.RootFinding.KrawczykCandidate (3.3s)
+✔ [8510/8620] Built LeanCert.API.Integration (3.4s)
+✔ [8512/8620] Built LeanCert.Validity.CertificateIntegration (4.1s)
+✔ [8514/8620] Built LeanCert.Analysis.DBN.BadTime (3.4s)
+✔ [8516/8620] Built LeanCert.Engine.RootFinding.Main (2.3s)
+✔ [8518/8620] Built LeanCert.Tactic.LeanCert.Integral (5.1s)
+✔ [8520/8620] Built LeanCert.Engine.Optimization.Global (11s)
+✔ [8522/8620] Built LeanCert.Tactic.LeanCert.Solver.Protocol (3.7s)
+✔ [8524/8620] Built LeanCert.Tactic.Extension.Execute (4.2s)
+✔ [8526/8620] Built LeanCert.Analysis.DBN.Threshold (2.6s)
+✔ [8528/8620] Built LeanCert.Engine.Optimization.Guided (2.6s)
+✔ [8530/8620] Built LeanCert.Engine.Search.CounterExample (2.6s)
+✔ [8532/8620] Built LeanCert.Engine.Optimization.Backend (2.7s)
+✔ [8534/8620] Built LeanCert.Validity.Types (2.7s)
+✔ [8536/8620] Built LeanCert.Engine.Optimization.BoundVerify (2.9s)
+✔ [8538/8620] Built LeanCert.Tactic.LeanCert.Diagnostic.Render (3.3s)
+✔ [8540/8620] Built LeanCert.Tactic.Enclosure (2.8s)
+✔ [8542/8620] Built LeanCert.Analysis.DBN (2.2s)
+✔ [8544/8620] Built LeanCert.Validity.Bounds (4.3s)
+✔ [8546/8620] Built LeanCert.API.Optimization (1.7s)
+✔ [8548/8620] Built LeanCert.Analysis.DBN.DobnerReduction (2.5s)
+✔ [8550/8620] Built LeanCert.Validity.Algebra.CubicIsolation (2.5s)
+✔ [8552/8620] Built LeanCert.Discovery.Find (2.6s)
+✔ [8554/8620] Built LeanCert.Engine.SearchAPI (3.1s)
+✔ [8556/8620] Built LeanCert.Tactic.IntervalAuto.RootBound (3.1s)
+✔ [8558/8620] Built LeanCert.Analysis.DBN.DobnerNormalization (3.0s)
+✔ [8560/8620] Built LeanCert.Tactic.IntervalAuto.OptBound (3.2s)
+✔ [8562/8620] Built LeanCert.Tactic.IntervalAuto.Multivariate (3.0s)
+✔ [8564/8620] Built LeanCert.Validity.Algebra (2.1s)
+✔ [8566/8620] Built LeanCert.Discovery.Commands (2.3s)
+✔ [8568/8620] Built LeanCert.Analysis.DBN.DobnerGammaBounds (2.1s)
+✔ [8570/8620] Built LeanCert.Validity (1.9s)
+✔ [8572/8620] Built LeanCert.Discovery (1.9s)
+✔ [8574/8620] Built LeanCert.Analysis.DBN.DobnerGammaReciprocal (2.3s)
+✔ [8576/8620] Built LeanCert.Analysis.DBN.DobnerDirichlet (2.5s)
+✔ [8578/8620] Built LeanCert.Tactic.IntervalAuto.Bound (8.0s)
+✔ [8580/8620] Built LeanCert.Analysis.DBN.DobnerContourShift (2.0s)
+✔ [8582/8620] Built LeanCert.Tactic.IntervalAuto.Bernstein (2.4s)
+✔ [8584/8620] Built LeanCert.Tactic.IntervalAuto.Subdiv (3.2s)
+✔ [8586/8620] Built LeanCert.Tactic.IntervalAuto.Adaptive (3.7s)
+✔ [8588/8620] Built LeanCert.Analysis.DBN.DobnerGammaRatio (2.5s)
+✔ [8590/8620] Built LeanCert.Tactic.IntervalAuto.PointIneq (4.8s)
+✔ [8592/8620] Built LeanCert.Tactic.IntervalAuto (1.8s)
+✔ [8594/8620] Built LeanCert.Analysis.DBN.DobnerLinearBounds (3.3s)
+✔ [8596/8620] Built LeanCert.Tactic.Refute (2.1s)
+✔ [8598/8620] Built LeanCert.Tactic.FinSumWitness (3.0s)
+✔ [8600/8620] Built LeanCert.Tactic.FinSumBound (2.8s)
+✔ [8602/8620] Built LeanCert.Tactic.LeanCert.Semantic.Parse (2.5s)
+✔ [8604/8620] Built LeanCert.Tactic.Discovery (8.3s)
+✔ [8606/8620] Built LeanCert.Tactic.Krawczyk (2.1s)
+✔ [8608/8620] Built LeanCert.Tactic.LeanCert.Router (4.4s)
+✔ [8610/8620] Built LeanCert.Analysis.DBN.DobnerCenteredKernel (14s)
+✔ [8612/8620] Built LeanCert.Tactic.LeanCert (1.5s)
+✔ [8614/8620] Built LeanCert.Analysis.DBN.DobnerLimit (1.0s)
+✔ [8616/8620] Built LeanCert.Tactic (1.7s)
+✔ [8618/8620] Built LeanCert (1.5s)
+Build completed successfully (8620 jobs).
+=== b1 exit=0 end 2026-12-13T19:56:09-05:00
+=== b1 fixture start 2026-12-13T19:57:00-05:00
+cmd: (cd <engine-checkout>/sources/leancert && lake env lean <engine-checkout>/experiments/EF-COMPAT-001/fixtures/B1_LeanCertLogKernel.lean)
+'b1_log2_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b1_log2_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'b1_log2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== b1 fixture exit=0 end 2026-12-13T19:57:11-05:00

@@ -1,0 +1,17 @@
+{
+  "seed": 20261117,
+  "targets_per_curve": 10,
+  "pollard_branches": 16,
+  "coord_fixtures": [
+    {"p": 2081, "a": 2, "b": 0, "cofactor": 4, "order": 541, "generator": [1168, 829], "x0": 0, "base_size": 5},
+    {"p": 7901, "a": 1, "b": 0, "cofactor": 4, "order": 1933, "generator": [7417, 1860], "x0": 0, "base_size": 7},
+    {"p": 8161, "a": 3, "b": 0, "cofactor": 4, "order": 2081, "generator": [6821, 2296], "x0": 0, "base_size": 7},
+    {"p": 31721, "a": 5, "b": 0, "cofactor": 4, "order": 7873, "generator": [31707, 28011], "x0": 0, "base_size": 10}
+  ],
+  "j0_fixtures": [
+    {"p": 541, "a": 0, "b": 2, "order": 571, "generator": [180, 217], "base_size": 4, "audit_tensor": true},
+    {"p": 2029, "a": 0, "b": 10, "order": 1951, "generator": [686, 694], "base_size": 5, "audit_tensor": true},
+    {"p": 8011, "a": 0, "b": 14, "order": 8191, "generator": [2652, 2483], "base_size": 7, "audit_tensor": true},
+    {"p": 25057, "a": 0, "b": 5, "order": 24979, "generator": [8305, 6235], "base_size": 9, "audit_tensor": false}
+  ]
+}

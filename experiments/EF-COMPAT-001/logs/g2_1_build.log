@@ -1,0 +1,356 @@
+=== START 2026-12-14T00:48:20-05:00
+=== G2.1 Zeta23 WeilEF + Final build start 2026-12-14T00:48:23-05:00 OUT=<engine-checkout>/experiments/EF-COMPAT-001/environments/unified/out LEAN=<elan>/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean
+== [cached-unified] Zeta23.LinAlg.PosIndex
+== [cached-unified] Zeta23.LinAlg.HermitianPosPart
+== [cached-unified] Zeta23.LinAlg.Sylvester
+== [cached-unified] Zeta23.LinAlg.Inertia
+== [cached-unified] Zeta23.LinAlg.VonNeumann
+== [cached-unified] Zeta23.LinAlg.RankTrace
+== [cached-unified] Zeta23.LinAlg.Weyl
+== [cached-unified] Zeta23.LinAlg
+== Zeta23.Assembly.Inputs 05:48:23
+== ok Zeta23.Assembly.Inputs (2s)
+== Zeta23.Tail.Basic 05:48:25
+== ok Zeta23.Tail.Basic (3s)
+== Zeta23.Tail.Grid 05:48:28
+== ok Zeta23.Tail.Grid (3s)
+== Zeta23.Tail.Count 05:48:31
+== ok Zeta23.Tail.Count (5s)
+== Zeta23.Tail.RankOne 05:48:36
+== ok Zeta23.Tail.RankOne (2s)
+== Zeta23.Tail 05:48:38
+Zeta23/Tail.lean:294:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/Tail.lean:403:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.Tail (5s)
+== Zeta23.ExplicitFormula 05:48:43
+== ok Zeta23.ExplicitFormula (3s)
+== Zeta23.Poisson.PaperFT 05:48:46
+== ok Zeta23.Poisson.PaperFT (2s)
+== Zeta23.WeilEF.ZeroSummability 05:48:48
+Zeta23/WeilEF/ZeroSummability.lean:193:4: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.WeilEF.ZeroSummability (4s)
+== Zeta23.ExplicitFormula.Bridge 05:48:52
+== ok Zeta23.ExplicitFormula.Bridge (3s)
+== Zeta23.WeilEF.GammaRBracket 05:48:55
+== ok Zeta23.WeilEF.GammaRBracket (2s)
+== Zeta23.WeilEF.VerticalLine 05:48:57
+== ok Zeta23.WeilEF.VerticalLine (7s)
+== Zeta23.WeilEF.Landau 05:49:04
+Zeta23/WeilEF/Landau.lean:42:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Zeta23/WeilEF/Landau.lean:42:23: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Zeta23/WeilEF/Landau.lean:51:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Zeta23/WeilEF/Landau.lean:51:23: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Zeta23/WeilEF/Landau.lean:70:6: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Zeta23/WeilEF/Landau.lean:70:21: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Zeta23/WeilEF/Landau.lean:173:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Zeta23/WeilEF/Landau.lean:173:25: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Zeta23/WeilEF/Landau.lean:201:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Zeta23/WeilEF/Landau.lean:201:25: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Zeta23/WeilEF/Landau.lean:345:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/WeilEF/Landau.lean:441:64: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.WeilEF.Landau (11s)
+== Zeta23.WeilEF.GoodHeights 05:49:15
+== ok Zeta23.WeilEF.GoodHeights (10s)
+== Zeta23.WeilEF.Contour 05:49:25
+Zeta23/WeilEF/Contour.lean:73:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.WeilEF.Contour (3s)
+== Zeta23.WeilEF.FullLine 05:49:28
+== ok Zeta23.WeilEF.FullLine (6s)
+== Zeta23.WeilEF.Horizontal 05:49:34
+== ok Zeta23.WeilEF.Horizontal (7s)
+== Zeta23.WeilEF.ZeroSumLimit 05:49:41
+== ok Zeta23.WeilEF.ZeroSumLimit (2s)
+== Zeta23.WeilEF.FullLineAssembly 05:49:43
+== ok Zeta23.WeilEF.FullLineAssembly (2s)
+== Zeta23.WeilEF.Main 05:49:45
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+== ok Zeta23.WeilEF.Main (3s)
+=== G2.1 Stage 1 (Zeta23.WeilEF.Main) complete 2026-12-14T00:49:48-05:00
+== Zeta23.PrimeSideTemp 05:49:48
+== ok Zeta23.PrimeSideTemp (2s)
+== Zeta23.TracesBoundsE 05:49:50
+== ok Zeta23.TracesBoundsE (1s)
+== Zeta23.Assembly 05:49:51
+Zeta23/Assembly.lean:889:47: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/Assembly.lean:962:34: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/Assembly.lean:966:90: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.Assembly (16s)
+== Zeta23.Hypotheses.GzGp 05:50:07
+== ok Zeta23.Hypotheses.GzGp (1s)
+== Zeta23.Defs.Profile 05:50:08
+== ok Zeta23.Defs.Profile (2s)
+== Zeta23.Taper.Basic 05:50:10
+== ok Zeta23.Taper.Basic (2s)
+== Zeta23.Taper.Norms 05:50:12
+== ok Zeta23.Taper.Norms (11s)
+== Zeta23.Taper.Strip 05:50:23
+== ok Zeta23.Taper.Strip (2s)
+== Zeta23.Taper.Params 05:50:25
+== ok Zeta23.Taper.Params (3s)
+== Zeta23.Taper.Decay 05:50:28
+Zeta23/Taper/Decay.lean:73:12: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+Zeta23/Taper/Decay.lean:445:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Zeta23/Taper/Decay.lean:446:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+== ok Zeta23.Taper.Decay (7s)
+== Zeta23.Taper.Fourier 05:50:35
+== ok Zeta23.Taper.Fourier (17s)
+== Zeta23.Taper 05:50:52
+== ok Zeta23.Taper (3s)
+== Zeta23.Tail.Package 05:50:55
+== ok Zeta23.Tail.Package (4s)
+== Zeta23.ZeroSide 05:50:59
+Zeta23/ZeroSide.lean:705:4: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/ZeroSide.lean:710:66: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/ZeroSide.lean:716:52: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Zeta23/ZeroSide.lean:759:53: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.ZeroSide (3s)
+== Zeta23.Poisson 05:51:02
+== ok Zeta23.Poisson (4s)
+== Zeta23.FromPNTPlus.Mertens 05:51:06
+== ok Zeta23.FromPNTPlus.Mertens (2s)
+== Zeta23.Chebyshev 05:51:09
+== ok Zeta23.Chebyshev (10s)
+== Zeta23.Main 05:51:19
+== ok Zeta23.Main (3s)
+== Zeta23.PrimeSideB 05:51:22
+== ok Zeta23.PrimeSideB (11s)
+== Zeta23.PrimeSideA.Defs 05:51:33
+== ok Zeta23.PrimeSideA.Defs (3s)
+== Zeta23.PrimeSideA.Basic 05:51:36
+== ok Zeta23.PrimeSideA.Basic (11s)
+== Zeta23.PrimeSideB.Concrete 05:51:47
+== ok Zeta23.PrimeSideB.Concrete (2s)
+== Zeta23.PrimeSideB.PPKernel 05:51:49
+Zeta23/PrimeSideB/PPKernel.lean:261:25: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Zeta23/PrimeSideB/PPKernel.lean:262:25: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+== ok Zeta23.PrimeSideB.PPKernel (6s)
+== Zeta23.PrimeSideA.MuMu 05:51:55
+== ok Zeta23.PrimeSideA.MuMu (7s)
+== Zeta23.PrimeSideA.CrossMuPCore 05:52:02
+== ok Zeta23.PrimeSideA.CrossMuPCore (6s)
+== Zeta23.PrimeSideA.CrossMuP 05:52:08
+== ok Zeta23.PrimeSideA.CrossMuP (5s)
+== Zeta23.PiFacts 05:52:13
+== ok Zeta23.PiFacts (12s)
+== Zeta23.PrimeSideA.EndsCore 05:52:25
+== ok Zeta23.PrimeSideA.EndsCore (6s)
+== Zeta23.Defs.LeafIntegrals 05:52:31
+== ok Zeta23.Defs.LeafIntegrals (5s)
+== Zeta23.PrimeSideA.EndsE1 05:52:36
+Zeta23/PrimeSideA/EndsE1.lean:330:41: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+== ok Zeta23.PrimeSideA.EndsE1 (14s)
+== Zeta23.PrimeSideA.EndsWeighted 05:52:50
+== ok Zeta23.PrimeSideA.EndsWeighted (5s)
+== Zeta23.PrimeSideA.EndsNu 05:52:55
+== ok Zeta23.PrimeSideA.EndsNu (9s)
+== Zeta23.PrimeSideA.EndsE2 05:53:04
+== ok Zeta23.PrimeSideA.EndsE2 (8s)
+== Zeta23.PrimeSideA.Ends 05:53:12
+== ok Zeta23.PrimeSideA.Ends (4s)
+== Zeta23.PrimeSideA 05:53:16
+lem_ends : ∀ (cϱ lam : ℝ),
+  GammaFacts →
+    ChebyshevMertens →
+      0 < lam ∧ lam ≤ 1 →
+        ∃ C, EventuallyAtCore cϱ lam fun p F ↦ |trGt2A p F - MtotalA p F| ≤ C * (p.L * p.l * log p.l * (p.l ^ 2 + p.X))
+prop_mumu : ∀ (cϱ lam : ℝ),
+  GammaFacts →
+    ChebyshevMertens →
+      0 < lam ∧ lam ≤ 1 →
+        ∃ C,
+          EventuallyAtCore cϱ lam fun p F ↦
+            |Mform F.Phi p.T mu mu - 2 * π * F.b * p.L * ∫ (τ : ℝ) in p.T..2 * p.T, mu τ ^ 2| ≤ C * (p.l ^ 2 * log p.L)
+prop_cross_muP : ∀ (cϱ lam : ℝ),
+  GammaFacts →
+    ChebyshevMertens →
+      0 < lam ∧ lam ≤ 1 → ∃ C, EventuallyAtCore cϱ lam fun p F ↦ |Mform F.Phi p.T mu (PX p.X)| ≤ C * (p.l * √p.X)
+== ok Zeta23.PrimeSideA (33s)
+== Zeta23.PrimeSideB.PPOffDiag 05:53:49
+Zeta23/PrimeSideB/PPOffDiag.lean:87:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+== ok Zeta23.PrimeSideB.PPOffDiag (6s)
+== Zeta23.PrimeSideB.PP 05:53:55
+Zeta23/PrimeSideB/PP.lean:184:88: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+== ok Zeta23.PrimeSideB.PP (10s)
+== Zeta23.PrimeSideB.Traces 05:54:05
+== ok Zeta23.PrimeSideB.Traces (4s)
+== Zeta23.PrimeSideA.Bridge 05:54:09
+== ok Zeta23.PrimeSideA.Bridge (4s)
+== Zeta23.PrimeSideB.Final 05:54:13
+== ok Zeta23.PrimeSideB.Final (3s)
+== Zeta23.MV 05:54:16
+== ok Zeta23.MV (2s)
+== Zeta23.MV.Spacing 05:54:18
+Zeta23/MV/Spacing.lean:62:0: warning: automatically included section variable(s) unused in theorem `Zeta23.MV.Adm.itv_disjoint`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Zeta23/MV/Spacing.lean:157:8: warning: automatically included section variable(s) unused in theorem `_private.Zeta23.MV.Spacing.0.Zeta23.MV.Adm.mem_window`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+== ok Zeta23.MV.Spacing (7s)
+== Zeta23.MV.Quadratic 05:54:25
+== ok Zeta23.MV.Quadratic (7s)
+== Zeta23.MV.EigenIdentity 05:54:32
+== ok Zeta23.MV.EigenIdentity (3s)
+== Zeta23.MV.Eigen 05:54:35
+== ok Zeta23.MV.Eigen (4s)
+== Zeta23.MV.Duality 05:54:39
+Zeta23/MV/Duality.lean:56:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Zeta23/MV/Duality.lean:56:28: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Zeta23/MV/Duality.lean:136:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Zeta23/MV/Duality.lean:183:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Zeta23/MV/Duality.lean:184:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+== ok Zeta23.MV.Duality (5s)
+== Zeta23.MV.Final 05:54:44
+== ok Zeta23.MV.Final (3s)
+== Zeta23.GammaFacts.IntMu 05:54:47
+== ok Zeta23.GammaFacts.IntMu (51s)
+== Zeta23.GammaFacts.Complete 05:55:38
+== ok Zeta23.GammaFacts.Complete (9s)
+== Zeta23.RvM.Statement 05:55:47
+== ok Zeta23.RvM.Statement (3s)
+== Zeta23.Final 05:55:50
+== ok Zeta23.Final (47s)
+=== G2.1 Stage 2 (Zeta23.Final) complete 2026-12-14T00:56:37-05:00
+=== G2.1 build done 2026-12-14T00:56:37-05:00
+	Command being timed: "bash <engine-checkout>/experiments/EF-COMPAT-001/scripts/build-g2-ac.sh"
+	User time (seconds): 455.01
+	System time (seconds): 97.65
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:17.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3484028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 124297
+	Minor (reclaiming a frame) page faults: 11808429
+	Voluntary context switches: 353491
+	Involuntary context switches: 67777
+	Swaps: 0
+	File system inputs: 17353416
+	File system outputs: 131160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== END 2026-12-14T00:56:37-05:00 exit=0

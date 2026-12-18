@@ -1,0 +1,61 @@
+brackets match the Lean source file on disk
+[correct] h_a(0) enclosure [16/35, 16/35] vs closed form 32a/35 = 16/35: contains
+[correct] z=14.1300: series [-1.387e-03,-1.387e-03] float quadrature -1.387e-03 float closed form -1.387e-03: agree
+[correct] z=50.0000: series [1.228e-04,1.228e-04] float quadrature 1.228e-04 float closed form 1.228e-04: agree
+[correct] z=98.8400: series [6.036e-06,6.036e-06] float quadrature 6.036e-06 float closed form 6.036e-06: agree
+M3 = int|u|^3 k_a = 1/320
+a = 1/2, 200 series terms, 29 brackets
+S_100 (positive ordinates only) in [-131948290213/500000000000000, -71963874927/500000000000000]   (outward-rounded to 1/10^15)
+   decimal (display only, truncated): [-0.000263896, -0.000143927]  width 0.000119968830
+S_100 (all 58 zeros, conjugates included, h even) in [-131948290213/250000000000000, -71963874927/250000000000000]
+   decimal: [-0.000527793, -0.000287855]
+earlier estimate range [-0.00027, -0.00013]: our positive-sum interval contained in it: True; overlaps it: True
+[extra, not the capsule's a] a=4/5 positive sum in [0.003735886, 0.003766228]
+
+=== CONTROL 1: shift one bracket by its own width 1/100 ===
+bracket  1 shifted: positive sum in [-0.000349062, -0.000229613], midpoint moved 0.000085425726, disjoint from original: False, not contained in [-0.00027,-0.00013]: True
+bracket  2 shifted: positive sum in [-0.000245572, -0.000125682], midpoint moved 0.000018284501, disjoint from original: False, not contained in [-0.00027,-0.00013]: True
+bracket  3 shifted: positive sum in [-0.000270808, -0.000150816], midpoint moved 0.000006900069, disjoint from original: False, not contained in [-0.00027,-0.00013]: True
+bracket  4 shifted: positive sum in [-0.000263143, -0.000143153], midpoint moved 0.000000763808, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket  5 shifted: positive sum in [-0.000260637, -0.000140669], midpoint moved 0.000003258669, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket  6 shifted: positive sum in [-0.000264800, -0.000144823], midpoint moved 0.000000899792, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket  7 shifted: positive sum in [-0.000265090, -0.000145126], midpoint moved 0.000001196346, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket  8 shifted: positive sum in [-0.000263749, -0.000143775], midpoint moved 0.000000149926, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket  9 shifted: positive sum in [-0.000263419, -0.000143453], midpoint moved 0.000000475474, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 10 shifted: positive sum in [-0.000263998, -0.000144026], midpoint moved 0.000000100308, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 11 shifted: positive sum in [-0.000264380, -0.000144412], midpoint moved 0.000000484290, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 12 shifted: positive sum in [-0.000263782, -0.000143812], midpoint moved 0.000000114454, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 13 shifted: positive sum in [-0.000263589, -0.000143621], midpoint moved 0.000000306924, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 14 shifted: positive sum in [-0.000263721, -0.000143754], midpoint moved 0.000000174282, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 15 shifted: positive sum in [-0.000264109, -0.000144140], midpoint moved 0.000000213030, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 16 shifted: positive sum in [-0.000264021, -0.000144053], midpoint moved 0.000000125087, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 17 shifted: positive sum in [-0.000263817, -0.000143847], midpoint moved 0.000000079776, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 18 shifted: positive sum in [-0.000263756, -0.000143787], midpoint moved 0.000000140464, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 19 shifted: positive sum in [-0.000263944, -0.000143975], midpoint moved 0.000000047852, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 20 shifted: positive sum in [-0.000263995, -0.000144026], midpoint moved 0.000000098606, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 21 shifted: positive sum in [-0.000263973, -0.000144005], midpoint moved 0.000000077255, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 22 shifted: positive sum in [-0.000263834, -0.000143865], midpoint moved 0.000000061771, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 23 shifted: positive sum in [-0.000263823, -0.000143854], midpoint moved 0.000000073267, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 24 shifted: positive sum in [-0.000263893, -0.000143925], midpoint moved 0.000000002529, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 25 shifted: positive sum in [-0.000263934, -0.000143964], midpoint moved 0.000000037355, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 26 shifted: positive sum in [-0.000263928, -0.000143959], midpoint moved 0.000000032133, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 27 shifted: positive sum in [-0.000263877, -0.000143908], midpoint moved 0.000000019435, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 28 shifted: positive sum in [-0.000263857, -0.000143888], midpoint moved 0.000000038865, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+bracket 29 shifted: positive sum in [-0.000263872, -0.000143903], midpoint moved 0.000000024175, disjoint from original: False, not contained in [-0.00027,-0.00013]: False
+largest midpoint shift: bracket 1, 0.000085425726; unperturbed width 0.000119968830
+brackets whose shift makes the interval disjoint from the original: []
+count disjoint: 0 of 29
+shifts that push the interval out of the stated range [-0.00027,-0.00013]: 3 of 29
+
+=== CONTROL 2: planted sign errors in the transform ===
+[PLANTED kernel sign error] h_a(0) enclosure [26/35, 26/35] vs closed form 32a/35 = 16/35: DOES NOT CONTAIN
+[PLANTED kernel sign error] z=14.1300: series [2.163e-01,2.163e-01] float quadrature -1.387e-03 float closed form -1.387e-03: DISAGREE
+[PLANTED kernel sign error] z=50.0000: series [8.461e-03,8.461e-03] float quadrature 1.228e-04 float closed form 1.228e-04: DISAGREE
+[PLANTED kernel sign error] z=98.8400: series [-2.667e-02,-2.667e-02] float quadrature 6.036e-06 float closed form 6.036e-06: DISAGREE
+check caught the planted kernel sign error: True
+[PLANTED dropped (-1)^n] h_a(0) enclosure [16/35, 16/35] vs closed form 32a/35 = 16/35: contains
+[PLANTED dropped (-1)^n] z=14.1300: series [4.608e+00,4.608e+00] float quadrature -1.387e-03 float closed form -1.387e-03: DISAGREE
+[PLANTED dropped (-1)^n] z=50.0000: series [3.464e+06,3.464e+06] float quadrature 1.228e-04 float closed form 1.228e-04: DISAGREE
+[PLANTED dropped (-1)^n] z=98.8400: series [1.033e+16,1.033e+16] float quadrature 6.036e-06 float closed form 6.036e-06: DISAGREE
+check caught the dropped (-1)^n: True
+note: the z=0 closed-form check alone cannot see a dropped (-1)^n (n=0 term only); the probe-point comparison against independent float quadrature is what catches it.

@@ -1,0 +1,11 @@
+=== a2 start 2026-12-13T18:52:02-05:00 dir=<engine-checkout>/riemann-study/sources/zeta-23-lean/zeta23
+cmd: lake env lean <engine-checkout>/experiments/EF-COMPAT-001/fixtures/A2_Zeta23AxiomAudit.lean
+Zeta23.WeilEF.EF_lit_zetaZeroConfig : Zeta23.EF.EF_lit Zeta23.zetaZeroConfig
+Zeta23.zetaEF : Zeta23.EF.EF_lit Zeta23.zetaZeroConfig
+Zeta23.EF.EF_lit : Zeta23.ZeroConfig → Prop
+Zeta23.zetaZeroConfig : Zeta23.ZeroConfig
+Zeta23.paperInputs_zeta : Zeta23.PaperInputs Zeta23.zetaZeroConfig
+'Zeta23.WeilEF.EF_lit_zetaZeroConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zeta23.zetaEF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zeta23.paperInputs_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== a2 exit=0 end 2026-12-13T18:52:37-05:00

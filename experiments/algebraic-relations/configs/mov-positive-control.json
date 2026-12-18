@@ -1,0 +1,103 @@
+{
+  "seed": 20261117,
+  "targets_per_curve": 10,
+  "pollard_branches": 16,
+  "bootstrap_resamples": 2000,
+  "rho_max_order": 1500000,
+  "field_dlp_min_p": 65651,
+  "controls": [
+    {
+      "p": 1657,
+      "a": 0,
+      "b": 1,
+      "order": 1657,
+      "generator": [
+        1,
+        1314
+      ],
+      "note": "p == 1 (mod 12), a non-supersingular j = 0 curve; MOV needs p == 11 (mod 12)"
+    }
+  ],
+  "fixtures": [
+    {
+      "p": 1163,
+      "a": 0,
+      "b": 1,
+      "order": 97,
+      "generator": [
+        57,
+        313
+      ]
+    },
+    {
+      "p": 4547,
+      "a": 0,
+      "b": 1,
+      "order": 379,
+      "generator": [
+        2053,
+        4361
+      ]
+    },
+    {
+      "p": 16787,
+      "a": 0,
+      "b": 1,
+      "order": 1399,
+      "generator": [
+        2341,
+        6252
+      ]
+    },
+    {
+      "p": 65651,
+      "a": 0,
+      "b": 1,
+      "order": 5471,
+      "generator": [
+        39344,
+        32420
+      ]
+    },
+    {
+      "p": 131267,
+      "a": 0,
+      "b": 1,
+      "order": 10939,
+      "generator": [
+        45545,
+        81135
+      ]
+    },
+    {
+      "p": 263723,
+      "a": 0,
+      "b": 1,
+      "order": 21977,
+      "generator": [
+        88121,
+        182768
+      ]
+    },
+    {
+      "p": 525467,
+      "a": 0,
+      "b": 1,
+      "order": 43789,
+      "generator": [
+        135359,
+        292567
+      ]
+    },
+    {
+      "p": 1049051,
+      "a": 0,
+      "b": 1,
+      "order": 87421,
+      "generator": [
+        937306,
+        392160
+      ]
+    }
+  ]
+}

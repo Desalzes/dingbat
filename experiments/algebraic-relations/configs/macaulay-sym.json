@@ -1,0 +1,49 @@
+{
+  "seed": 20261117,
+  "timeout_s": 5.0,
+  "targets_per_curve": 10,
+  "pollard_branches": 16,
+  "collector_fixtures": [
+    {
+      "p": 17,
+      "a": 2,
+      "b": 2,
+      "order": 19,
+      "generator": [5, 1],
+      "target": [5, 1],
+      "xl_base_sizes": [3, 4, 5, 6, 7, 8],
+      "f4_base_sizes": [3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "p": 107,
+      "a": 5,
+      "b": 2,
+      "order": 103,
+      "generator": [32, 9],
+      "target": [32, 9],
+      "xl_base_sizes": [3, 4, 5, 6, 7, 8],
+      "f4_base_sizes": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    },
+    {
+      "p": 541,
+      "a": 0,
+      "b": 2,
+      "order": 571,
+      "generator": [180, 217],
+      "target": [180, 217],
+      "xl_base_sizes": [3, 4, 5, 6, 7, 8],
+      "f4_base_sizes": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    }
+  ],
+  "field_equation_fixtures": [
+    {"p": 5, "a": 1, "b": 1, "target_x": 0},
+    {"p": 7, "a": 1, "b": 1, "target_x": 0},
+    {"p": 11, "a": 1, "b": 6, "target_x": 0}
+  ],
+  "ecdlp_fixtures": [
+    {"p": 107, "a": 5, "b": 2, "order": 103, "generator": [32, 9], "base_size": 4},
+    {"p": 251, "a": 1, "b": 4, "order": 271, "generator": [85, 45], "base_size": 5},
+    {"p": 541, "a": 0, "b": 2, "order": 571, "generator": [180, 217], "base_size": 5},
+    {"p": 2029, "a": 1, "b": 1, "order": 2083, "generator": [702, 883], "base_size": 7}
+  ]
+}

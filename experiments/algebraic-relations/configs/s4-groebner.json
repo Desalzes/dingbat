@@ -1,0 +1,20 @@
+{
+  "timeout_s": 2.0,
+  "s4_oracle_fixtures": [
+    {"p": 5, "a": 1, "b": 1},
+    {"p": 7, "a": 1, "b": 1},
+    {"p": 7, "a": 6, "b": 0},
+    {"p": 11, "a": 1, "b": 6}
+  ],
+  "groebner_fixtures": [
+    {"p": 17, "a": 2, "b": 2, "order": 19, "generator": [5, 1], "target": [5, 1], "base_sizes": [2, 3, 4, 5, 6]},
+    {"p": 107, "a": 5, "b": 2, "order": 103, "generator": [32, 9], "target": [32, 9], "base_sizes": [2, 3, 4, 5, 6]}
+  ],
+  "timeout_probe_fixtures": [
+    {"suite": "factor_base_timeout", "p": 17, "a": 2, "b": 2, "order": 19, "generator": [5, 1], "target": [5, 1], "base_size": 7},
+    {"suite": "field_equation_timeout", "p": 7, "a": 1, "b": 1, "target_x": 0}
+  ],
+  "field_equation_fixtures": [
+    {"p": 5, "a": 1, "b": 1, "target_x": 0}
+  ]
+}

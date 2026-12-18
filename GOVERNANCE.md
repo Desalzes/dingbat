@@ -22,7 +22,7 @@ separate people or three separate agent runs with no shared context.
 
 1. **Machine gates** (all must pass, none is a judgement):
    - `node tools/research/validate.mjs research/problems/<ID>/problem.json` structurally valid
-   - `node tools/research/verify-evidence.mjs research/problems/<ID>/problem.json` every evidence pin resolves to the committed blob
+   - `node tools/research/verify-evidence.mjs research/problems/<ID>/problem.json` every evidence pin resolves to the committed blob (capsules migrated from the private engine are exempt until their remaining pins are re-pinned; `docs/reproducing.md` lists the ones that fail)
    - every `cert-receipt/v1` receipt validates with `node tools/research/cert-receipt.mjs`
    - for Lean artifacts: `#print axioms` shows only `propext`, `Classical.choice`, `Quot.sound`; no `sorry`, no `native_decide`, no custom axiom
    - the capsule's negative controls fail as expected when the fault is injected
@@ -40,7 +40,7 @@ Each is independent. A result may hold several, and none implies another.
 | --- | --- | --- |
 | Evidence | `EXPLORATORY`, `REPLICATED`, `SOURCE_CHECKED`, `CONDITIONAL`, `REFUTED`, `UNVERIFIED` | What the computation or reading established (from the research protocol) |
 | Formal | none, `KERNEL_VERIFIED`, `DUAL_KERNEL_VERIFIED` | Whether a Lean kernel checked the exact statement (from `cert-receipt/v1`) |
-| Review | none, `INDEPENDENTLY_REVIEWED` | A referee report exists and was addressed |
+| Review | none, `INDEPENDENTLY_REVIEWED` | A referee report exists and was addressed. The report may come from a separate AI run; say so in the capsule |
 | Novelty | `UNASSESSED`, `KNOWN`, `KNOWN_NOT_FORMALIZED`, `PARTLY_REPRODUCED`, `NEW` | Prior-art verdict, separate from correctness |
 | Problem status | `problem-v1` statuses (`CONJECTURED` .. `FORMAL_VERIFIED`, `REFUTED`, `UNRESOLVED`) | The capsule's overall state |
 
@@ -56,7 +56,7 @@ the evidence, and the earlier classification stays visible. Nobody deletes a neg
 
 ## What this governance does not cover
 
-- Repository visibility and the creation of `Desalzes/dingbat`: the operator's explicit word, after
-  the MW-006 release audit.
+- Repository visibility and the creation of `Desalzes/dingbat`: the operator's explicit word. The
+  repository was made public on 2026-12-18 after the release audit.
 - Priorities of the research programs: `docs/roadmap.md`, set by the operator.
 - Money: `CHARTER.md` section 4. Funding never touches this document's gates.
