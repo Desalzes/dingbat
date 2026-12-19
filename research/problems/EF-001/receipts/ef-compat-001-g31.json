@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "cert_id": "EF-COMPAT-001-G31",
+  "problem_id": "EF-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "0e5b983f2178249d9f080d186a1505b9667a0e74",
+    "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "recorded_at": "2026-12-19T17:29:56Z",
+    "source_pins": [
+      {
+        "name": "zeta23",
+        "url": "https://github.com/anthropics/zeta-23-lean",
+        "commit": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "toolchain": "leanprover/lean4:v4.33.0-rc2"
+      },
+      {
+        "name": "leancert",
+        "url": "https://github.com/alerad/leancert",
+        "commit": "fe6aa4903b16e9b27209deac8a64302abd62e030",
+        "toolchain": "leanprover/lean4:v4.36.0"
+      },
+      {
+        "name": "zeta-lab",
+        "url": "https://github.com/teal-sea/zeta-lab",
+        "commit": "31fad9371565f5e0a8117d620355da64e7b653c4",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      },
+      {
+        "name": "mathlib",
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "EFCompat.Bridge.zero_count_and_structure",
+    "module": "OrdinateIntervals",
+    "statement_summary": "bridges/OrdinateIntervals.lean: the 29 certified brackets are pairwise disjoint and inside (0, 100]; ordinate_bijection gives t : Fin 29 -> R with t k in bracket k and a bijection onto {rho in Zeta23.zetaZeroConfig.carrier | 0 < Im rho <= 100} (count 29 from RHHeight100.zero_count_hundred); every such zero has Re = 1/2, multiplicity 1, analyticOrderAt riemannZeta = 1, and lies in exactly one bracket; conjugation is a bijection onto the -100 <= Im < 0 window."
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "bash experiments/EF-COMPAT-001/bridges/build-bridges.sh OrdinateIntervals FourierConvention IntervalBridgeLemmas IntervalBridgeData IntervalBridge",
+    "replay_exit_code": 0,
+    "log_path": "research/problems/EF-001/submissions/claude-opus-A/logs/OrdinateIntervals.log",
+    "log_sha256": "bafad84d24b466136d4d4b15e4ac850fa6b06cd3ab147b65695ef2c52fca5c2f"
+  },
+  "witness": {
+    "witness_type": "axiom_audit",
+    "summary": "Clean-checkout replay on 2026-12-19. The pinned branch was cloned fresh and the three upstream projects checked out at the commits in sources.lock.json; the whole environment was rebuilt from nothing on this host: 102 zero-data modules (exit 0, 34 min 17 s, 4.43 GB peak), then the Zeta23 WeilEF and Final closure, then the LeanCert kernel-only subset, then these bridge modules. OrdinateIntervals: exit 0, None wall, 3670004 kB peak RSS, 15 declarations audited, every one exactly [propext, Classical.choice, Quot.sound], zero errors, zero sorryAx. Evidence level: a same-project AI replay on the maintainer's own machine (level 1 to 2 of docs/research-standards.md), not an outside review and not a human or other-family replay. Mathlib came from the upstream olean cache, so those binaries are trusted as distributed. The log committed here is a sanitised copy: the checkout path is written <checkout> and the home directory <home>, so log_sha256 is the hash of that committed copy, not of the raw log the run wrote. provenance.commit names a commit in the maintainer's private engine repository and cannot be resolved from this public tree; the replay is reproducible only by someone with that branch plus the three upstream clones at the pinned commits in sources.lock.json. Measured figures in this receipt come from the committed log itself."
+  }
+}

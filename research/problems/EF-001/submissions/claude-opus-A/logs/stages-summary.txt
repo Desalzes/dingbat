@@ -1,0 +1,17 @@
+cache_get exit=0
+=== rh100 start 2026-12-19T11:43:16-05:00
+rh100 exit=0 peak_rss_kb=4434724 wall=34:16.53
+rh100_oleans=102
+=== g2-ac start 2026-12-19T12:18:16-05:00
+g2ac exit=0 peak_rss_kb=3657188 wall=4:55.34
+unified_oleans=181
+=== leancert start 2026-12-19T12:23:42-05:00
+leancert exit=0 peak_rss_kb=2332836 wall=3:32.69
+unified_oleans=316
+=== bridges start 2026-12-19T12:27:31-05:00
+bridges exit=0 peak_rss_kb=7044672 wall=1:46.51
+module=OrdinateIntervals peak_rss_kb=3670004 wall=0:05.85 exit=0 axioms=15 log_sha256=2b2cf6f1f36816d9b52ed1d3fae0ede9970af646655a21346631f4001859215b
+module=FourierConvention peak_rss_kb=3512504 wall=0:03.15 exit=0 axioms=10 log_sha256=c43695d796972c25881351827d6f43eef80809705f3ee3a63102398fee1214cc
+module=IntervalBridgeLemmas peak_rss_kb=3470736 wall=0:02.80 exit=0 axioms=0 log_sha256=ca78414089d2a9e0a2780d9027d691991ca261eb42acbaa97d022f31d81f916c
+module=IntervalBridgeData peak_rss_kb=7044672 wall=1:31.24 exit=0 axioms=0 log_sha256=8ca40c8405d4fc1a56a53fcd7c33ee255b11a71baf59ff9e770ed2112ffe584f
+module=IntervalBridge peak_rss_kb=3786328 wall=0:03.34 exit=0 axioms=5 log_sha256=25ac8a2c80eccb7d3b711fc1aafe6d20f48abf0d4422087200316ab023b3f31f

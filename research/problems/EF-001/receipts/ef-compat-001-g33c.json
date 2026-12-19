@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "cert_id": "EF-COMPAT-001-G33C",
+  "problem_id": "EF-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "0e5b983f2178249d9f080d186a1505b9667a0e74",
+    "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "recorded_at": "2026-12-19T17:29:56Z",
+    "source_pins": [
+      {
+        "name": "zeta23",
+        "url": "https://github.com/anthropics/zeta-23-lean",
+        "commit": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "toolchain": "leanprover/lean4:v4.33.0-rc2"
+      },
+      {
+        "name": "leancert",
+        "url": "https://github.com/alerad/leancert",
+        "commit": "fe6aa4903b16e9b27209deac8a64302abd62e030",
+        "toolchain": "leanprover/lean4:v4.36.0"
+      },
+      {
+        "name": "zeta-lab",
+        "url": "https://github.com/teal-sea/zeta-lab",
+        "commit": "31fad9371565f5e0a8117d620355da64e7b653c4",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      },
+      {
+        "name": "mathlib",
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "EFCompat.Bridge.interval_bridge_total",
+    "module": "IntervalBridge",
+    "statement_summary": "bridges/IntervalBridge.lean: with S_pos the sum over the zeros of Zeta23.zetaZeroConfig with 0 < Im <= 100 of mult rho * Re (paperFT (bump (4/5)) (gammaOf rho)), interval_bridge_pos proves 36882267537/10^13 <= S_pos <= 19070610437/(5*10^12) (about 0.003688227 to 0.003814122), Sneg_eq_Spos proves the negative window equal by conjugation and evenness, and interval_bridge_total proves 0.007376 <= S_neg + S_pos <= 0.007629. IMPORTANT: this is the bound at a = 4/5, NOT at the frozen EF-001A statement's a = 1/2. It therefore certifies a neighbouring statement and does not close gate G3 for the frozen statement; see the known statement gap in the EF-001 capsule."
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "bash experiments/EF-COMPAT-001/bridges/build-bridges.sh OrdinateIntervals FourierConvention IntervalBridgeLemmas IntervalBridgeData IntervalBridge",
+    "replay_exit_code": 0,
+    "log_path": "research/problems/EF-001/submissions/claude-opus-A/logs/IntervalBridge.log",
+    "log_sha256": "84767e1642a7ca96b1afa1de52ec36d1c78d485f42e004308a9378997b9b16bc"
+  },
+  "witness": {
+    "witness_type": "axiom_audit",
+    "summary": "Clean-checkout replay on 2026-12-19. The pinned branch was cloned fresh and the three upstream projects checked out at the commits in sources.lock.json; the whole environment was rebuilt from nothing on this host: 102 zero-data modules (exit 0, 34 min 17 s, 4.43 GB peak), then the Zeta23 WeilEF and Final closure, then the LeanCert kernel-only subset, then these bridge modules. IntervalBridge: exit 0, None wall, 3786328 kB peak RSS, 5 declarations audited, every one exactly [propext, Classical.choice, Quot.sound], zero errors, zero sorryAx. Evidence level: a same-project AI replay on the maintainer's own machine (level 1 to 2 of docs/research-standards.md), not an outside review and not a human or other-family replay. Mathlib came from the upstream olean cache, so those binaries are trusted as distributed. The log committed here is a sanitised copy: the checkout path is written <checkout> and the home directory <home>, so log_sha256 is the hash of that committed copy, not of the raw log the run wrote. provenance.commit names a commit in the maintainer's private engine repository and cannot be resolved from this public tree; the replay is reproducible only by someone with that branch plus the three upstream clones at the pinned commits in sources.lock.json. Measured figures in this receipt come from the committed log itself."
+  }
+}
