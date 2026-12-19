@@ -1,0 +1,4 @@
+ec-dlog-sqrt12.pdf: OK
+hexagon-source.zip: OK
+proof-checks.zip: OK
+cost-guide.html: OK

@@ -1,0 +1,17 @@
+Mathlib 5450b53e5ddc75d46418fabb605edbf36bd0beb6
+ECIdentity.Rate SHA-256 243b1c8a401ed1d27b0e8b26d5346dec6671377e5f0d8e4fe415efe5e58540b0
+RateSqrtTwelve SHA-256 010f455c09696330340531da27dbe8e4a82f9e6149bd3d8f43c4d00c4a602851
+LocalTape SHA-256 9f3f1af94f35dc18e20af4bcf2eb822cad9d25f925d31b3a191b0ce9a8e28ed7
+Lean (version 4.30.0-rc2, x86_64-unknown-linux-gnu, commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc, Release)
+RateSqrtTwelve.lean:100:8: error: declaration uses `sorry`
+'SqrtTwelveRate.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.grouped_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.Charges.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.from_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.Schedule.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.exact_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.field_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.below_four' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,5 @@
+cache_get exit=0 peak_rss_kb=959372
+lean_version=Lean (version 4.30.0-rc2, x86_64-unknown-linux-gnu, commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc, Release)
+packages=Cli LeanSearchClient Qq aesop batteries importGraph mathlib plausible proofwidgets 
+=== checker start 2026-12-19T12:37:35-05:00
+checker exit=0 peak_rss_kb=2878332 wall=3:28.30

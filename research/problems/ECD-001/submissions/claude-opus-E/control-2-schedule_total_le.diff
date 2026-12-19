@@ -1,0 +1,24 @@
+246,264c246
+<   have hn' : 1 ≤ (n : ℝ) := by exact_mod_cast hn.le
+<   have hY : 1 ≤ (Y n : ℝ) := by
+<     exact_mod_cast (show 1 ≤ Y n from Nat.one_le_pow _ _ (by unfold B; omega))
+<   have hH : 16 ≤ overhead C n := by
+<     have hc : (4:ℝ) ≤ C * √(n:ℝ) :=
+<       h.base.trans (le_mul_of_one_le_right (by linarith [h.base]) (one_le_sqrt.mpr hn'))
+<     refine le_trans ?_ (Real.rpow_le_rpow_of_exponent_le (by norm_num : (1:ℝ) ≤ 2) hc)
+<     norm_num
+<   have hnode : 1 ≤ nodeTime n :=
+<     one_le_mul_of_one_le_of_one_le (one_le_pow₀ hY) (one_le_rpow hn' (by positivity))
+<   have houter : nodes n ≤ outerOps n := pow_le_pow_right₀ hY (by decide : 2 ≤ 8)
+<   have hv : 1 ≤ nodes n := one_le_pow₀ hY
+<   have eq : (overhead C n)^5 = (2:ℝ)^((5*C) * √(n:ℝ)) := by
+<     rw [overhead, ← Real.rpow_mul_natCast (by norm_num : (0:ℝ) ≤ 2)]
+<     norm_num
+<     ring_nf
+<   rw [total, ← eq, ← access]
+<   exact h.elapsed.trans (scan_algebra hH houter hv hnode h.globalOps h.globalSpace
+<     h.calls h.localOps h.localSpace (by positivity) (by positivity) (by positivity))
+---
+>   sorry
+266d247
+< /-- The clock dominates every input size, including the finite initial range. -/

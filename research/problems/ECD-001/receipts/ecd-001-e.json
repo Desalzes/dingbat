@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "cert_id": "ECD-001-E",
+  "problem_id": "ECD-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "kzoacn/math",
+    "commit": "90fe9f2b74a83b6138af0063688356711ea81b78",
+    "lean_toolchain": "leanprover/lean4:v4.30.0-rc2",
+    "mathlib_commit": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+    "recorded_at": "2026-12-19T18:05:00Z",
+    "source_pins": [
+      {
+        "name": "ec-dlog-sqrt12",
+        "url": "https://github.com/kzoacn/math",
+        "commit": "90fe9f2b74a83b6138af0063688356711ea81b78",
+        "toolchain": "leanprover/lean4:v4.30.0-rc2"
+      },
+      {
+        "name": "mathlib",
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+        "toolchain": "leanprover/lean4:v4.30.0-rc2"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "SqrtTwelveRate.exact_clock",
+    "module": "RateSqrtTwelve",
+    "statement_summary": "WHAT THIS CERTIFIES IS A CONDITIONAL IMPLICATION, NOT THEOREM 1.2 AND NOT ANY ALGORITHM'S RUNNING TIME. The 17 named declarations of the ec-dlog-sqrt12 supplement were built and axiom-audited on Lean v4.30.0-rc2 with Mathlib 5450b53e, and every declaration of the three local modules was audited in bulk. The named target, SqrtTwelveRate.exact_clock, assumes that the Schedule cost bounds hold for all large q and concludes that the clock bounds the running time and that log(clock q) / lScale q tends to sqrt 12. Schedule is a structure bundling seven hypotheses: 4 <= C, and bounds on global operations, global space, recursive calls, local operations, local space and elapsed time. Those hypotheses carry the whole algorithmic content and are NOT proved in Lean. The LocalTape theorems likewise prove that a Mathlib TM0 run is unchanged by rewriting the tape outside the visited interval only GIVEN the hypothesis that the head stays inside that interval, which is also not proved in Lean. Both gaps rest on the preprint's Section 10 prose. The upstream README states the same limitation: the checked implications do not establish SearchAt (Real.sqrt 12) or OrderAndSearchAt (Real.sqrt 12). A mapping of all 19 declarations to the claims they support, each marked as reaching generic rate arithmetic or generic tape locality rather than the concrete algorithm, is in the submission REPORT.md. statement_sha256 is the SHA-256 of RateSqrtTwelve.lean at the pinned commit, matching the upstream lean-verification.txt.",
+    "statement_sha256": "1971a84408245a9783455a57e35fc4f627719878111f67a3d5b19a998d0e6119"
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "python3 -IBS check_rate.py <packages> --audit-all --fresh",
+    "replay_exit_code": 0,
+    "log_path": "research/problems/ECD-001/submissions/claude-opus-E/logs/checker.log",
+    "log_sha256": "b0572f7be9a2d69ce05a1ec881087d57beecbde49e4b10da59982704447d8373"
+  },
+  "witness": {
+    "witness_type": "axiom_audit",
+    "summary": "First build of this supplement by this project; the capsule had intake only. Sources were frozen from release ec-dlog-sqrt12-v1 earlier the same day: all four hashed assets matched the upstream SHA256SUMS.txt and the tag resolves to the pinned commit. The supplement ships no lakefile, so a host project pinned to Mathlib 5450b53e on Lean v4.30.0-rc2 was built and its package directory passed to the upstream checker (python3 -IBS check_rate.py <packages> --audit-all --fresh). Exit 0, 3 min 28 s, 2.88 GB peak RSS, inside a systemd cage with MemoryMax=9G and MemorySwapMax=0 that did not intervene. The checker verified the Mathlib revision against its own hardcoded value, and every figure it printed matched the author's recorded lean-verification.txt byte for byte: module source hashes ECIdentity.Rate 243b1c8a, RateSqrtTwelve 1971a844, LocalTape 9f3f1af9, Lean build commit 3dc1a088, and audit counts of 211, 101 and 73 constants. All 17 named declarations report exactly [propext, Classical.choice, Quot.sound]; zero sorryAx, zero prohibited axioms. All four replay stages passed, including the --fresh replay from an empty environment, and leanchecker ran over the result. NOT BUILT: the optional AgainstV1 interface comparison needs compiled objects of the separate ec-dlog-lean-v1 specification, which were not built, so its two declarations (rate_at_v1, halts_at_v1) are unverified here; reading the source shows halts_at_v1 is Iff.rfl and rate_at_v1 is exact_clock restated against the published predicate. Incidental finding from control 1: the checker printed the altered RateSqrtTwelve source digest (010f455c instead of 1971a844) and did not reject on it, so the source digest it enforces covers only the copied ECIdentity.Rate module; what caught the planted sorry was -DwarningAsError=true. Evidence level: a same-project AI replay on the maintainer's own machine (level 1 to 2 of docs/research-standards.md), not an outside review and not a human or other-family replay. Running the author's own checker reproduces his procedure rather than an independently designed one, though the control audits were produced by calling lean directly, which does not depend on his script. The log committed here is a sanitised copy with the home directory written <home>, so log_sha256 is the hash of that committed copy.",
+    "negative_controls": [
+      {
+        "name": "planted sorry in below_four: caught, and shown to be off the main theorem's dependency path",
+        "expected_rejected": true,
+        "observed_rejected": true
+      },
+      {
+        "name": "planted sorry in the proof of Schedule.total_le: sorryAx propagated to exact_clock, other eight declarations clean",
+        "expected_rejected": true,
+        "observed_rejected": true
+      }
+    ]
+  }
+}
