@@ -15,6 +15,8 @@ explicit allowlist. Nothing here is a claim of independent verification unless i
 [docs/research-standards.md](docs/research-standards.md) defines the statuses,
 [docs/provenance.md](docs/provenance.md) says what the migrated evidence can and cannot prove, and
 [docs/reproducing.md](docs/reproducing.md) records the exact commands and what was actually run.
+Dingbat is now the home for open work: current status and next steps are in
+[docs/roadmap.md](docs/roadmap.md), and decisions in [DECISIONS.md](DECISIONS.md).
 
 ## What is here
 
