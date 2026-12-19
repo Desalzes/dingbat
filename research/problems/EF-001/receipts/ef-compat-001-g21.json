@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "cert_id": "EF-COMPAT-001-G21",
+  "problem_id": "EF-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "Desalzes/Calc_Theory",
+    "commit": "cfa833e30ff89e5e0eff1fd0abf392e6954d7c75",
+    "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "recorded_at": "2026-12-14T15:16:53Z",
+    "source_pins": [
+      {
+        "name": "zeta23",
+        "url": "https://github.com/anthropics/zeta-23-lean",
+        "commit": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      },
+      {
+        "name": "zeta-lab",
+        "url": "https://github.com/teal-sea/zeta-lab",
+        "commit": "31fad9371565f5e0a8117d620355da64e7b653c4",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      },
+      {
+        "name": "mathlib",
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+        "toolchain": "leanprover/lean4:v4.35.0-rc2"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "g2_1_rh100_via_zeroConfig",
+    "module": "G2_1_ACJoint",
+    "statement_summary": "Joint A+C fixture in one Lean environment (v4.35.0-rc2, unified .olean store experiments/EF-COMPAT-001/environments/unified/out): Zeta23.WeilEF.EF_lit_zetaZeroConfig, Zeta23.zetaEF, Zeta23.paperInputs_zeta, RHHeight100.rh_height_hundred, zero_count_hundred, ncount_three_hundred, RHHeight.low_height, twenty_nine_zeros_on_line_below_hundred and the 29 bracket theorems type-check against their unfolded statements; g2_1_carrier_eq and g2_1_mult_eq prove by rfl that Zeta23.zetaZeroConfig uses Mathlib's riemannZeta and analyticOrderAt; g2_1_ncount_eq_zeroConfig_N, g2_1_zero_count_via_zeroConfig, g2_1_rh100_via_zeroConfig and g2_1_first_bracket_in_zeroConfig restate the zeta-lab results at Zeta23.zetaZeroConfig.",
+    "statement_sha256": "447c3373320166db7726a012910110071503eb49d579e9e73a487d4649e18b8a"
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "bash experiments/EF-COMPAT-001/scripts/replay-unified.sh experiments/EF-COMPAT-001/fixtures/G2_1_ACJoint.lean",
+    "replay_exit_code": 0,
+    "log_path": "experiments/EF-COMPAT-001/logs/replay/g2_1.log",
+    "log_sha256": "e1e6007ba648b5770a88024935a4a2b856e264f90f798f6cb1e4745ab19142c1"
+  },
+  "witness": {
+    "witness_type": "axiom_audit",
+    "summary": "Independent management-session replay (exit 0, peak RSS 3.17 GB). All 43 audited declarations (3 zeta23 WeilEF, 5 RHHeight/RHHeight100, 29 ordinate brackets, 6 bridge theorems) depend exclusively on [propext, Classical.choice, Quot.sound]; zero sorryAx, zero errors. Independent static check by the management session: all 316 vendored Zeta23 source files under sources/zeta-lab/lean/vendor/zeta23/Zeta23 differ from upstream 11b6c7e only by the Lean 4.35 module header, comment edits, one added import, one meta section line and 18 proof-body lines in 6 files that rename Mathlib lemmas (logDeriv_mul to logDeriv_fun_mul, logDeriv_prod to logDeriv_fun_prod, Finset.prod_le_prod to Finset.prod_le_prod0, Finset.prod_le_one to Finset.prod_le_one0); zero declaration lines changed. The 79 newly built Zeta23 modules (.WeilEF.Main and .Final closure) were built once by the implementation session (logs/g2_1_build.log, exit 0) and were not rebuilt for this replay."
+  }
+}
