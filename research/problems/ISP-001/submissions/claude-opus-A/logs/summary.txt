@@ -1,0 +1,15 @@
+### step=toolchain start=2026-12-19T11:18:48-05:00
+step=toolchain exit=0 wall_s=51 peak_rss_kb=108992
+  log=<home>/scratch/isp-001-replay/logs/toolchain.log sha256=67eb2bc34bd6ffd873714a797067981ca7abe9a23e2c60d1c34a1b6c96b209d6
+### step=cache_get start=2026-12-19T11:19:39-05:00
+step=cache_get exit=0 wall_s=161 peak_rss_kb=992048
+  log=<home>/scratch/isp-001-replay/logs/cache_get.log sha256=f9d012f1dddd7108a857baf0b2076a04e2e9fd2a2864e05fd6ab360d57381e47
+### step=build_solution start=2026-12-19T11:22:20-05:00
+step=build_solution exit=0 wall_s=122 peak_rss_kb=7126944
+  log=<home>/scratch/isp-001-replay/logs/build_solution.log sha256=776d73dd8266c46a625db05ebb3b985530090fc78365df28fe13472cb17458d5
+### step=audit start=2026-12-19T11:24:22-05:00
+step=audit exit=0 wall_s=7 peak_rss_kb=6671804
+  log=<home>/scratch/isp-001-replay/logs/audit.log sha256=5562131ff03d692fb5cbd94b01120e44dae954a7e50d5b9f88ee826e6dc2d5d4
+### done 2026-12-19T11:24:29-05:00 cache_get=0 build_solution=0
+control_build exit=0
+control_audit exit=0

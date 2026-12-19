@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "cert_id": "ISP-LP-001-A",
+  "problem_id": "ISP-001",
+  "verification_level": "KERNEL_VERIFIED",
+  "provenance": {
+    "repo": "DaidipyaMathur/ISP-LP",
+    "commit": "8412216e82c9f065ce9e0a5c9c1fd1cf2d9f6d03",
+    "lean_toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "recorded_at": "2026-12-19T16:24:29Z",
+    "source_pins": [
+      {
+        "name": "isp-lp",
+        "url": "https://github.com/DaidipyaMathur/ISP-LP",
+        "commit": "8412216e82c9f065ce9e0a5c9c1fd1cf2d9f6d03",
+        "toolchain": "leanprover/lean4:v4.34.1"
+      },
+      {
+        "name": "mathlib",
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+        "toolchain": "leanprover/lean4:v4.34.1"
+      }
+    ]
+  },
+  "target": {
+    "theorem_name": "Solution.not_ISP",
+    "module": "Solution",
+    "statement_summary": "Eight exported theorems of the pinned ISP-LP formalization, built and axiom-audited in one isolated directory outside this repository on Lean v4.34.1 with Mathlib d13f23b7: Solution.allLp, Solution.onL2, Solution.not_ISP, Solution.hilbert_space_form, Solution.LpSpace_not_finiteDimensional, Solution.LpSpace_separable, Solution.L2_not_finiteDimensional and Solution.id_has_nontrivial_invariant. Each depends exactly on [propext, Classical.choice, Quot.sound]. This receipt attests that these declarations type-check and close over the standard axioms in that named environment. It does not attest that the Lean statements match the paper's abstract (ISP-001 assignment B), nor that the paper's prose proof is correct, nor any novelty claim. statement_sha256 is the SHA-256 of Solution.lean at the pinned commit.",
+    "statement_sha256": "8fc9461434fa16e7f760203363b10c06c81016d16bd6bc5876b4f987ded46450"
+  },
+  "verification": {
+    "trust_mode": "kernel_only",
+    "kernels": [
+      "lean4"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_sorry": true,
+    "zero_prohibited_axioms": true,
+    "replayed_locally": true,
+    "replay_command": "lake exe cache get && lake build Solution && lake env lean Audit.lean",
+    "replay_exit_code": 0,
+    "log_path": "research/problems/ISP-001/submissions/claude-opus-A/logs/audit.log",
+    "log_sha256": "5562131ff03d692fb5cbd94b01120e44dae954a7e50d5b9f88ee826e6dc2d5d4"
+  },
+  "witness": {
+    "witness_type": "axiom_audit",
+    "summary": "First build of this formalization by this project; nothing was built here before. Fresh clone of the pinned commit into a directory outside the repository, Lean v4.34.1 installed by elan on demand, Mathlib taken from the upstream olean cache (8908 files, exit 0). lake build Solution: exit 0, 122 s wall, 7.13 GB peak RSS, 8938 modules, zero errors. lake env lean Audit.lean: exit 0, 7 s, 6.67 GB peak RSS. Whole run 5 min 41 s wall, 9.95 GB peak for the cgroup, inside a systemd cage with MemoryMax=14G and MemorySwapMax=0; the cage did not intervene. All eight audited declarations report exactly [propext, Classical.choice, Quot.sound]; zero sorryAx, zero Lean.ofReduceBool, zero Lean.trustCompiler. Evidence level: this is a same-project replay by an AI session on the maintainer's own machine (level 1 to 2 of docs/research-standards.md), not an outside review and not a human replay. It confirms the upstream CI claim that the static audit recorded as UNVERIFIED. Committed logs are sanitised copies with the machine's home directory replaced by <home>; audit.log and build_solution.log contained no machine paths and are byte-identical to the logs the run produced, so their hashes match the in-run record. Negative control: In a scratch copy of the pinned tree (Mathlib reused by hard link), the proof of the private lemma L2Omega_no_inv in Solution.lean was replaced by sorry, the only change (control-fault.diff). lake build Solution still exited 0, emitting only 'warning: Solution.lean:28:16: declaration uses `sorry`'. The axiom audit caught it: Solution.onL2, Solution.not_ISP and Solution.hilbert_space_form then report [propext, sorryAx, Classical.choice, Quot.sound], while the five declarations that do not depend on that lemma stay on the three standard axioms. This shows the audit, not the build exit code, is what detects an unproved step, and that the fault propagates only along real dependencies.",
+    "negative_controls": [
+      {
+        "name": "planted sorry in L2Omega_no_inv",
+        "expected_rejected": true,
+        "observed_rejected": true
+      }
+    ]
+  }
+}

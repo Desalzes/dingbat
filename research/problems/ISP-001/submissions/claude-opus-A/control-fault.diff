@@ -1,0 +1,13 @@
+31,40c31
+<   have h : ∀ (r : ENNReal) [Fact (1 ≤ r)], r = ENNReal.ofReal 2 →
+<       ∃ T : MeasureTheory.Lp ℂ r IspMinimal.μΩ →L[ℂ] MeasureTheory.Lp ℂ r IspMinimal.μΩ,
+<         ‖T‖ ≤ 1 ∧ IsQuasinilpotent T ∧
+<         ∀ M : Submodule ℂ (MeasureTheory.Lp ℂ r IspMinimal.μΩ),
+<           IsClosed (M : Set (MeasureTheory.Lp ℂ r IspMinimal.μΩ)) →
+<           (∀ x ∈ M, T x ∈ M) → M = ⊥ ∨ M = ⊤ := by
+<     rintro r _ rfl
+<     have : Fact ((1 : ℝ) < 2) := ⟨by norm_num⟩
+<     exact IspMinimal.exists_no_invariant_subspace 2
+<   exact h 2 h2_eq.symm
+---
+>   sorry
