@@ -1,0 +1,8 @@
+=== environment, 2026-12-19T11:18:48-05:00 ===
+git_commit=8412216e82c9f065ce9e0a5c9c1fd1cf2d9f6d03
+lean_toolchain_file=leanprover/lean4:v4.34.1
+elan_version=elan 4.3.0 (84d03798d 2026-11-17)
+host_kernel=Linux 7.0.0-44-generic
+cores=12
+lean_version=Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+lake_version=Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)

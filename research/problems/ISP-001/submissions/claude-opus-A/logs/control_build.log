@@ -1,0 +1,308 @@
+✔ [8924/8938] Built Statement (10s)
+✔ [8925/8938] Built Minimal.Blocks (12s)
+✔ [8926/8938] Built Minimal.Lemma1 (5.0s)
+⚠ [8927/8938] Built Minimal.Slots (9.6s)
+warning: Minimal/Slots.lean:506:16: This simp argument is unused:
+  Real.rpow_nonneg hB (1 / q)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/Slots.lean:538:29: This simp argument is unused:
+  div_self (norm_ne_zero_iff.mpr hz)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unitAlign, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8928/8938] Built Minimal.Tower (11s)
+warning: Minimal/Tower.lean:517:36: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+✔ [8929/8938] Built Minimal.Lemma2Setup (9.3s)
+⚠ [8930/8938] Built Minimal.Limit (9.9s)
+warning: Minimal/Limit.lean:443:15: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+⚠ [8931/8938] Built Minimal.Lemma2Reach (6.7s)
+warning: Minimal/Lemma2Reach.lean:22:0: automatically included section variable(s) unused in theorem `IspMinimal.qual_reach`:
+  [FiniteDimensional ℂ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8932/8938] Built Minimal.Lemma2Split (10s)
+warning: Minimal/Lemma2Split.lean:198:0: automatically included section variable(s) unused in theorem `IspMinimal.norm_yOp_le_two`:
+  [FiniteDimensional ℂ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Minimal/Lemma2Split.lean:209:0: automatically included section variable(s) unused in theorem `IspMinimal.norm_y_sub_Z_le`:
+  [FiniteDimensional ℂ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Minimal/Lemma2Split.lean:236:0: automatically included section variable(s) unused in theorem `IspMinimal.Wop_mem`:
+  [FiniteDimensional ℂ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8933/8938] Built Minimal.Lemma2 (5.5s)
+warning: Minimal/Lemma2.lean:79:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8934/8938] Built Minimal.Construction (7.3s)
+⚠ [8935/8938] Built Minimal.EmbedLp (18s)
+warning: Minimal/EmbedLp.lean:263:8: automatically included section variable(s) unused in theorem `_private.Minimal.EmbedLp.0.IspMinimal.hp_ne_top`:
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Minimal/EmbedLp.lean:282:8: automatically included section variable(s) unused in theorem `_private.Minimal.EmbedLp.0.IspMinimal.smul_indicatorConstLp'`:
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Minimal/EmbedLp.lean:321:0: automatically included section variable(s) unused in theorem `IspMinimal.norm_setIntegral_cell_le`:
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Minimal/EmbedLp.lean:347:19: `MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm` has been deprecated: Use `MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm_toReal` instead
+warning: Minimal/EmbedLp.lean:355:64: `ofReal_norm_eq_enorm` has been deprecated: Use `ofReal_norm` instead
+warning: Minimal/EmbedLp.lean:449:13: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+warning: Minimal/EmbedLp.lean:449:45: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: Minimal/EmbedLp.lean:531:33: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Minimal/EmbedLp.lean:681:36: This simp argument is unused:
+  ht.1.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Vmap, sing, ht.1, ht.2, ht.2.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:681:47: This simp argument is unused:
+  ht.2.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Vmap, sing, ht.1, ht.2, ht.1.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:687:18: This simp argument is unused:
+  neg_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ipow2p, Real.rpow_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:687:27: This simp argument is unused:
+  Real.rpow_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ipow2p, neg_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:702:13: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+warning: Minimal/EmbedLp.lean:702:45: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: Minimal/EmbedLp.lean:1028:74: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Minimal/EmbedLp.lean:1064:46: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Minimal/EmbedLp.lean:1070:15: `Set.union_diff_cancel` has been deprecated: Use `Set.union_sdiff_cancel` instead
+warning: Minimal/EmbedLp.lean:1185:15: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Minimal/EmbedLp.lean:1142:58: This simp argument is unused:
+  hemp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:1331:8: `Set.diff_subset_diff_right` has been deprecated: Use `Set.sdiff_subset_sdiff_right` instead
+warning: Minimal/EmbedLp.lean:1335:31: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Minimal/EmbedLp.lean:1343:29: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Minimal/EmbedLp.lean:1441:6: `Set.diff_subset_diff_right` has been deprecated: Use `Set.sdiff_subset_sdiff_right` instead
+warning: Minimal/EmbedLp.lean:1444:29: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Minimal/EmbedLp.lean:1452:27: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Minimal/EmbedLp.lean:1517:37: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Minimal/EmbedLp.lean:1538:6: `Set.diff_subset_diff_right` has been deprecated: Use `Set.sdiff_subset_sdiff_right` instead
+warning: Minimal/EmbedLp.lean:1542:29: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Minimal/EmbedLp.lean:1550:27: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Minimal/EmbedLp.lean:1601:13: `Set.diff_subset_diff_right` has been deprecated: Use `Set.sdiff_subset_sdiff_right` instead
+warning: Minimal/EmbedLp.lean:1607:41: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Minimal/EmbedLp.lean:1617:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Minimal/EmbedLp.lean:1632:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Minimal/EmbedLp.lean:1639:8: automatically included section variable(s) unused in theorem `_private.Minimal.EmbedLp.0.IspMinimal.coeFn_restrictLpFun`:
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Minimal/EmbedLp.lean:1688:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Minimal/EmbedLp.lean:1690:42: `MeasureTheory.MemLp.mul'` has been deprecated: Use `MeasureTheory.MemLp.fun_mul` instead
+warning: Minimal/EmbedLp.lean:1714:12: `MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm` has been deprecated: Use `MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm_toReal` instead
+warning: Minimal/EmbedLp.lean:1720:70: `ofReal_norm_eq_enorm` has been deprecated: Use `ofReal_norm` instead
+warning: Minimal/EmbedLp.lean:1737:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Minimal/EmbedLp.lean:1784:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Minimal/EmbedLp.lean:1801:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Minimal/EmbedLp.lean:1832:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Minimal/EmbedLp.lean:1952:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Minimal/EmbedLp.lean:2026:8: `MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm` has been deprecated: Use `MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm_toReal` instead
+warning: Minimal/EmbedLp.lean:2035:64: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Minimal/EmbedLp.lean:2047:24: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Minimal/EmbedLp.lean:2047:43: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Minimal/EmbedLp.lean:2064:8: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Minimal/EmbedLp.lean:2073:68: `ofReal_norm_eq_enorm` has been deprecated: Use `ofReal_norm` instead
+warning: Minimal/EmbedLp.lean:2096:62: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Minimal/EmbedLp.lean:2133:24: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Minimal/EmbedLp.lean:2133:43: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Minimal/EmbedLp.lean:2150:47: `MeasureTheory.MemLp.mul'` has been deprecated: Use `MeasureTheory.MemLp.fun_mul` instead
+warning: Minimal/EmbedLp.lean:2158:62: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Minimal/EmbedLp.lean:2177:22: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Minimal/EmbedLp.lean:2177:41: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Minimal/EmbedLp.lean:1974:14: This simp argument is unused:
+  Set.indicator_of_notMem hω
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hN, hω]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:2035:19: This simp argument is unused:
+  mem_compl_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_iUnion, A, mem_inter_iff, mem_setOf_eq] at hnot
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:2096:17: This simp argument is unused:
+  mem_compl_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_iUnion, A, mem_inter_iff, mem_setOf_eq] at hnot
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:2158:17: This simp argument is unused:
+  mem_compl_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_iUnion, A, mem_inter_iff, mem_setOf_eq] at hnot
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:2170:20: This simp argument is unused:
+  abs_of_nonneg (norm_nonneg _)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hω]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:2192:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Minimal/EmbedLp.lean:2248:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Minimal/EmbedLp.lean:2250:54: `MeasureTheory.MemLp.mul'` has been deprecated: Use `MeasureTheory.MemLp.fun_mul` instead
+warning: Minimal/EmbedLp.lean:2252:4: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Minimal/EmbedLp.lean:2253:4: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Minimal/EmbedLp.lean:2405:17: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Minimal/EmbedLp.lean:2526:10: `Set.diff_subset_diff_right` has been deprecated: Use `Set.sdiff_subset_sdiff_right` instead
+warning: Minimal/EmbedLp.lean:2530:33: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Minimal/EmbedLp.lean:2537:31: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Minimal/EmbedLp.lean:2622:8: `Set.diff_subset_diff_right` has been deprecated: Use `Set.sdiff_subset_sdiff_right` instead
+warning: Minimal/EmbedLp.lean:2625:31: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Minimal/EmbedLp.lean:2632:29: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Minimal/EmbedLp.lean:2364:60: This simp argument is unused:
+  hemp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Minimal/EmbedLp.lean:2647:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Minimal/EmbedLp.lean:2660:17: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+warning: Minimal/EmbedLp.lean:2669:8: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Minimal/EmbedLp.lean:2671:56: `MeasureTheory.MemLp.mul'` has been deprecated: Use `MeasureTheory.MemLp.fun_mul` instead
+ℹ [8936/8938] Built Minimal.Main (4.5s)
+info: Minimal/Main.lean:98:0: 'IspMinimal.exists_no_invariant_subspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Minimal/Main.lean:99:0: 'IspMinimal.theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8937/8938] Built Solution (16s)
+warning: Solution.lean:28:16: declaration uses `sorry`
+Build completed successfully (8938 jobs).

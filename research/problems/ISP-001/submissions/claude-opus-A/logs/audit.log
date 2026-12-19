@@ -1,0 +1,8 @@
+'Solution.allLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.onL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.not_ISP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.hilbert_space_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.LpSpace_not_finiteDimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.LpSpace_separable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.L2_not_finiteDimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.id_has_nontrivial_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
