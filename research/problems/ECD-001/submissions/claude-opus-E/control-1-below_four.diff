@@ -1,0 +1,5 @@
+101,102c101
+<   rw [Real.sqrt_lt' (by norm_num : (0 : ℝ) < 4)]
+<   norm_num
+---
+>   sorry

@@ -1,0 +1,31 @@
+Mathlib 5450b53e5ddc75d46418fabb605edbf36bd0beb6
+ECIdentity.Rate SHA-256 243b1c8a401ed1d27b0e8b26d5346dec6671377e5f0d8e4fe415efe5e58540b0
+RateSqrtTwelve SHA-256 1971a84408245a9783455a57e35fc4f627719878111f67a3d5b19a998d0e6119
+LocalTape SHA-256 9f3f1af94f35dc18e20af4bcf2eb822cad9d25f925d31b3a191b0ce9a8e28ed7
+Lean (version 4.30.0-rc2, x86_64-unknown-linux-gnu, commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc, Release)
+'SqrtTwelveRate.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.grouped_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.Charges.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.from_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.Schedule.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.exact_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.field_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqrtTwelveRate.below_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTape.local_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTape.local_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTape.local_halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTape.replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTape.return_home' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTape.left_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTape.buffer_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit ECIdentity.Rate 211 constants 175 theorem entries
+Audit LocalTape 101 constants 68 theorem entries
+Audit RateSqrtTwelve 73 constants 46 theorem entries
+replaying BothChecks
+replaying LocalTape
+replaying RateSqrtTwelve
+replaying ECIdentity.Rate
+replaying BothChecks with --fresh
+PASS  The clock assumes the cost bounds. Tape locality assumes the head stays in the window.
