@@ -9,40 +9,16 @@
   "statement": {
     "status": "FROZEN_PENDING_ALIGNMENT",
     "text": "Given the height-100 certified nontrivial zeros of the Riemann zeta function (29 simple zeros on Re(s)=1/2 with 0 < Im(rho) <= 100) and the compactly supported even test function k_a(u) = (1 - u^2/a^2)^3 for |u| <= a with a = 1/2 (Fourier transform h_a(z) = integral_{-a}^{a} k_a(u) exp(i z u) du), construct a kernel-checked Lean proof (standard axioms only, no sorry, no native_decide) certifying explicit rational bounds L_100 <= S_100 <= U_100 on the finite weighted zero sum S_100 (EF-001A) and composing it via proved semantic bridges with zeta23's Weil explicit formula (EF-001B).",
-    "source": "research_notes/chatgpt-intake/reposcert-inventory-2026-12.md",
-    "source_commit": "255d984d70f6e1b53cd717aa299d4560f6ff72b7"
+    "source": "experiments/EF-COMPAT-001/STATUS.md",
+    "source_commit": "8efed8fca4e6255f4da85963e6b23ed6bae71b99"
   },
   "evidence": [
-    {
-      "kind": "report",
-      "path": "research_notes/chatgpt-intake/reposcert-inventory-2026-12.md",
-      "commit": "255d984d70f6e1b53cd717aa299d4560f6ff72b7",
-      "replayed": false,
-      "blob_sha": "d43b5ff9c1934322ae76abc32a882d4baa995d7a",
-      "role": "direct"
-    },
-    {
-      "kind": "report",
-      "path": "research/notes/intake/rh-survey-2026-12.md",
-      "commit": "255d984d70f6e1b53cd717aa299d4560f6ff72b7",
-      "replayed": true,
-      "blob_sha": "0190327c140c73dec1235e729cee42f45bf6849f",
-      "role": "related_control_not_proof"
-    },
-    {
-      "kind": "report",
-      "path": "research_notes/chatgpt-intake/INDEX.md",
-      "commit": "255d984d70f6e1b53cd717aa299d4560f6ff72b7",
-      "replayed": true,
-      "blob_sha": "e6c99a9cd6c16365bff2fe460daa43f1ea8a297d",
-      "role": "related_control_not_proof"
-    },
     {
       "kind": "ledger_implementation_session",
       "path": "experiments/EF-COMPAT-001/STATUS.md",
       "commit": "8efed8fca4e6255f4da85963e6b23ed6bae71b99",
       "replayed": false,
-      "blob_sha": "5178b2b55487adcbdb13f49b01ccfba492df69ed",
+      "blob_sha": "9b95ca86d92fd5e3f20670c633517b04e7340843",
       "role": "direct"
     },
     {

@@ -1,6 +1,7 @@
 # Research programs and status
 
-Status on 2026-12-18, at the time of migration. "Recorded" means the private engine's ledger says it
+This is Dingbat's living status page: the table below, the next steps, and a dated status log at the end.
+The table was written on 2026-12-18, at the time of migration; later changes are in the status log. "Recorded" means the private engine's ledger says it
 happened and nobody outside has replayed it; "replayed here" means the migration ran it from this tree
 (commands in [reproducing.md](reproducing.md)). Definitions: [research-standards.md](research-standards.md).
 
@@ -31,3 +32,20 @@ private infrastructure.
 Each capsule's `CAPSULE.md` lists bounded assignments. Good first picks: reproduce EF-001 assignment A
 (replay the 29 bracket theorems), referee EF-001 assignment B again with fresh eyes, run the ISP-001 Lean
 build and axiom audit, or derive the `L[1/2, c]` constant for ECD-001.
+
+## Next steps
+
+Repository upkeep, in order. Research assignments are in each capsule's `CAPSULE.md`.
+
+1. Fix or retire the two held tests of the Lean exporter that assume the engine's layout.
+2. Review the MW gates (MW-001A to MW-005) against their acceptance columns in
+   [research-protocol.md](research-protocol.md) and record each as accepted or open here.
+
+## Status log
+
+Newest first. One dated line per change of status, with the pull request or commit.
+
+- 2026-12-19: every capsule evidence pin now resolves in this tree: ISP-001 and EF-001 STATUS.md were re-pinned, EF-001's three pins to held-back survey files were dropped (statement source is now `experiments/EF-COMPAT-001/STATUS.md`), and the evidence exemption in [GOVERNANCE.md](../GOVERNANCE.md) was removed.
+- 2026-12-19: Dingbat became the home for open work, with its status kept here and its decisions in
+  [DECISIONS.md](../DECISIONS.md); the research protocol was adapted from the engine's.
+- 2026-12-18: seeded from the private engine and made public after the release audit.
