@@ -2,7 +2,7 @@
 
 Capsule face for the existing MW problem capsule `problem.json` (EF-COMPAT-001 / EF-001A). The
 authoritative evidence lives in `experiments/EF-COMPAT-001/` on branch `research/ef-compat-001` and
-in the six `KERNEL_VERIFIED` receipts under `receipts/`. This file adds assignments; it moves nothing.
+in the eight `KERNEL_VERIFIED` receipts under `receipts/` (six for gate G1, two for the G2 joint fixtures). This file adds assignments; it moves nothing.
 
 ## 1. Research question
 
@@ -31,7 +31,7 @@ Not asked: anything about the Riemann hypothesis, zeros above height 100, or new
 | zeta23 (formal Weil explicit formula) | `experiments/EF-COMPAT-001/sources.lock.json` on `research/ef-compat-001` | `SOURCE_CHECKED` | reposcert inventory (held back from this release; no longer pinned as evidence) |
 | LeanCert (kernel-only interval arithmetic), `v4.36.0` | same lock file | `SOURCE_CHECKED` | same |
 | zeta-lab `RHHeight100` (29 certified brackets, width `1/100`) | same lock file | `SOURCE_CHECKED`, bracket widths replayed 2026-12-17 | `docs/roadmap.md` P0 row |
-| Gates G1 to G3 | commits `8efed8f`, `c999970`, `0e5b983` on `origin/research/ef-compat-001` | G1 `KERNEL_VERIFIED` (six receipts); G2 and G3 bridges 1 to 3 recorded as proved in the engine at `a = 4/5`, gates not closed, no G2 or G3 receipt | `experiments/EF-COMPAT-001/STATUS.md`, `SESSION_LOG.md` |
+| Gates G1 to G3 | commits `8efed8f`, `c999970`, `0e5b983` on `origin/research/ef-compat-001` | G1 `KERNEL_VERIFIED` (six receipts); G2.1 and G2.3 joint fixtures `KERNEL_VERIFIED` (two receipts, `ef-compat-001-g21` and `-g23`, level 1: engine replays by the same project); G3 bridges 1 to 3 recorded as proved in the engine at `a = 4/5`, gates not closed, no G3 receipt | `experiments/EF-COMPAT-001/STATUS.md`, `SESSION_LOG.md` |
 | Independent replay gates | [issue #11]([engine issue 11, private]) | open | |
 
 ## 3. Assignments

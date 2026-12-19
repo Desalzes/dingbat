@@ -7,11 +7,11 @@ happened and nobody outside has replayed it; "replayed here" means the migration
 
 | Program | Question | Migrated | Where it stands |
 | --- | --- | --- | --- |
-| P0 | Can three independent Lean developments (Anthropic's `zeta-23-lean` Weil explicit formula, `LeanCert` interval arithmetic, `zeta-lab` certified zero data) be composed into one kernel-checked certificate? (EF-COMPAT-001) | `experiments/EF-COMPAT-001`, capsule `research/problems/EF-001`, six receipts, logs | Recorded in the engine: gate G1 (8 of 8) with six `KERNEL_VERIFIED` receipts. For G2 and G3 the engine's own `STATUS.md` reports bridges 1 to 3 as proved at `a = 4/5`, not at the frozen `a = 1/2`, and leaves closing the gates to the management session; no G2 or G3 receipt exists here, only unreceipted logs. Assignment B (exact-rational enclosure of the finite zero sum) was accepted `CONDITIONAL` after a referee report. **Not replayed independently, and not replayed here:** the heaviest module needs about 7 GiB. An older G3 approach (16 Dec) does not compile (`sorryAx`) and is staged only. |
+| P0 | Can three independent Lean developments (Anthropic's `zeta-23-lean` Weil explicit formula, `LeanCert` interval arithmetic, `zeta-lab` certified zero data) be composed into one kernel-checked certificate? (EF-COMPAT-001) | `experiments/EF-COMPAT-001`, capsule `research/problems/EF-001`, eight receipts, logs | Recorded in the engine: gate G1 (8 of 8) with six `KERNEL_VERIFIED` receipts, plus two receipts for the G2 joint fixtures (G2.1 and G2.3, engine replays by the same project). For G3 the engine's own `STATUS.md` reports bridges 1 to 3 as proved at `a = 4/5`, not at the frozen `a = 1/2`, and leaves closing the gates to the management session; no G3 receipt exists here, only unreceipted logs. Assignment B (exact-rational enclosure of the finite zero sum) was accepted `CONDITIONAL` after a referee report. **Not replayed independently, and not replayed here:** the heaviest module needs about 7 GiB. An older G3 approach (16 Dec) does not compile (`sorryAx`) and is staged only. |
 | P1 | Reusable certificate receipts | `schemas/`, `tools/research/cert-receipt.mjs`, `research/receipt-v2-examples/` | v1 validator and tests: replayed here, passing. v2 (dual kernel, trusted-runner list, challenge manifest) is a **draft**: it passed a second-reader review inside the engine and its fixes were applied; no external review yet. Receipts attest the named environment only. |
-| P2 | Capsule, proof DAG, coordination and benchmark tooling (MW gates) | `tools/research/`, `workflows/`, `research/benchmarks/` | Replayed here: all tests pass except two held tests of the Lean exporter (bound to the engine layout). Formal manager acceptance, cold review and the release audit gates are open. |
+| P2 | Capsule, proof DAG, coordination and benchmark tooling (MW gates) | `tools/research/`, `workflows/`, `research/benchmarks/` | Replayed here: all 188 Node tests pass (the Lean theorem exporter and its two tests were not migrated; see [reproducing.md](reproducing.md)). Formal manager acceptance, cold review and the release audit gates are open. |
 | P3 | Exact-rational Weil-form checks (EF-002 to EF-010) | `experiments/weil/` | The EF-003 step 3a verifier (exact `LDL^T`, Sylvester inertia, Lemma 3.2 bound, receipt emission) is replayed here: 20 of 20 tests pass. Numerical instrument checks are exploratory. |
-| P4 | Reproduce the invariant-subspace result (`arXiv:2612.12033`, ISP-LP) | capsule `ISP-001`, static audit note | A static audit of the pinned upstream was done; the Lean build and axiom replay have not been run. Newer work sits uncommitted in the engine and is not migrated. |
+| P4 | Reproduce the invariant-subspace result (`arXiv:2612.12033`, ISP-LP) | capsule `ISP-001`, static audit note | A static audit of the pinned upstream was done; the Lean build and axiom replay have not been run. No newer ISP-001 work exists outside this tree. |
 | P5 | ECDLP, tensor, algebraic and matrix-multiplication frontier | `experiments/*`, capsules `ECD-001` and `AC-001`, audit notes under `research/notes/` | Synthetic known-answer measurements and source audits (Theorem D.1 activation audit, `L[1/2, sqrt(12)]` constant extraction, Anthropic ETH counting audit, Kangaroo-family studies, Boolean tensor networks, algebraic relations). Tests of these experiments pass here. Measurements are not proofs, and source audits do not establish that the sources are correct. |
 
 ## Other tracks
@@ -37,14 +37,16 @@ build and axiom audit, or derive the `L[1/2, c]` constant for ECD-001.
 
 Repository upkeep, in order. Research assignments are in each capsule's `CAPSULE.md`.
 
-1. Fix or retire the two held tests of the Lean exporter that assume the engine's layout.
-2. Review the MW gates (MW-001A to MW-005) against their acceptance columns in
+1. Review the MW gates (MW-001A to MW-005) against their acceptance columns in
    [research-protocol.md](research-protocol.md) and record each as accepted or open here.
 
 ## Status log
 
 Newest first. One dated line per change of status, with the pull request or commit.
 
+- 2026-12-19: added the EF-001 G2.1 and G2.3 receipts (copied from the engine on the operator's word; `KERNEL_VERIFIED`, level 1). The capsule, this page and the provenance notes now count eight receipts.
+- 2026-12-19: checked the engine for newer invariant-subspace work: its `experiments/ISP-LP-001/` holds only a clone of the upstream project (already pinned in [THIRD_PARTY.md](../THIRD_PARTY.md)) and empty folders, so there is nothing to migrate.
+- 2026-12-19: retired the two held Lean exporter tests: the exporter (`tools/research/mw003-export*`) and its tests were never migrated into this tree, so nothing here assumes the engine layout; `node --test tools/research/*.test.mjs` passes 188 of 188.
 - 2026-12-19: every capsule evidence pin now resolves in this tree: ISP-001 and EF-001 STATUS.md were re-pinned, EF-001's three pins to held-back survey files were dropped (statement source is now `experiments/EF-COMPAT-001/STATUS.md`), and the evidence exemption in [GOVERNANCE.md](../GOVERNANCE.md) was removed.
 - 2026-12-19: Dingbat became the home for open work, with its status kept here and its decisions in
   [DECISIONS.md](../DECISIONS.md); the research protocol was adapted from the engine's.
