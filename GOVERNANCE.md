@@ -22,7 +22,7 @@ separate people or three separate agent runs with no shared context.
 
 1. **Machine gates** (all must pass, none is a judgement):
    - `node tools/research/validate.mjs research/problems/<ID>/problem.json` structurally valid
-   - `node tools/research/verify-evidence.mjs research/problems/<ID>/problem.json` every evidence pin resolves to the committed blob (capsules migrated from the private engine are exempt until their remaining pins are re-pinned; `docs/reproducing.md` lists the ones that fail)
+   - `node tools/research/verify-evidence.mjs research/problems/<ID>/problem.json` every evidence pin resolves to the committed blob
    - every `cert-receipt/v1` receipt validates with `node tools/research/cert-receipt.mjs`
    - for Lean artifacts: `#print axioms` shows only `propext`, `Classical.choice`, `Quot.sound`; no `sorry`, no `native_decide`, no custom axiom
    - the capsule's negative controls fail as expected when the fault is injected

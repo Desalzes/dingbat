@@ -37,16 +37,15 @@ build and axiom audit, or derive the `L[1/2, c]` constant for ECD-001.
 
 Repository upkeep, in order. Research assignments are in each capsule's `CAPSULE.md`.
 
-1. Re-pin or retire the five evidence pins that point at files of the private engine (`bash scripts/check.sh`
-   lists them under EF-001 and ISP-001), then drop the exemption in [GOVERNANCE.md](../GOVERNANCE.md).
-2. Fix or retire the two held tests of the Lean exporter that assume the engine's layout.
-3. Review the MW gates (MW-001A to MW-005) against their acceptance columns in
+1. Fix or retire the two held tests of the Lean exporter that assume the engine's layout.
+2. Review the MW gates (MW-001A to MW-005) against their acceptance columns in
    [research-protocol.md](research-protocol.md) and record each as accepted or open here.
 
 ## Status log
 
 Newest first. One dated line per change of status, with the pull request or commit.
 
+- 2026-12-19: every capsule evidence pin now resolves in this tree: ISP-001 and EF-001 STATUS.md were re-pinned, EF-001's three pins to held-back survey files were dropped (statement source is now `experiments/EF-COMPAT-001/STATUS.md`), and the evidence exemption in [GOVERNANCE.md](../GOVERNANCE.md) was removed.
 - 2026-12-19: Dingbat became the home for open work, with its status kept here and its decisions in
   [DECISIONS.md](../DECISIONS.md); the research protocol was adapted from the engine's.
 - 2026-12-18: seeded from the private engine and made public after the release audit.

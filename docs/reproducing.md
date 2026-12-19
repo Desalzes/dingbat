@@ -35,8 +35,6 @@ Memory: the Lean build stays under 5 GB; the Python experiment suites stay under
   holds the plain `gcc`/`g++ -O2 -shared -fPIC` commands that worked; compiler flags may differ from
   the originals, so timings are not comparable with old logs.
 - `verify-evidence.mjs` without `--worktree` needs the private engine's commits; use `--worktree`.
-  Three evidence pins do not pass: in EF-001 they name files that are not in this repository (the
-  reposcert inventory and the RH survey, held back from this release, and the old-path intake index).
-  They are reported, not hidden.
+  Every capsule's evidence pins now resolve in this tree. EF-001's three pins to survey files held back from this release were dropped, and its statement source is `experiments/EF-COMPAT-001/STATUS.md`.
 - `tools/research/mw003-export*` (Lean theorem exporter) is not migrated: it is bound to the engine
   layout and the removed module.

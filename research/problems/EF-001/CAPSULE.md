@@ -28,7 +28,7 @@ Not asked: anything about the Riemann hypothesis, zeros above height 100, or new
 
 | Source | Pin | Status | Checked in |
 | --- | --- | --- | --- |
-| zeta23 (formal Weil explicit formula) | `experiments/EF-COMPAT-001/sources.lock.json` on `research/ef-compat-001` | `SOURCE_CHECKED` | `research/notes/intake/reposcert-inventory-2026-12.md` (originally `research_notes/chatgpt-intake/`) |
+| zeta23 (formal Weil explicit formula) | `experiments/EF-COMPAT-001/sources.lock.json` on `research/ef-compat-001` | `SOURCE_CHECKED` | reposcert inventory (held back from this release; no longer pinned as evidence) |
 | LeanCert (kernel-only interval arithmetic), `v4.36.0` | same lock file | `SOURCE_CHECKED` | same |
 | zeta-lab `RHHeight100` (29 certified brackets, width `1/100`) | same lock file | `SOURCE_CHECKED`, bracket widths replayed 2026-12-17 | `docs/roadmap.md` P0 row |
 | Gates G1 to G3 | commits `8efed8f`, `c999970`, `0e5b983` on `origin/research/ef-compat-001` | G1 `KERNEL_VERIFIED` (six receipts); G2 and G3 bridges 1 to 3 recorded as proved in the engine at `a = 4/5`, gates not closed, no G2 or G3 receipt | `experiments/EF-COMPAT-001/STATUS.md`, `SESSION_LOG.md` |
