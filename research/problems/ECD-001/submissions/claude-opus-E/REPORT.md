@@ -119,7 +119,7 @@ The README's "enforces the source digest" should be read narrowly.
 | Claim | Status | Evidence |
 | --- | --- | --- |
 | The supplement builds on the pinned toolchain and Mathlib | `REPLICATED` | `logs/checker.log`, exit 0 |
-| Its 17 named declarations depend only on the three standard axioms | `KERNEL_VERIFIED` (this environment) | same, receipt pending |
+| Its 17 named declarations depend only on the three standard axioms | `KERNEL_VERIFIED` (this environment) | same, receipt [`ECD-001-E`](../../receipts/ecd-001-e.json) |
 | The author's recorded hashes, Lean commit and audit counts | `REPLICATED` | table above |
 | The audit detects a planted unproved step on `exact_clock`'s chain | `REPLICATED` | control 2 |
 | The checked statements are conditional implications, not the algorithm's cost | `VERIFIED` (by reading the statements) | map above |
@@ -141,3 +141,11 @@ The README's "enforces the source digest" should be read narrowly.
   experiment was run, and this report states no attack feasibility.
 - Committed logs are sanitised copies with the home directory written `<home>`; hashes in
   [logs.sha256](logs.sha256).
+
+## Files
+
+- [`../../receipts/ecd-001-e.json`](../../receipts/ecd-001-e.json), receipt `ECD-001-E`, validating with
+  `node tools/research/cert-receipt.mjs`. Its statement summary leads with what is **not** certified: the
+  level attaches to the named conditional implication, not to Theorem 1.2.
+- `logs/` the checker run, both control runs and the frozen-asset hashes, sanitised, with `logs.sha256`
+- the two planted-fault diffs
