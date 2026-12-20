@@ -230,3 +230,50 @@ the triage's own scenario, `UNVERIFIED` throughout).
 Nothing here needs a capsule or a new experiment. The right home for the
 follow-up work the triage lists is Issue #15's existing checklist and the
 release's own comparator files, not a new track.
+
+## 9. Postscript (2026-12-20): two December revisions and exact page anchors
+
+While extracting the conductor statements behind the Stage A/B row of section 3,
+a second revision of the BSD paper surfaced. Recorded here so page citations
+carry a SHA and stop dangling.
+
+- `origin/main` tip `25d68c071` (merge of openai PR #10, 2026-12-19 17:19
+  -0800), the state sections 2 to 8 audit: folder
+  `On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026`,
+  PDF 896 pages (`pdfinfo`). `SOURCE_CHECKED`.
+- Commit `82134501e` (2026-12-19 17:37 -0800, same commit title "Add December 19
+  mathematics manuscripts and Lean formalizations"): the BSD folder is renamed
+  to
+  `The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026`
+  and the PDF is 893 pages. No ref advertises this commit (`git ls-remote`
+  lists 12 refs: main and pull/1 to pull/10, none pointing at it); GitHub still
+  serves its blobs by SHA, and alphaXiv's `/abs/2612.birch-and-swinnerton-dyer-rank-conjecture`
+  page (fetched 2026-12-20 04:28 UTC) links its `paper.pdf` blob at this SHA.
+  `SOURCE_CHECKED` (fetch, tree listing, page HTML). Parentage not resolved from
+  shallow clones.
+- PR #10's advertised head `da599f2ce` (2026-12-19 21:14 -0800) carries the
+  `On-the-Birch...` tree again and its first parent is `d8a83e95f` (the PR #9
+  merge), so the renamed revision at `82134501e` is off the branch's current
+  line. `SOURCE_CHECKED` (tree listing, shallow log).
+
+The text is the same in both revisions, shifted three pages. Anchors:
+
+| Statement | 896-page revision (`25d68c071`) | 893-page revision (`82134501e`) |
+|---|---|---|
+| Part II / Section 8 opener (the "two stages" split) | p. 506 | p. 503 |
+| Corollary 16.1 and the bad-prime convention `A(p^j) = a_p^j`, `a_p in {1,-1,0}` | p. 889 | p. 886 |
+| Section "Computing the Mordell-Weil group": recovery corollary (`cor:algorithm`), Tate's algorithm for `N`, quadrature `c = 2pi/sqrt(N)` | pp. 892-893 | p. 889 |
+| "conductor" occurrences | 6: pp. 1, 56, 67 (x2), 889, 892 | 6: pp. 2, 53, 63 (x2), 886, 889 |
+
+At pp. 56/67 (896-page) and 53/63 (893-page) the word is representation
+theoretic ("conductor of this inclusion", "conductor duration"), not the
+arithmetic conductor. Pages 506 to 525 are Section 8 machinery in both
+revisions ("The order of vanishing in a count of sections" at 896, "Joint
+kernels and the central order" at 893) and carry no conductor content. Neither
+revision contains a per-curve conductor exponent table; the only conductor data
+in the paper are the Section 1.1 local factors, Corollary 16.1's
+`log(sqrt(N_E)/2pi)` denominator and the recovery proof's `c = 2pi/sqrt(N)`.
+
+Every page citation in sections 3 and 5 above refers to the 896-page revision at
+`25d68c071`. alphaXiv's live page currently serves the 893-page revision, so
+page numbers quoted without a pinned SHA are ambiguous between the two.
