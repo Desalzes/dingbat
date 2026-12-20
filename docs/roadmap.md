@@ -45,6 +45,11 @@ Repository upkeep, in order. Research assignments are in each capsule's `CAPSULE
 
 Newest first. One dated line per change of status, with the pull request or commit.
 
+- 2026-12-20: GLV C6 folding geometry note added on this branch (answer to the Kangaroo frontier
+  doc's section 2.3): the strict-1D m >= 3 folding negative is certified on the real curve, the
+  square-box m = 6 floor is corrected from 0.6267 to 0.7675 sqrt(W) (six-petal flower dilation
+  of exactly 1.5), and a walk-level falsifier confirms the slot counts. EXPLORATORY until
+  independently replayed; scripts in `research/notes/`.
 - 2026-12-19: every capsule evidence pin now resolves in this tree: ISP-001 and EF-001 STATUS.md were re-pinned, EF-001's three pins to held-back survey files were dropped (statement source is now `experiments/EF-COMPAT-001/STATUS.md`), and the evidence exemption in [GOVERNANCE.md](../GOVERNANCE.md) was removed.
 - 2026-12-19: Dingbat became the home for open work, with its status kept here and its decisions in
   [DECISIONS.md](../DECISIONS.md); the research protocol was adapted from the engine's.
