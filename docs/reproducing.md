@@ -24,7 +24,7 @@ Memory: the Lean build stays under 5 GB; the Python experiment suites stay under
 
 - EF-COMPAT-001 replays (`experiments/EF-COMPAT-001/scripts/`): they need the pinned third-party
   Lean projects and up to about 7 GiB for the heaviest module. The receipts and their logs are
-  migrated; the six receipts' `log_sha256` values match the migrated (sanitised) logs because the receipts were re-pinned, see [provenance.md](provenance.md). The receipts are level 1 evidence (engine, same-session replays); their commit and replay-command fields cannot be resolved here.
+  migrated; the eight receipts' `log_sha256` values match the migrated (sanitised) logs because the receipts were re-pinned, see [provenance.md](provenance.md). The receipts are level 1 evidence (engine, same-session replays); their commit and replay-command fields cannot be resolved here.
 - `experiments/d1-activation-audit/audit.py`: reads a clone of `openai/math` at the commit in
   `THIRD_PARTY.md`; clone it next to the repository first.
 - ISP-LP Lean build, Weil numerical zeros at full height, and the staged material.

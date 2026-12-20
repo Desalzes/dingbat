@@ -4,6 +4,20 @@ Decisions that would take more than an hour to reverse. Newest first. Each entry
 decision, why it was made and how to revisit it. Earlier decisions were taken in the private research
 engine before this repository existed; the ones that shape Dingbat are restated here.
 
+## 2026-12-19 | Two engine receipts copied in by exception
+
+Decision: on the operator's word, the two EF-001 receipts for the G2.1 and G2.3 joint fixtures
+(`ef-compat-001-g21.json` and `ef-compat-001-g23.json`) were copied unchanged from the private engine,
+an exception to "nothing more is copied over from it in batches" below. Their logs were already here
+and their `log_sha256` values match, so no re-pin was needed.
+
+Why: they are the only evidence for the G2 fixtures, and the capsule's open replay assignment (A) needs
+something to replay against. They are level 1 evidence (engine replays by the same project); their
+commit and replay-command fields name the private engine and cannot be resolved here.
+
+How to revisit: a new decision here. Further engine material still arrives only as an ordinary pull
+request with its own review.
+
 ## 2026-12-19 | Dingbat is the home for open work
 
 Decision: on the operator's word, new open research starts in this repository and arrives by pull

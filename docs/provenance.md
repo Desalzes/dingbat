@@ -26,7 +26,7 @@ What does not:
   evidence entries were re-pinned to the blob that is actually in this repository, and the original
   engine commit stayed as a historical field. Entries whose evidence file was not migrated, or only
   exists as an older version, remain and report as unavailable or mismatched.
-- **Receipts.** The `log_sha256` of the six cert-receipt files was re-pinned to the sanitised logs (the original values are not published). Their `provenance.commit` and `replay_command` fields name the private engine and cannot be resolved; treat the receipts as level 1 evidence, and read "independent" in their summaries as "a separate session of the same project".
+- **Receipts.** The `log_sha256` of six of the eight cert-receipt files (all but G2.1 and G2.3, whose logs were unchanged) was re-pinned to the sanitised logs (the original values are not published). Their `provenance.commit` and `replay_command` fields name the private engine and cannot be resolved; treat the receipts as level 1 evidence, and read "independent" in their summaries as "a separate session of the same project".
 - **Upstream pins** (commits of third-party repositories such as `zeta-23-lean`, `ISP-LP`,
   `openai/math`) are real public commits and still resolve.
 
